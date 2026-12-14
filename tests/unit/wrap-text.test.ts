@@ -6,8 +6,8 @@ const measure = (text: string) => Array.from(text).length;
 
 describe("wrapText", () => {
   it("띄어쓰기에서 줄을 나눈다", () => {
-    expect(wrapText("레고 기차 세트를 받고 싶어요", 9, measure)).toEqual([
-      "레고 기차 세트를",
+    expect(wrapText("블록 기차 세트를 받고 싶어요", 9, measure)).toEqual([
+      "블록 기차 세트를",
       "받고 싶어요",
     ]);
   });

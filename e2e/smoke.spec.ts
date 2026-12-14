@@ -173,7 +173,7 @@ test.describe("소원 편지", () => {
 
   test("접수증을 PNG 이미지로 저장할 수 있다", async ({ page }) => {
     await page.goto("/ko/wish");
-    await page.getByLabel("닉네임").fill("루돌프팬");
+    await page.getByLabel("닉네임").fill("순록팬");
     await page
       .getByLabel("소원")
       .fill("순록 인형을 받고 싶어요.\n그리고 동생이랑 안 싸울게요!");

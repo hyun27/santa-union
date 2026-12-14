@@ -3,16 +3,16 @@ import { parseWishForm } from "@/lib/wish/schema";
 
 const valid = {
   nickname: "착한어린이",
-  wish: "레고 기차 세트를 받고 싶어요!",
+  wish: "블록 기차 세트를 받고 싶어요!",
   locale: "ko",
 };
 
 describe("parseWishForm", () => {
   it("정상 입력은 앞뒤 공백을 정리해 통과시킨다", () => {
-    const result = parseWishForm({ ...valid, nickname: "  루돌프팬  " });
+    const result = parseWishForm({ ...valid, nickname: "  순록팬  " });
     expect(result).toEqual({
       success: true,
-      data: { ...valid, nickname: "루돌프팬" },
+      data: { ...valid, nickname: "순록팬" },
     });
   });
 
@@ -31,7 +31,7 @@ describe("parseWishForm", () => {
   });
 
   it("소원이 5자 미만이면 wishTooShort", () => {
-    expect(parseWishForm({ ...valid, wish: "레고" })).toEqual({
+    expect(parseWishForm({ ...valid, wish: "블록" })).toEqual({
       success: false,
       errors: { wish: "wishTooShort" },
     });
