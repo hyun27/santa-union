@@ -9,6 +9,7 @@ export async function SiteFooter() {
         <p className="font-serif text-base text-ivory">{dict.brand.name}</p>
         <p>{dict.footer.address}</p>
         <p>{dict.footer.copyright}</p>
+        <p>{dict.footer.imageCredit}</p>
       </div>
     </footer>
   );

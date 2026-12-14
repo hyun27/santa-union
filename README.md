@@ -27,13 +27,19 @@ _A parody corporate homepage for Santa Claus's (fictional) global logistics comp
 
 - 한국어·영어 지원. 처음 접속하면 브라우저 언어에 맞춰 이동합니다.
 - **개인정보를 저장하지 않습니다.** 서버가 없는 정적 사이트라 소원 편지와 적성검사 답은 방문자의 브라우저 안에서만 처리되고 어디에도 보내지 않습니다.
-- 실존 기업·단체와 관계없는 창작물입니다. 인물 사진과 서명은 이 프로젝트를 위해 직접 만든 이미지입니다.
+- 실존 기업·단체와 관계없는 창작물입니다. 산타 회장·엘프 경영진의 인물 사진과 회장 서명은 **Google Gemini로 생성한 이미지**이며, 모두 가상의 인물입니다.
 
 ## 기술 스택
 
 Next.js 16 (App Router, 정적 내보내기) · React 19 · TypeScript · Tailwind CSS 4 · Zod · Vitest · Playwright · GitHub Pages
 
 기획 문서: [docs/santa.md](docs/santa.md)
+
+## 라이선스 ☕
+
+**[산타연합 핫초코웨어 라이선스](LICENSE)** — 꿈이 있는 누구나 이 코드를 마음대로 쓰고, 고치고, 나눠도 됩니다. 안내문만 남겨 주세요. 언젠가 만나게 되고 쓸 만했다 싶으면, 개발자에게 핫초코(또는 커피) 한 잔 사 주세요.
+
+단, **인물 사진과 회장 서명은 Google Gemini로 생성한 이미지라 라이선스에서 제외**됩니다(`src/assets/people/`, `src/assets/signature/`, `docs/images/wish-receipt.jpg`). 사이트에서 내려받은 내 소원 편지 접수증은 자유롭게 간직하고 공유해도 됩니다.
 
 ---
 
@@ -114,7 +120,7 @@ e2e/                    브라우저 테스트 (Playwright)
 
 ## 이미지
 
-인물 사진(산타·엘프 경영진)은 직접 생성한 이미지입니다.
+인물 사진(산타·엘프 경영진)과 회장 서명은 **Google Gemini로 생성한 이미지**입니다. 코드와 달리 라이선스 대상이 아니니 이 사이트 밖에서는 쓰지 않습니다([LICENSE](LICENSE) 참고).
 
 - 원본(PNG, 장당 약 8MB): `images/` — 용량 때문에 저장소에는 올리지 않습니다(`.gitignore`).
 - README 스크린샷: `docs/images/`

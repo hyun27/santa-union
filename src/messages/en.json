@@ -404,7 +404,8 @@
   },
   "footer": {
     "address": "1 Lapland Campus, North Pole",
-    "copyright": "© Santa Union. This is a fictional corporate website made for fun."
+    "copyright": "© Santa Union. This is a fictional corporate website made for fun.",
+    "imageCredit": "Portraits and the Chairman's signature were generated with Google Gemini. Everyone pictured is fictional."
   },
   "menu": {
     "open": "Menu"

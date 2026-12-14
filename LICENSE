@@ -1,0 +1,55 @@
+산타연합 핫초코웨어 라이선스 (Santa Union Hot-Chocolate-Ware License)
+Copyright (c) 2026 hyun27 (https://github.com/hyun27)
+
+꿈이 있는 누구나 이 코드를 마음대로 쓰고, 고치고, 나눠도 됩니다.
+이 안내문만 남겨 주세요.
+
+언젠가 만나게 되고 쓸 만했다 싶으면,
+개발자에게 핫초코(또는 커피) 한 잔 사 주세요. 꼭은 아닙니다. 산타는 이미 알고 있으니까요.
+
+이 코드는 "있는 그대로" 제공됩니다. 어떤 보증도 하지 않으며,
+이 코드를 써서 생긴 일에 대해 개발자와 산타연합은 책임지지 않습니다.
+
+■ 이 라이선스에서 제외되는 것: 인물 사진과 서명
+
+산타클로스 회장·엘프 경영진 4명의 인물 사진과 회장 서명은
+Google Gemini로 생성한 이미지이며, 이 라이선스로 배포하지 않습니다.
+
+  - src/assets/people/          (인물 사진, 얼굴 사진 faces/ 포함)
+  - src/assets/signature/       (회장 서명)
+  - docs/images/wish-receipt.jpg (서명이 들어간 접수증 예시)
+
+이 사이트 밖에서 다시 쓰지 말아 주세요. 사진 속 인물은 모두 가상의 인물이며,
+실존 인물·기업·단체와 관계없습니다.
+단, 사이트에서 내려받은 내 소원 편지 접수증 이미지는 자유롭게 간직하고 공유해도 됩니다.
+
+----------------------------------------------------------------------
+
+Santa Union Hot-Chocolate-Ware License
+Copyright (c) 2026 hyun27 (https://github.com/hyun27)
+
+Anyone with a dream may use, modify, and share this code however they like,
+as long as this notice is kept.
+
+If we meet some day, and you think this stuff is worth it,
+you can buy the developer a hot chocolate (or a coffee) in return.
+No pressure. Santa already knows.
+
+This code is provided "as is", without warranty of any kind.
+Neither the developer nor Santa Union is liable for anything that
+happens from using it.
+
+■ Not covered by this license: portraits and signature
+
+The portraits of Chairman Santa Claus and the four elf executives, and the
+Chairman's signature, were generated with Google Gemini and are NOT
+distributed under this license:
+
+  - src/assets/people/          (portraits, including faces/)
+  - src/assets/signature/       (Chairman's signature)
+  - docs/images/wish-receipt.jpg (sample receipt containing the signature)
+
+Please do not reuse them outside this site. Everyone pictured is fictional
+and unrelated to any real person, company, or organization.
+You are welcome to keep and share the wish letter receipt image you
+download from the site.
