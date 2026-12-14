@@ -1,0 +1,6 @@
+package-lock.json
+.next
+docs
+AGENTS.md
+playwright-report
+test-results

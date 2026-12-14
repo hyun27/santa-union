@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* 브랜드 토큰: 딥 레드 + 아이보리 + 골드 (docs/santa.md 5. 디자인 방향) */
+@theme {
+  --color-santa-red: #8b1e24;
+  --color-ivory: #faf7f0;
+  --color-gold: #c19a4f;
+  --color-ink: #1c1a17;
+  --color-pine: #1f3a2e;
+
+  --font-sans:
+    "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    system-ui, sans-serif;
+  --font-serif: var(--font-playfair), "Pretendard Variable", serif;
+
+  --animate-fade-up: fade-up 0.9s ease-out both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* 붉은 배경 위 은은한 눈송이 점무늬 */
+@utility bg-snow {
+  background-image:
+    radial-gradient(
+      circle at 20% 30%,
+      rgb(250 247 240 / 0.08) 1px,
+      transparent 1.5px
+    ),
+    radial-gradient(
+      circle at 70% 80%,
+      rgb(250 247 240 / 0.06) 1.5px,
+      transparent 2px
+    );
+  background-size:
+    48px 48px,
+    72px 72px;
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+/* 한국어는 영문 세리프와 섞이면 어색해서 제목도 Pretendard로 통일 */
+html:lang(ko) {
+  --font-serif: var(--font-sans);
+}
+
+/* 한국어는 단어(어절) 중간에서 줄이 끊기지 않도록 */
+html:lang(ko) body {
+  word-break: keep-all;
+}

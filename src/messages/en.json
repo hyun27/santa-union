@@ -1,0 +1,751 @@
+{
+  "meta": {
+    "title": "Santa Union | 산타연합",
+    "description": "One night a year. Zero-defect delivery to every child on Earth."
+  },
+  "brand": {
+    "name": "Santa Union",
+    "tagline": "Since 4th Century"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "business": "What We Do",
+    "careers": "Careers",
+    "faq": "FAQ",
+    "wish": "Wish Letters"
+  },
+  "localeSwitcher": {
+    "label": "Select language"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "SANTA UNION",
+      "title": "One night a year.\nZero missed deliveries worldwide.",
+      "subtitle": "Backed by 1,700 years of logistics excellence, Santa Union delivers the wishes of children around the globe.",
+      "cta": "Send a Wish Letter",
+      "secondaryCta": "About Us",
+      "countdownBefore": "Global delivery begins in",
+      "countdownLive": "Delivering worldwide now",
+      "sealTop": "SANTA UNION · NORTH POLE",
+      "sealBottom": "EST. 4TH CENTURY"
+    },
+    "figures": {
+      "eyebrow": "SANTA UNION IN NUMBERS",
+      "title": "Santa Union by the Numbers",
+      "deliveriesValue": "2.2B",
+      "deliveriesLabel": "Deliveries in one night",
+      "countriesValue": "195",
+      "countriesLabel": "National branches",
+      "accuracyValue": "99.98%",
+      "accuracyLabel": "Delivery accuracy*",
+      "regionsValue": "5",
+      "regionsLabel": "Regional headquarters",
+      "footnote": "* The remaining 0.02% are chimney-free households. Window-entry methods are currently in R&D."
+    },
+    "business": {
+      "eyebrow": "WHAT WE DO",
+      "title": "Our Business",
+      "lead": "From the first sketch to the last chimney, we own every step of the journey.",
+      "workshopTitle": "Gift R&D & Manufacturing",
+      "workshopBody": "Every gift is handcrafted across our 12 Arctic elf workshops. Even the ribbons are tied by master artisans.",
+      "logisticsTitle": "Global Sleigh Logistics",
+      "logisticsBody": "Sleighs from 195 national branches fly in relay, following the time zones. The Union coordinates every route and forecast.",
+      "nicelistTitle": "Nice-List Data Center",
+      "nicelistBody": "365 days a year, we record good deeds. Final results are applied in a single batch on the night of December 24.",
+      "more": "Learn more"
+    },
+    "chairman": {
+      "eyebrow": "CHAIRMAN'S MESSAGE",
+      "quote": "Thanks to all the good children out there, we are busier than ever this year. And that is our greatest blessing.",
+      "name": "Santa Claus",
+      "role": "Chairman & Chief Gift Officer, Santa Union",
+      "more": "Read the full message"
+    },
+    "esg": {
+      "eyebrow": "SUSTAINABILITY",
+      "title": "Zero fossil fuels. 100% reindeer.",
+      "body": "Every vehicle in the Santa Union fleet is reindeer-powered. We haven't used a single drop of fossil fuel since the 4th century.",
+      "stat": "Liters of fossil fuel used in 1,700 years",
+      "footnote": "* Methane from reindeer burps is managed separately. A low-methane lichen diet is now in pilot."
+    },
+    "news": {
+      "eyebrow": "NEWSROOM",
+      "title": "Latest News",
+      "item1Date": "Dec 1, 2026",
+      "item1Category": "Press Release",
+      "item1Title": "All reindeer pass 2026 season flight-readiness inspection",
+      "item2Date": "Nov 15, 2026",
+      "item2Category": "Notice",
+      "item2Title": "Wish letter deadline: December 24, 11:59 PM (local time)",
+      "item3Date": "Oct 30, 2026",
+      "item3Category": "ESG",
+      "item3Title": "Low-methane lichen diet piloted for all nine reindeer"
+    },
+    "wishCta": {
+      "title": "Haven't sent your wish yet this year?",
+      "body": "We accept wish letters until the night of December 24. No real names or contact details needed.",
+      "cta": "Send a Wish Letter"
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "ABOUT US",
+      "title": "1,700 years of work.\nAll for a single night.",
+      "lead": "Santa Union is a global gift-delivery federation of 195 national branches."
+    },
+    "message": {
+      "eyebrow": "CHAIRMAN'S MESSAGE",
+      "title": "A Message from Our Chairman",
+      "paragraphs": [
+        "Greetings. I am Santa Claus, Chairman of Santa Union.",
+        "In the 4th century, a small bag of gold coins was quietly passed through a family's window. That was the beginning of Santa Union. For the 1,700 years since, our mission has never changed: on the night of December 24, we deliver wishes to every child who has been good all year.",
+        "The world, of course, has changed a great deal. There are fewer chimneys, taller buildings, and wish lists full of things I had never heard of. Today, each country's branch Santa looks after their own neighborhoods, and the Union helps every branch keep the same promise. One principle will never change: every gift is made and delivered with care.",
+        "Thank you to every household that leaves out cookies and milk again this year. The reindeer are very much looking forward to the carrots, too."
+      ],
+      "signRole": "Chairman, Santa Union",
+      "signName": "Santa Claus"
+    },
+    "leadership": {
+      "eyebrow": "LEADERSHIP",
+      "title": "Leadership",
+      "lead": "Santa Union is led by our Chairman and four elf division heads."
+    },
+    "vision": {
+      "eyebrow": "VISION & VALUES",
+      "title": "Vision & Core Values",
+      "statement": "Answering every good heart\nin the world. No exceptions.",
+      "values": [
+        {
+          "label": "ACCURACY",
+          "title": "Accuracy",
+          "body": "2.2 billion gifts to 2.2 billion addresses. Not a single name tag out of place."
+        },
+        {
+          "label": "ON TIME",
+          "title": "Punctuality",
+          "body": "One delivery window: the night of December 24. The word \"delay\" is not used in our offices."
+        },
+        {
+          "label": "FAIRNESS",
+          "title": "Fairness",
+          "body": "Nice-list decisions are based on records, not rumors. The same standard applies to everyone."
+        },
+        {
+          "label": "WONDER",
+          "title": "Wonder",
+          "body": "Before any gift, we deliver excitement. All employees complete annual Wonder refresher training."
+        }
+      ]
+    },
+    "history": {
+      "eyebrow": "HISTORY",
+      "title": "Our History",
+      "items": [
+        {
+          "year": "4th c.",
+          "title": "Founded",
+          "body": "Nicholas of Myra delivers a bag of gold through a struggling family's window — recorded as our first contactless delivery."
+        },
+        {
+          "year": "13th c.",
+          "title": "HQ relocation",
+          "body": "Headquarters and workshops move to Lapland in the Arctic to meet growing demand."
+        },
+        {
+          "year": "1823",
+          "title": "Sleigh logistics unveiled",
+          "body": "Our eight-reindeer sleigh operation is publicly disclosed for the first time."
+        },
+        {
+          "year": "1939",
+          "title": "Night-flight innovation",
+          "body": "A reindeer with a glowing nose takes the lead, moving us to a nine-reindeer formation. Dense fog is no longer an issue."
+        },
+        {
+          "year": "1950",
+          "title": "Federation launched",
+          "body": "Moved to a national-branch model in which each country's branch Santa handles local delivery. The Chairman now focuses on running the Union."
+        },
+        {
+          "year": "1998",
+          "title": "List digitization",
+          "body": "The nice list moves from parchment scrolls to the Nice-List Data Center."
+        },
+        {
+          "year": "2026",
+          "title": "Official website launch",
+          "body": "Online wish letter desk opens."
+        }
+      ]
+    },
+    "network": {
+      "eyebrow": "GLOBAL NETWORK",
+      "title": "Our Federation & Global Network",
+      "lead": "Under our North Pole headquarters, Santa Union is organized into five regional headquarters and 195 national branches. Each country's branch Santa handles delivery, while the Union manages the list, logistics, and standards.",
+      "hqName": "North Pole Union Headquarters",
+      "hqBody": "Office of the Chairman · Gift R&D · Reindeer Operations · Nice-List Data Center · Corporate Support",
+      "branchCountLabel": "National branches",
+      "regions": [
+        {
+          "name": "Asia HQ",
+          "count": "46",
+          "examples": "Korea · Japan · China · India …",
+          "body": "Covers more children than any other region. Wrote the first landing manual for chimney-free high-rise homes."
+        },
+        {
+          "name": "Europe HQ",
+          "count": "44",
+          "examples": "Finland · Germany · UK · France …",
+          "body": "Our oldest regional headquarters, also active in preserving historic chimneys."
+        },
+        {
+          "name": "Americas HQ",
+          "count": "35",
+          "examples": "USA · Canada · Mexico · Brazil …",
+          "body": "No. 1 in cookies and milk received. Also No. 1 in reindeer carrots."
+        },
+        {
+          "name": "Africa & Middle East HQ",
+          "count": "56",
+          "examples": "South Africa · Kenya · Egypt · Jordan …",
+          "body": "Operates wheeled sleighs for regions without snow."
+        },
+        {
+          "name": "Oceania HQ",
+          "count": "14",
+          "examples": "Australia · New Zealand · Fiji …",
+          "body": "Handles our midsummer Christmas. The only HQ authorized to wear shorts in uniform."
+        }
+      ]
+    },
+    "overview": {
+      "eyebrow": "COMPANY OVERVIEW",
+      "title": "Company Overview",
+      "rows": [
+        {
+          "label": "Company name",
+          "value": "Santa Union (SU)"
+        },
+        {
+          "label": "Founded",
+          "value": "4th century"
+        },
+        {
+          "label": "Chairman",
+          "value": "Santa Claus"
+        },
+        {
+          "label": "Headquarters",
+          "value": "1 Lapland Campus, North Pole"
+        },
+        {
+          "label": "Employees",
+          "value": "1,225 elves at headquarters · 195 national branches (195 branch Santas)"
+        },
+        {
+          "label": "Businesses",
+          "value": "Gift R&D & manufacturing, branch sleigh coordination, Nice-List Data Center"
+        },
+        {
+          "label": "Annual deliveries",
+          "value": "Approx. 2.2 billion (in one night, December 24)"
+        }
+      ]
+    }
+  },
+  "business": {
+    "hero": {
+      "eyebrow": "WHAT WE DO",
+      "title": "From the first sketch\nto the last chimney.",
+      "lead": "Santa Union handles every step in-house: gift planning, manufacturing, delivery, and even selecting who receives them."
+    },
+    "areas": {
+      "workshop": {
+        "eyebrow": "BUSINESS 01",
+        "title": "Gift R&D & Manufacturing",
+        "summary": "Every gift is handmade across our 12 Arctic elf workshops. By analyzing wish letters, we are the first to know what children want each year, and each workshop takes a gift from design to wrapping under one roof.",
+        "stats": [
+          {
+            "value": "12",
+            "label": "Elf workshops"
+          },
+          {
+            "value": "2.2B",
+            "label": "Gifts produced annually"
+          },
+          {
+            "value": "3-stage",
+            "label": "Quality checks (elf · senior elf · chairman)"
+          }
+        ],
+        "stepsTitle": "How gifts are made",
+        "steps": [
+          "Wish letter analysis",
+          "Gift design",
+          "Handcrafting",
+          "Ribbon wrapping"
+        ]
+      },
+      "logistics": {
+        "eyebrow": "BUSINESS 02",
+        "title": "Global Sleigh Logistics",
+        "summary": "Delivery is handled by the Santas of our 195 national branches, each covering their own country. The Union coordinates routes, weather, and reindeer for every branch, and branch sleighs depart one after another as midnight moves across the time zones — a relay that covers the whole world in one night.",
+        "stats": [
+          {
+            "value": "195",
+            "label": "Branch sleighs (one per branch, nine reindeer each)"
+          },
+          {
+            "value": "~32 hrs",
+            "label": "Relay flight time across time zones"
+          },
+          {
+            "value": "0.003 s",
+            "label": "Average time spent per chimney"
+          }
+        ],
+        "stepsTitle": "How gifts are delivered",
+        "steps": [
+          "Branch routes confirmed",
+          "Branches depart in time-zone order",
+          "Chimney entry & gift placement",
+          "Cookie & milk pickup"
+        ]
+      },
+      "nicelist": {
+        "eyebrow": "BUSINESS 03",
+        "title": "Nice-List Data Center",
+        "summary": "365 days a year, we record the good deeds of children around the world. Every record resets on January 1 so everyone gets a fresh start.",
+        "stats": [
+          {
+            "value": "365",
+            "label": "Days of observation"
+          },
+          {
+            "value": "2x",
+            "label": "List cross-checks"
+          },
+          {
+            "value": "Jan 1",
+            "label": "Annual record reset"
+          }
+        ],
+        "stepsTitle": "Key criteria (partial disclosure)",
+        "steps": [
+          "Brushing your teeth",
+          "Saying hello first",
+          "Sharing with siblings & friends",
+          "Eating your vegetables"
+        ]
+      }
+    },
+    "leadLabel": "Led by"
+  },
+  "wish": {
+    "hero": {
+      "eyebrow": "WISH LETTERS",
+      "title": "Submit this year's wish\nto Santa Union.",
+      "lead": "Every wish we receive is forwarded to our Gift R&D division and reflected in this year's gift planning."
+    },
+    "form": {
+      "title": "Write a Wish Letter",
+      "nicknameLabel": "Nickname",
+      "nicknamePlaceholder": "e.g. NiceKid",
+      "nicknameHint": "Please use a nickname instead of your real name.",
+      "wishLabel": "Your wish",
+      "wishPlaceholder": "Tell us the gift you'd like this year, or a wish you hope comes true.",
+      "privacyNotice": "Please don't include your real name, phone number, address, or email. Santa already knows.",
+      "submit": "Send Wish Letter"
+    },
+    "errors": {
+      "nicknameRequired": "Please enter a nickname.",
+      "nicknameTooLong": "Nicknames can be up to 20 characters.",
+      "wishTooShort": "Please write at least 5 characters.",
+      "wishTooLong": "Wishes can be up to 500 characters.",
+      "noContactInfo": "Please don't include phone numbers or email addresses. Santa already knows.",
+      "noLinks": "Links are not allowed.",
+      "invalid": "Please check what you entered."
+    },
+    "success": {
+      "eyebrow": "RECEIPT",
+      "title": "Your wish letter has been received.",
+      "receiptLabel": "Receipt No.",
+      "body": "Your letter is on its way to the Gift R&D Division. Save the receipt as an image to keep it until Christmas.",
+      "save": "Save receipt as image",
+      "saving": "Creating image…",
+      "saveFailed": "Couldn't create the image. Please take a screenshot instead.",
+      "again": "Write another letter",
+      "letterLabel": "Your letter",
+      "image": {
+        "title": "Wish Letter Receipt",
+        "from": "From",
+        "date": "Received",
+        "receipt": "Receipt No.",
+        "signRole": "Chairman, Santa Union",
+        "footer": "Santa Union Wish Letter Desk · 1 Lapland Campus, North Pole"
+      }
+    },
+    "guide": {
+      "title": "Before you write",
+      "items": [
+        "Deadline: December 24, 11:59 PM (local time)",
+        "Feel free to send more than one.",
+        "We reply on the night of December 24 — with presents.",
+        "Your letter is not stored anywhere on the internet. Save the receipt image to keep it."
+      ]
+    },
+    "fileName": "santa-union-wish-letter"
+  },
+  "notFound": {
+    "title": "Delivery address not found",
+    "body": "The page you requested vanished like a house without a chimney.",
+    "back": "Back to Home"
+  },
+  "footer": {
+    "address": "1 Lapland Campus, North Pole",
+    "copyright": "© Santa Union. This is a fictional corporate website made for fun."
+  },
+  "menu": {
+    "open": "Menu"
+  },
+  "people": {
+    "santa": {
+      "name": "Santa Claus",
+      "title": "Chairman & Chief Gift Officer",
+      "bio": "Has led Santa Union since the 4th century. Delivery is now in the hands of our branch Santas, so he focuses on keeping the Union's promise and standards."
+    },
+    "elf1": {
+      "name": "Alder Tinsel",
+      "title": "Chief Elf Officer · Head of Gift R&D",
+      "bio": "Leads our 12 workshops. In 400 years, he has never tied a crooked ribbon."
+    },
+    "elf2": {
+      "name": "Maren Antlers",
+      "title": "Director of Reindeer Operations",
+      "bio": "Coordinates routes and reindeer for all 195 branch sleighs. Gave up memorizing every reindeer's name back in 1950."
+    },
+    "elf3": {
+      "name": "Cedar Lin",
+      "title": "Chief Data Officer, Nice-List Data Center",
+      "bio": "Oversees the world's record of good deeds. The one who first digitized the handwritten nice list."
+    },
+    "elf4": {
+      "name": "Rosalind Ledgerwood",
+      "title": "Chief Financial Officer · Corporate Support",
+      "bio": "Runs finance, HR, and general affairs. Closes the books on cookie receipts to two decimal places."
+    }
+  },
+  "careers": {
+    "hero": {
+      "eyebrow": "CAREERS",
+      "title": "For one night a year,\nwe prepare for 364 days.",
+      "lead": "Santa Union is always hiring elves to join us at North Pole headquarters and across our 195 national branches."
+    },
+    "why": {
+      "eyebrow": "WHY SANTA UNION",
+      "title": "Why Work at Santa Union",
+      "items": [
+        {
+          "value": "2.2B",
+          "title": "Work that makes the most people smile",
+          "body": "On the morning of December 25, the faces of 2.2 billion people are our key performance indicator."
+        },
+        {
+          "value": "1,700 yrs",
+          "title": "A company that never wavers",
+          "body": "Founded in the 4th century, we have never missed a single year of delivery."
+        },
+        {
+          "value": "195",
+          "title": "Work from anywhere",
+          "body": "Choose to work at North Pole headquarters or any of our 195 national branches."
+        },
+        {
+          "value": "1 year",
+          "title": "Results you can see",
+          "body": "A year of preparation comes together in one night — and you see the results the very next morning."
+        }
+      ]
+    },
+    "work": {
+      "eyebrow": "WHAT WE DO",
+      "title": "What We Do",
+      "lead": "Four divisions at North Pole headquarters and 195 national branches, each preparing for the same single night.",
+      "headLabel": "Division head",
+      "items": [
+        {
+          "team": "Gift R&D",
+          "body": "Analyze wish letters to design this year's gifts, then handcraft them across 12 elf workshops."
+        },
+        {
+          "team": "Reindeer Operations",
+          "body": "Coordinate routes and weather for 195 branch sleighs, and manage reindeer health and flight schedules."
+        },
+        {
+          "team": "Nice-List Data Center",
+          "body": "Record good deeds 365 days a year, and finalize the list on the night of December 24."
+        },
+        {
+          "team": "Corporate Support",
+          "body": "Run finance, HR, and general affairs for the whole Union — down to the last cookie."
+        }
+      ],
+      "branchTitle": "National branches",
+      "branchBody": "Work alongside your country's branch Santa to prepare local deliveries. Branch teams know their region's chimneys and holiday traditions better than anyone."
+    },
+    "talent": {
+      "eyebrow": "WHO WE ARE LOOKING FOR",
+      "title": "Who We're Looking For",
+      "items": [
+        {
+          "title": "Wonder, intact",
+          "body": "We look for people who picture the child's face before they picture the gift."
+        },
+        {
+          "title": "Detail-oriented",
+          "body": "The list, the ribbons, the addresses. Attention to detail is our foundation."
+        },
+        {
+          "title": "Handles the cold",
+          "body": "Our headquarters is at the North Pole. Hot chocolate is unlimited."
+        }
+      ]
+    },
+    "jobs": {
+      "eyebrow": "OPEN POSITIONS",
+      "title": "Open Positions",
+      "locationLabel": "Location",
+      "typeLabel": "Type",
+      "items": [
+        {
+          "team": "Gift R&D",
+          "title": "Ribbon Wrapping Elf (Entry level)",
+          "location": "North Pole HQ",
+          "type": "Full-time",
+          "body": "Own the final finish of every gift. Includes a practical ribbon-tying test."
+        },
+        {
+          "team": "Reindeer Operations",
+          "title": "Reindeer Condition Manager",
+          "location": "North Pole HQ",
+          "type": "Full-time",
+          "body": "Check every reindeer's health before flight. Must not be allergic to carrots."
+        },
+        {
+          "team": "Nice-List Data Center",
+          "title": "List Verification Elf",
+          "location": "North Pole HQ",
+          "type": "Full-time",
+          "body": "Never miss a single good deed. Ideal for people who enjoy making the numbers add up."
+        },
+        {
+          "team": "Corporate Support",
+          "title": "Cookie & Milk Accountant",
+          "location": "North Pole HQ",
+          "type": "Full-time",
+          "body": "Reconcile cookies and milk received worldwide, to two decimal places."
+        },
+        {
+          "team": "Logistics & Delivery Division",
+          "title": "High-Rise Landing Researcher (Experienced)",
+          "location": "Flexible location",
+          "type": "Contract (Nov–Dec)",
+          "body": "Research how to land a sleigh safely on chimney-free high-rise buildings."
+        },
+        {
+          "team": "Oceania HQ",
+          "title": "Midsummer Sleigh Cooling Engineer",
+          "location": "Australia Branch",
+          "type": "Full-time",
+          "body": "Design sleigh cooling so reindeer can fly comfortably at 35°C."
+        }
+      ]
+    },
+    "benefits": {
+      "eyebrow": "BENEFITS",
+      "title": "Benefits",
+      "items": [
+        {
+          "title": "Company-wide break, Dec 26 – Jan 6",
+          "body": "Everyone rests for 12 days starting the day after Christmas."
+        },
+        {
+          "title": "Unlimited hot chocolate",
+          "body": "Marshmallows included at no extra charge."
+        },
+        {
+          "title": "Wonder refresher training",
+          "body": "Once a year, during work hours. Held at an amusement park."
+        },
+        {
+          "title": "Reindeer sleigh shuttle",
+          "body": "Loops the entire North Pole campus. Not in service in December."
+        },
+        {
+          "title": "Choose where you work",
+          "body": "North Pole HQ or any of our 195 national branches, with one transfer request per year."
+        },
+        {
+          "title": "Winter gear, every year",
+          "body": "A new hat, gloves, and scarf issued annually."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "HIRING PROCESS",
+      "title": "Hiring Process",
+      "steps": [
+        "Application review",
+        "Ribbon-tying practical",
+        "Division head interview",
+        "Nice-list check",
+        "Offer"
+      ]
+    },
+    "quiz": {
+      "eyebrow": "ELF APTITUDE TEST",
+      "title": "Elf Aptitude Test",
+      "lead": "Answer five questions to find the division that suits you best.",
+      "notice": "Just for fun — your answers and result are not saved anywhere.",
+      "progress": "Question",
+      "questions": [
+        {
+          "question": "Where would you like to be on the night of December 24?",
+          "answers": {
+            "workshop": "In the workshop, tying the last ribbon",
+            "reindeer": "On the runway, seeing the reindeer off",
+            "datacenter": "At the monitors, checking the list one last time",
+            "support": "In a warm office, tallying cookies received"
+          }
+        },
+        {
+          "question": "What do your friends often say about you?",
+          "answers": {
+            "workshop": "\"You're so good with your hands\"",
+            "reindeer": "\"Animals love you\"",
+            "datacenter": "\"You're so thorough\"",
+            "support": "\"You're fast with numbers\""
+          }
+        },
+        {
+          "question": "Your favorite snack?",
+          "answers": {
+            "workshop": "Homemade gingerbread",
+            "reindeer": "Carrots, shared with the reindeer",
+            "datacenter": "Anything — after reading the label",
+            "support": "Cookies — and you know exactly how many are left"
+          }
+        },
+        {
+          "question": "On your day off, you usually…",
+          "answers": {
+            "workshop": "Make something",
+            "reindeer": "Take a long walk outside",
+            "datacenter": "Tidy and organize",
+            "support": "Update your budget"
+          }
+        },
+        {
+          "question": "The Chairman says, \"Something urgent came up!\" You…",
+          "answers": {
+            "workshop": "Grab your tools first",
+            "reindeer": "Check on the reindeer first",
+            "datacenter": "Look up the records first",
+            "support": "Check the budget first"
+          }
+        }
+      ],
+      "resultEyebrow": "RESULT",
+      "resultTitle": "Your division has been assigned",
+      "results": {
+        "workshop": {
+          "team": "Gift R&D",
+          "body": "You make excitement with your hands. Join us in the Arctic workshops to build this year's gifts."
+        },
+        "reindeer": {
+          "team": "Reindeer Operations",
+          "body": "Reindeer recognize you first. Help us keep the skies clear for all 195 branch sleighs."
+        },
+        "datacenter": {
+          "team": "Nice-List Data Center",
+          "body": "Nothing slips past you. Help us look after the world's record of good deeds."
+        },
+        "support": {
+          "team": "Corporate Support",
+          "body": "You're great with numbers. Help us run the Union, right down to the last cookie crumb."
+        }
+      },
+      "headLabel": "Division head",
+      "retry": "Take the test again"
+    }
+  },
+  "faq": {
+    "hero": {
+      "eyebrow": "FAQ",
+      "title": "Frequently Asked Questions",
+      "lead": "The questions our customer center hears most often."
+    },
+    "items": [
+      {
+        "question": "Who delivers to my home?",
+        "answer": "Your country's national branch Santa. Branches operate under our continental HQs, with 195 locations worldwide.",
+        "link": {
+          "label": "See our structure",
+          "path": "/about#network"
+        }
+      },
+      {
+        "question": "What if my home has no chimney?",
+        "answer": "No need to worry. Every branch has a dedicated manual for chimney-free homes. High-rise apartments and dorms included."
+      },
+      {
+        "question": "How do you decide who's on the nice list?",
+        "answer": "Criteria include brushing your teeth, saying hello first, sharing with siblings and friends, and eating your vegetables. The full list is kept private for fairness.",
+        "link": {
+          "label": "Visit the Nice-List Data Center",
+          "path": "/business#nicelist"
+        }
+      },
+      {
+        "question": "I got into a little trouble this year. Is that okay?",
+        "answer": "It's not too late. The final list is locked in on the night of December 24. And every record resets on January 1, so everyone gets a fresh start."
+      },
+      {
+        "question": "Will I get a reply to my wish letter?",
+        "answer": "Our reply arrives on the night of December 24, in the form of a gift. Your receipt is proof that your letter arrived safely, so save it as an image.",
+        "link": {
+          "label": "Write a wish letter",
+          "path": "/wish"
+        }
+      },
+      {
+        "question": "Is my wish letter kept safe?",
+        "answer": "Your letter is not stored anywhere on the internet. It goes to Santa straight from your screen, and the receipt image is saved only on your own device. Please don't include real names or contact details."
+      },
+      {
+        "question": "Can I exchange or return a gift?",
+        "answer": "Every Santa Union gift is handmade for one specific person, so exchanges are difficult. Sharing it with a sibling or friend, however, will be noted as a good deed."
+      },
+      {
+        "question": "Can I leave something other than cookies and milk?",
+        "answer": "Of course. Our branch Santas are grateful for anything. A carrot for the reindeer is always appreciated, too."
+      },
+      {
+        "question": "We're moving right before Christmas. Where will the gifts go?",
+        "answer": "The Nice-List Data Center checks address changes and forwards them to the branch covering your new home. It's fine if you sent your wish letter from your old address."
+      },
+      {
+        "question": "How can I become an elf?",
+        "answer": "Santa Union is always hiring. Start with our Elf Aptitude Test to find the division that suits you.",
+        "link": {
+          "label": "See careers",
+          "path": "/careers"
+        }
+      }
+    ],
+    "moreTitle": "Didn't find your answer?",
+    "moreBody": "Write your question in a wish letter and send it our way.",
+    "moreCta": "Write a wish letter"
+  }
+}
