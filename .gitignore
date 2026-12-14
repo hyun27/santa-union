@@ -30,16 +30,12 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files
 .env*
-
-# vercel
-.vercel
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-!.env.example
 
 # playwright
 /playwright-report/
@@ -48,3 +44,11 @@ next-env.d.ts
 
 # 원본 이미지 (사이트는 src/assets/people/ 변환본 사용)
 /images/
+
+# 로컬 전용 (저장소에 올리지 않음)
+# - AGENTS.md: next dev가 자동으로 만드는 AI 도구용 안내문
+# - .vscode/: 개인 에디터 설정
+# - docs/santa.md: 기획 메모
+/AGENTS.md
+/.vscode/
+/docs/santa.md

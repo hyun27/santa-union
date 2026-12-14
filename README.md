@@ -33,8 +33,6 @@ _A parody corporate homepage for Santa Claus's (fictional) global logistics comp
 
 Next.js 16 (App Router, 정적 내보내기) · React 19 · TypeScript · Tailwind CSS 4 · Zod · Vitest · Playwright · GitHub Pages
 
-기획 문서: [docs/santa.md](docs/santa.md)
-
 ## 라이선스 ☕
 
 **[산타연합 핫초코웨어 라이선스](LICENSE)** — 꿈이 있는 누구나 이 코드를 마음대로 쓰고, 고치고, 나눠도 됩니다. 안내문만 남겨 주세요. 언젠가 만나게 되고 쓸 만했다 싶으면, 개발자에게 핫초코(또는 커피) 한 잔 사 주세요.
