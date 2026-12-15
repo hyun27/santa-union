@@ -5,10 +5,10 @@ import { HistoryTimeline } from "@/components/about/history-timeline";
 import { Leadership } from "@/components/about/leadership";
 import { VisionValues } from "@/components/about/vision-values";
 import { PageHero } from "@/components/page-hero";
-import { getDictionary } from "@/i18n/dictionaries";
+import { getDictionary, getLocale } from "@/i18n/dictionaries";
 
 export default async function AboutPage() {
-  const dict = await getDictionary();
+  const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
   const t = dict.about;
 
   return (
@@ -22,7 +22,7 @@ export default async function AboutPage() {
       <Leadership t={t.leadership} people={dict.people} />
       <VisionValues t={t.vision} />
       <HistoryTimeline t={t.history} />
-      <GlobalNetwork t={t.network} />
+      <GlobalNetwork t={t.network} locale={locale} />
       <CompanyOverview t={t.overview} />
     </>
   );

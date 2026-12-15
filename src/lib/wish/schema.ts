@@ -28,14 +28,17 @@ const safeText = (field: z.ZodString) =>
     .refine((text) => !hasContactInfo(text), { error: "noContactInfo" })
     .refine((text) => !hasLink(text), { error: "noLinks" });
 
+/** 닉네임 칸. 소원 편지와 주소 변경 신고가 같은 규칙을 쓴다. */
+export const nicknameField = safeText(
+  z
+    .string({ error: "invalid" })
+    .trim()
+    .min(1, { error: "nicknameRequired" })
+    .max(NICKNAME_MAX, { error: "nicknameTooLong" }),
+);
+
 const wishFormSchema = z.object({
-  nickname: safeText(
-    z
-      .string({ error: "invalid" })
-      .trim()
-      .min(1, { error: "nicknameRequired" })
-      .max(NICKNAME_MAX, { error: "nicknameTooLong" }),
-  ),
+  nickname: nicknameField,
   wish: safeText(
     z
       .string({ error: "invalid" })

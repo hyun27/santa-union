@@ -1,8 +1,16 @@
+import Link from "next/link";
+import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { SectionHeading } from "@/components/section-heading";
 
-/** 북극 본사 → 대륙 본부 5곳 → 국가 지부 195곳 */
-export function GlobalNetwork({ t }: { t: Dictionary["about"]["network"] }) {
+/** 북극 본사 → 대륙 본부 5곳 → 국가 지부 195곳. 그 아래 지사·지역구는 지부 안내 페이지에서 보여 준다. */
+export function GlobalNetwork({
+  t,
+  locale,
+}: {
+  t: Dictionary["about"]["network"];
+  locale: Locale;
+}) {
   return (
     <section id="network" className="scroll-mt-4 bg-ink py-24 text-ivory">
       <div className="mx-auto max-w-6xl px-6">
@@ -41,6 +49,13 @@ export function GlobalNetwork({ t }: { t: Dictionary["about"]["network"] }) {
             </li>
           ))}
         </ul>
+
+        <Link
+          href={`/${locale}/branches`}
+          className="mt-10 inline-block text-sm text-gold underline-offset-4 hover:underline"
+        >
+          {t.more} →
+        </Link>
       </div>
     </section>
   );
