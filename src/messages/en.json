@@ -11,6 +11,8 @@
     "home": "Home",
     "about": "About Us",
     "business": "What We Do",
+    "branches": "Branches",
+    "rules": "Rulebook",
     "careers": "Careers",
     "faq": "FAQ",
     "wish": "Wish Letters"
@@ -50,7 +52,7 @@
       "workshopTitle": "Gift R&D & Manufacturing",
       "workshopBody": "Every gift is handcrafted across our 12 Arctic elf workshops. Even the ribbons are tied by master artisans.",
       "logisticsTitle": "Global Sleigh Logistics",
-      "logisticsBody": "Sleighs from 195 national branches fly in relay, following the time zones. The Union coordinates every route and forecast.",
+      "logisticsBody": "Gifts leave HQ and are split among 186,000 district Santas, who deliver them like parcels — in a single night.",
       "nicelistTitle": "Nice-List Data Center",
       "nicelistBody": "365 days a year, we record good deeds. Final results are applied in a single batch on the night of December 24.",
       "more": "Learn more"
@@ -64,23 +66,23 @@
     },
     "esg": {
       "eyebrow": "SUSTAINABILITY",
-      "title": "Zero fossil fuels. 100% reindeer.",
-      "body": "Every vehicle in the Santa Union fleet is reindeer-powered. We haven't used a single drop of fossil fuel since the 4th century.",
+      "title": "Reindeer rest. Sleighs go electric.",
+      "body": "For their welfare, Santa Union is phasing reindeer out of flight duty. Electric sleighs and delivery drones are taking their place. And we still haven't used a single drop of fossil fuel since the 4th century.",
       "stat": "Liters of fossil fuel used in 1,700 years",
-      "footnote": "* Methane from reindeer burps is managed separately. A low-methane lichen diet is now in pilot."
+      "footnote": "* Retired reindeer live at the North Pole Reindeer Sanctuary. The reindeer family that has led the formation since 1939 retired after the 2025 season."
     },
     "news": {
       "eyebrow": "NEWSROOM",
       "title": "Latest News",
       "item1Date": "Dec 1, 2026",
       "item1Category": "Press Release",
-      "item1Title": "All reindeer pass 2026 season flight-readiness inspection",
+      "item1Title": "Santa Union fleet reaches 64% electric sleighs and drones",
       "item2Date": "Nov 15, 2026",
       "item2Category": "Notice",
       "item2Title": "Wish letter deadline: December 24, 11:59 PM (local time)",
-      "item3Date": "Oct 30, 2026",
-      "item3Category": "ESG",
-      "item3Title": "Low-methane lichen diet piloted for all nine reindeer"
+      "item3Date": "Nov 20, 2026",
+      "item3Category": "Notice",
+      "item3Title": "380,000 gifts with un-updated addresses waiting in district Santas' trunks"
     },
     "wishCta": {
       "title": "Haven't sent your wish yet this year?",
@@ -100,8 +102,8 @@
       "paragraphs": [
         "Greetings. I am Santa Claus, Chairman of Santa Union.",
         "In the 4th century, a small bag of gold coins was quietly passed through a family's window. That was the beginning of Santa Union. For the 1,700 years since, our mission has never changed: on the night of December 24, we deliver wishes to every child who has been good all year.",
-        "The world, of course, has changed a great deal. There are fewer chimneys, taller buildings, and wish lists full of things I had never heard of. Today, each country's branch Santa looks after their own neighborhoods, and the Union helps every branch keep the same promise. One principle will never change: every gift is made and delivered with care.",
-        "Thank you to every household that leaves out cookies and milk again this year. The reindeer are very much looking forward to the carrots, too."
+        "The world, of course, has changed a great deal. There are fewer chimneys, taller buildings, and wish lists full of things I had never heard of. Today, every neighborhood has its own district Santa, and the Union helps every Santa keep the same promise. Our old friends the reindeer now rest at their sanctuary, while electric sleighs and drones take their place. One principle will never change: every gift is made and delivered with care.",
+        "Thank you to every household that leaves out cookies and milk again this year. Our retired reindeer still love a good carrot, too."
       ],
       "signRole": "Chairman, Santa Union",
       "signName": "Santa Claus"
@@ -168,9 +170,24 @@
           "body": "Moved to a national-branch model in which each country's branch Santa handles local delivery. The Chairman now focuses on running the Union."
         },
         {
+          "year": "1987",
+          "title": "District Santa system",
+          "body": "Local offices and districts are created under each national branch, each district with its own Santa. The era of one Santa per country ends."
+        },
+        {
           "year": "1998",
           "title": "List digitization",
           "body": "The nice list moves from parchment scrolls to the Nice-List Data Center."
+        },
+        {
+          "year": "2019",
+          "title": "Electric sleighs",
+          "body": "Electric sleighs proven on the Canada Branch test track begin rolling out to every branch."
+        },
+        {
+          "year": "2024",
+          "title": "Reindeer Sanctuary opens",
+          "body": "The Union decides to phase reindeer out of flight duty for their welfare and opens the North Pole Reindeer Sanctuary. Delivery drones arrive in island and mountain districts."
         },
         {
           "year": "2026",
@@ -182,7 +199,7 @@
     "network": {
       "eyebrow": "GLOBAL NETWORK",
       "title": "Our Federation & Global Network",
-      "lead": "Under our North Pole headquarters, Santa Union is organized into five regional headquarters and 195 national branches. Each country's branch Santa handles delivery, while the Union manages the list, logistics, and standards.",
+      "lead": "Under our North Pole headquarters, Santa Union is organized into five regional headquarters and 195 national branches. Each branch is divided into local offices and districts, and every district has its own Santa who handles delivery.",
       "hqName": "North Pole Union Headquarters",
       "hqBody": "Office of the Chairman · Gift R&D · Reindeer Operations · Nice-List Data Center · Corporate Support",
       "branchCountLabel": "National branches",
@@ -217,7 +234,8 @@
           "examples": "Australia · New Zealand · Fiji …",
           "body": "Handles our midsummer Christmas. The only HQ authorized to wear shorts in uniform."
         }
-      ]
+      ],
+      "more": "Explore our branches"
     },
     "overview": {
       "eyebrow": "COMPANY OVERVIEW",
@@ -290,27 +308,27 @@
       "logistics": {
         "eyebrow": "BUSINESS 02",
         "title": "Global Sleigh Logistics",
-        "summary": "Delivery is handled by the Santas of our 195 national branches, each covering their own country. The Union coordinates routes, weather, and reindeer for every branch, and branch sleighs depart one after another as midnight moves across the time zones — a relay that covers the whole world in one night.",
+        "summary": "Gifts travel like parcels. They leave the North Pole, pass through regional HQs and national branch terminals, get sorted by district at local offices, and are delivered in one night by 186,000 district Santas, each covering their own area. Our fleet is moving from reindeer to electric sleighs and drones.",
         "stats": [
           {
-            "value": "195",
-            "label": "Branch sleighs (one per branch, nine reindeer each)"
+            "value": "186K",
+            "label": "District Santas"
           },
           {
-            "value": "~32 hrs",
-            "label": "Relay flight time across time zones"
+            "value": "11,800",
+            "label": "Average deliveries per Santa, per night"
           },
           {
-            "value": "0.003 s",
-            "label": "Average time spent per chimney"
+            "value": "64%",
+            "label": "Fleet converted to electric sleighs & drones (2026)"
           }
         ],
         "stepsTitle": "How gifts are delivered",
         "steps": [
-          "Branch routes confirmed",
-          "Branches depart in time-zone order",
-          "Chimney entry & gift placement",
-          "Cookie & milk pickup"
+          "HQ dispatch",
+          "Branch terminal",
+          "District sorting & loading",
+          "District Santa delivery"
         ]
       },
       "nicelist": {
@@ -481,7 +499,7 @@
         },
         {
           "team": "Reindeer Operations",
-          "body": "Coordinate routes and weather for 195 branch sleighs, and manage reindeer health and flight schedules."
+          "body": "Coordinate routes and weather from branch terminals down to each district, run the electric sleigh and drone fleet, and look after our retired reindeer."
         },
         {
           "team": "Nice-List Data Center",
@@ -493,7 +511,7 @@
         }
       ],
       "branchTitle": "National branches",
-      "branchBody": "Work alongside your country's branch Santa to prepare local deliveries. Branch teams know their region's chimneys and holiday traditions better than anyone."
+      "branchBody": "Work alongside district Santas at national branches and local offices to prepare deliveries. Branch teams know their region's chimneys and holiday traditions better than anyone."
     },
     "talent": {
       "eyebrow": "WHO WE ARE LOOKING FOR",
@@ -528,10 +546,10 @@
         },
         {
           "team": "Reindeer Operations",
-          "title": "Reindeer Condition Manager",
+          "title": "Retired Reindeer Care Manager",
           "location": "North Pole HQ",
           "type": "Full-time",
-          "body": "Check every reindeer's health before flight. Must not be allergic to carrots."
+          "body": "Look after the health and diet of our sanctuary reindeer. Must not be allergic to carrots."
         },
         {
           "team": "Nice-List Data Center",
@@ -559,7 +577,14 @@
           "title": "Midsummer Sleigh Cooling Engineer",
           "location": "Australia Branch",
           "type": "Full-time",
-          "body": "Design sleigh cooling so reindeer can fly comfortably at 35°C."
+          "body": "Design cooling systems that keep electric sleigh batteries from overheating at 35°C."
+        },
+        {
+          "team": "National Branches",
+          "title": "District Santa (Delivery)",
+          "location": "Districts worldwide",
+          "type": "Full-time · Seasonal contract",
+          "body": "Deliver every gift in your assigned district. Electric sleigh license and drone certification preferred. Must be able to smile even when customers aren't friendly."
         }
       ]
     },
@@ -690,10 +715,10 @@
     "items": [
       {
         "question": "Who delivers to my home?",
-        "answer": "Your country's national branch Santa. Branches operate under our continental HQs, with 195 locations worldwide.",
+        "answer": "The district Santa covering your address. Districts are managed by local offices under each national branch.",
         "link": {
-          "label": "See our structure",
-          "path": "/about#network"
+          "label": "Explore our branches",
+          "path": "/branches"
         }
       },
       {
@@ -710,7 +735,19 @@
       },
       {
         "question": "I got into a little trouble this year. Is that okay?",
-        "answer": "It's not too late. The final list is locked in on the night of December 24. And every record resets on January 1, so everyone gets a fresh start."
+        "answer": "It's not too late. The final list is locked in on the night of December 24. And every record resets on January 1, so everyone gets a fresh start.",
+        "link": {
+          "label": "See the sanction rules",
+          "path": "/rules/regulations/conduct#article-2"
+        }
+      },
+      {
+        "question": "Until what age can I receive gifts?",
+        "answer": "From age 3 until you stop believing in Santa — 13 on average. After that, if you stay nice and keep believing, you're entered into the extended-eligibility lottery.",
+        "link": {
+          "label": "See eligibility rules",
+          "path": "/rules/regulations/eligibility#article-3"
+        }
       },
       {
         "question": "Will I get a reply to my wish letter?",
@@ -734,7 +771,11 @@
       },
       {
         "question": "We're moving right before Christmas. Where will the gifts go?",
-        "answer": "The Nice-List Data Center checks address changes and forwards them to the branch covering your new home. It's fine if you sent your wish letter from your old address."
+        "answer": "Please file an address change. Your old district Santa will then hand your gift to your new one. If you don't, the gift waits in the trunk of your old district Santa's vehicle.",
+        "link": {
+          "label": "File an address change",
+          "path": "/branches#address"
+        }
       },
       {
         "question": "How can I become an elf?",
@@ -748,5 +789,1161 @@
     "moreTitle": "Didn't find your answer?",
     "moreBody": "Write your question in a wish letter and send it our way.",
     "moreCta": "Write a wish letter"
+  },
+  "branches": {
+    "hero": {
+      "eyebrow": "BRANCHES",
+      "title": "A global union,\ndelivering neighborhood by neighborhood.",
+      "lead": "From the North Pole headquarters down to the district Santa, Santa Union runs on five levels. Your neighborhood's gifts are delivered by your neighborhood's district Santa."
+    },
+    "tiers": {
+      "eyebrow": "ORGANIZATION",
+      "title": "How the Union Is Organized",
+      "lead": "The higher levels set the standards. The lower levels do the delivering.",
+      "items": [
+        {
+          "name": "North Pole HQ",
+          "count": "1",
+          "unit": "site",
+          "body": "Manages the nice list, the gift rulebook, and the blacklist. Every gift is made in the HQ elf workshops."
+        },
+        {
+          "name": "Regional HQs",
+          "count": "5",
+          "unit": "regions",
+          "body": "Split outgoing gifts by continent and coordinate flights and weather between continents."
+        },
+        {
+          "name": "National branches",
+          "count": "195",
+          "unit": "branches",
+          "body": "Receive gifts at the branch terminal and send them on to offices. Each sets delivery methods to fit local chimneys and holiday customs."
+        },
+        {
+          "name": "Local offices",
+          "count": "4,812",
+          "unit": "offices",
+          "body": "Draw district lines and assign Santas. Offices also maintain delivery vehicles and hold gifts whose addresses weren't updated."
+        },
+        {
+          "name": "District Santas",
+          "count": "186K",
+          "unit": "Santas",
+          "body": "Each covers one district and delivers the gifts in person — about 11,800 per Santa, in a single night."
+        }
+      ]
+    },
+    "flow": {
+      "eyebrow": "HOW GIFTS ARE ASSIGNED",
+      "title": "How a Gift Finds Its Santa",
+      "lead": "Santa's gifts travel the same route as any parcel. The difference is that the whole trip happens in one night.",
+      "steps": [
+        {
+          "title": "List finalized",
+          "body": "On December 24, the Nice-List Data Center locks in the final list."
+        },
+        {
+          "title": "HQ dispatch",
+          "body": "Wrapped gifts leave the elf workshops for the regional HQs."
+        },
+        {
+          "title": "Branch terminal",
+          "body": "National branch terminals sort gifts by office."
+        },
+        {
+          "title": "District loading",
+          "body": "Offices confirm each address and load the district Santa's vehicle."
+        },
+        {
+          "title": "District delivery",
+          "body": "District Santas make their rounds."
+        }
+      ]
+    },
+    "directory": {
+      "eyebrow": "BRANCH DIRECTORY",
+      "title": "Branch Directory",
+      "lead": "One national branch from each regional HQ, with its offices and district Santas. District names are the Union's internal designations.",
+      "officesLabel": "offices",
+      "districtsLabel": "districts",
+      "householdsLabel": "Households",
+      "vehicleLabel": "Vehicle",
+      "yearsLabel": "Service",
+      "yearsFormat": "{years} yrs",
+      "vehicles": {
+        "ev": "Electric sleigh",
+        "drone": "Delivery drone",
+        "reindeer": "Reindeer sleigh (retiring this year)",
+        "wheel": "Wheeled sleigh",
+        "cargoBike": "Electric cargo bike",
+        "boat": "Sleigh boat"
+      },
+      "branches": [
+        {
+          "region": "Europe HQ",
+          "name": "Finland Branch",
+          "body": "The branch closest to Union headquarters. It also delivers to the children of HQ elves.",
+          "offices": [
+            {
+              "name": "Lapland Office",
+              "body": "The snowiest office, and home to the Union's last reindeer-sleigh district.",
+              "districts": [
+                {
+                  "name": "Birch District 3",
+                  "santa": "Santa Eino",
+                  "households": "2,140",
+                  "vehicle": "ev",
+                  "years": "31",
+                  "note": "Last of the reindeer-era generation. Still shouts \"Giddy-up!\" at takeoff."
+                },
+                {
+                  "name": "Aurora Hill District 1",
+                  "santa": "Santa Aino",
+                  "households": "1,860",
+                  "vehicle": "reindeer",
+                  "years": "12",
+                  "note": "The Union's last reindeer-sleigh district. After this season, its two reindeer retire to the sanctuary."
+                }
+              ]
+            },
+            {
+              "name": "South Coast Office",
+              "body": "An office of harbors and islands. The island districts are covered by delivery drones.",
+              "districts": [
+                {
+                  "name": "Lighthouse Isles District",
+                  "santa": "Santa Marja",
+                  "households": "640",
+                  "vehicle": "drone",
+                  "years": "6",
+                  "note": "Covers 37 islands with 12 drones. Hardest part of the job: airspace talks with the seagulls."
+                },
+                {
+                  "name": "Harbor District 7",
+                  "santa": "Santa Juha",
+                  "households": "13,900",
+                  "vehicle": "cargoBike",
+                  "years": "9",
+                  "note": "Apartment-dense. Waiting for elevators takes up 40% of delivery time."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "region": "Asia HQ",
+          "name": "India Branch",
+          "body": "The branch serving the most children in the Union, with the most district Santas.",
+          "offices": [
+            {
+              "name": "Northern Highlands Office",
+              "body": "Has districts at 4,000 m above sea level. Oxygen canisters are standard issue.",
+              "districts": [
+                {
+                  "name": "Snowpeak District 2",
+                  "santa": "Santa Tenzin",
+                  "households": "980",
+                  "vehicle": "drone",
+                  "years": "14",
+                  "note": "Delivers on foot when the drones can't fly. Most steps walked in the Union."
+                },
+                {
+                  "name": "Tea Garden District 5",
+                  "santa": "Santa Asha",
+                  "households": "4,300",
+                  "vehicle": "ev",
+                  "years": "8",
+                  "note": "The only Santa who gets tea instead of cookies. Leaves a pouch of tea leaves beside every gift."
+                }
+              ]
+            },
+            {
+              "name": "Southern Metro Office",
+              "body": "The most populous office. A single district here is the size of a small country's branch.",
+              "districts": [
+                {
+                  "name": "Market Lane District 11",
+                  "santa": "Santa Ravi",
+                  "households": "21,500",
+                  "vehicle": "cargoBike",
+                  "years": "17",
+                  "note": "The lanes are too narrow for a sleigh. Holds the Union record for most deliveries."
+                },
+                {
+                  "name": "New Town District 4",
+                  "santa": "Santa Priya",
+                  "households": "18,200",
+                  "vehicle": "drone",
+                  "years": "3",
+                  "note": "A third-year Santa who mapped every rooftop drone pad herself. This year's office rookie award winner."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "region": "Americas HQ",
+          "name": "Canada Branch",
+          "body": "Once home to a reindeer training ground, now used as an electric-sleigh test track.",
+          "offices": [
+            {
+              "name": "Northern Tundra Office",
+              "body": "A single district here is bigger than many countries.",
+              "districts": [
+                {
+                  "name": "Frozen Lake District",
+                  "santa": "Santa Maureen",
+                  "households": "310",
+                  "vehicle": "ev",
+                  "years": "26",
+                  "note": "Homes are 41 km apart on average. Packs three thermoses of hot chocolate."
+                },
+                {
+                  "name": "Northern Lights Village 2",
+                  "santa": "Santa Aki",
+                  "households": "520",
+                  "vehicle": "ev",
+                  "years": "18",
+                  "note": "Everyone here knows everyone, so the disguise matters most."
+                }
+              ]
+            },
+            {
+              "name": "Lakeshore Office",
+              "body": "Snow and city side by side. Vehicles switch once the lake freezes.",
+              "districts": [
+                {
+                  "name": "Maple Road District 6",
+                  "santa": "Santa Luc",
+                  "households": "9,700",
+                  "vehicle": "ev",
+                  "years": "11",
+                  "note": "Holds the most gifts with un-updated addresses in the office. A bigger trunk has been requested."
+                },
+                {
+                  "name": "Lakeshore District 3",
+                  "santa": "Santa Daniela",
+                  "households": "7,400",
+                  "vehicle": "boat",
+                  "years": "5",
+                  "note": "Sleigh boat before the lake freezes, electric sleigh after."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "region": "Africa & Middle East HQ",
+          "name": "Kenya Branch",
+          "body": "The first branch to introduce wheeled sleighs for places without snow.",
+          "offices": [
+            {
+              "name": "Savanna Office",
+              "body": "Plans its routes around animal migration paths.",
+              "districts": [
+                {
+                  "name": "Acacia District 1",
+                  "santa": "Santa Wanjiru",
+                  "households": "2,900",
+                  "vehicle": "wheel",
+                  "years": "19",
+                  "note": "Office rule: never fly higher than the giraffes. The giraffes complained."
+                },
+                {
+                  "name": "Waterhole District",
+                  "santa": "Santa Otieno",
+                  "households": "1,750",
+                  "vehicle": "drone",
+                  "years": "7",
+                  "note": "Flies low-noise propellers so the elephants don't startle."
+                }
+              ]
+            },
+            {
+              "name": "Coast Office",
+              "body": "Where the sea meets the old town. Flat roofs are common.",
+              "districts": [
+                {
+                  "name": "Coral Beach District 2",
+                  "santa": "Santa Amina",
+                  "households": "6,100",
+                  "vehicle": "boat",
+                  "years": "10",
+                  "note": "The only district that waterproofs every gift."
+                },
+                {
+                  "name": "Old Town District 5",
+                  "santa": "Santa Baraka",
+                  "households": "12,300",
+                  "vehicle": "cargoBike",
+                  "years": "15",
+                  "note": "Uses rooftop stairs instead of chimneys. Most stairs climbed in the Union."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "region": "Oceania HQ",
+          "name": "Australia Branch",
+          "body": "Celebrates Christmas in midsummer. Uniform shorts are officially permitted.",
+          "offices": [
+            {
+              "name": "Outback Office",
+              "body": "The office with the longest distances between districts, and the first to run long-range drone delivery.",
+              "districts": [
+                {
+                  "name": "Red Desert District",
+                  "santa": "Santa Jarrah",
+                  "households": "180",
+                  "vehicle": "drone",
+                  "years": "22",
+                  "note": "Only 180 households, but the longest route in the Union."
+                },
+                {
+                  "name": "Eucalyptus District 4",
+                  "santa": "Santa Chloe",
+                  "households": "2,600",
+                  "vehicle": "ev",
+                  "years": "4",
+                  "note": "First Santa to fit a sleigh with air conditioning. It's now standard across the office."
+                }
+              ]
+            },
+            {
+              "name": "Beach City Office",
+              "body": "A city office with beaches and a busy harbor.",
+              "districts": [
+                {
+                  "name": "Surf Beach District 3",
+                  "santa": "Santa Mia",
+                  "households": "8,800",
+                  "vehicle": "cargoBike",
+                  "years": "6",
+                  "note": "Goes straight to the surf after the last delivery. Approved by the office."
+                },
+                {
+                  "name": "Harbour District 9",
+                  "santa": "Santa Owen",
+                  "households": "15,600",
+                  "vehicle": "boat",
+                  "years": "13",
+                  "note": "Pauses deliveries during the Christmas Eve fireworks. Not out of fear — to watch."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "address": {
+      "eyebrow": "ADDRESS CHANGE",
+      "title": "Change of Address",
+      "lead": "Moved but didn't update your address? Your gift is waiting in the trunk of your old district Santa's vehicle.",
+      "trunkValue": "380K",
+      "trunkLabel": "Gifts currently waiting in district Santas' trunks",
+      "trunkFootnote": "* As of December 1, 2026. Most are handed over as soon as an address change is filed.",
+      "form": {
+        "title": "Change of Address Form",
+        "nicknameLabel": "Nickname",
+        "nicknamePlaceholder": "e.g. MovingKid",
+        "nicknameHint": "Please use a nickname, not your real name.",
+        "fromLabel": "Previous district",
+        "toLabel": "New district",
+        "selectPlaceholder": "Choose a district",
+        "privacyNotice": "No real address needed. Santa Union only needs your district. Santa already knows the rest.",
+        "submit": "File Address Change"
+      },
+      "errors": {
+        "nicknameRequired": "Please enter a nickname.",
+        "nicknameTooLong": "Nicknames can be up to 20 characters.",
+        "noContactInfo": "Please leave out phone numbers and emails. Santa already knows.",
+        "noLinks": "Links aren't allowed.",
+        "districtRequired": "Please choose a district.",
+        "sameDistrict": "The previous and new districts are the same.",
+        "invalid": "Please check what you entered."
+      },
+      "success": {
+        "eyebrow": "RECEIPT",
+        "title": "Your address change has been filed.",
+        "receiptLabel": "Receipt number",
+        "body": "Any gift waiting in the trunk of the {from} Santa will be handed over to the {to} Santa before the night of December 24.",
+        "save": "Save receipt as image",
+        "saving": "Creating image…",
+        "saveFailed": "We couldn't create the image. Please take a screenshot instead.",
+        "again": "File another",
+        "image": {
+          "title": "Address Change Receipt",
+          "receipt": "Receipt no.",
+          "from": "Filed by",
+          "previous": "Previous",
+          "next": "New",
+          "date": "Date",
+          "signRole": "Chairman, Santa Union",
+          "footer": "Santa Union Address Desk · 1 Lapland Campus, North Pole"
+        }
+      },
+      "fileName": "santa-union-address-change"
+    }
+  },
+  "rules": {
+    "portal": {
+      "orgName": "Santa Union",
+      "siteName": "Rules",
+      "backHome": "Santa Union website",
+      "menuOpen": "Rules menu",
+      "breadcrumbHome": "Home",
+      "nav": {
+        "regulations": "Regulations",
+        "updates": "Recent Changes",
+        "notices": "Notices",
+        "search": "Search"
+      },
+      "footerAddress": "1 Lapland Campus, North Pole · Legal Office, Rules Management Team",
+      "footerContact": "Rules inquiries: chimney ext. 1225 (hard to reach in December)",
+      "footerCopyright": "COPYRIGHT© SANTA UNION. ALL RIGHTS RESERVED. A fictional rulebook, made for fun."
+    },
+    "home": {
+      "title": "Santa Union Rules",
+      "lead": "Read every article, regulation, bylaw and guideline of the Santa Union in one place.",
+      "searchLabel": "Search the rules",
+      "searchPlaceholder": "Enter a regulation title or text",
+      "searchSubmit": "Search",
+      "more": "More +",
+      "regulationsTitle": "Regulations",
+      "regulationCountFormat": "{count}",
+      "updatesTitle": "Recent Changes",
+      "noticesTitle": "Notices",
+      "shortcutsTitle": "Related websites",
+      "shortcuts": [
+        {
+          "label": "Santa Union website",
+          "path": "/"
+        },
+        {
+          "label": "Branches",
+          "path": "/branches"
+        },
+        {
+          "label": "Address change",
+          "path": "/branches#address"
+        },
+        {
+          "label": "Wish letters",
+          "path": "/wish"
+        }
+      ]
+    },
+    "regulationsPage": {
+      "title": "Regulations",
+      "treeLabel": "Regulation categories",
+      "lead": "Open a category and pick a regulation. The number before each title is its regulation number."
+    },
+    "detail": {
+      "code": "No.",
+      "enacted": "Enacted",
+      "amended": "Last amended",
+      "department": "Department",
+      "contact": "Contact",
+      "print": "Print",
+      "history": "Amendment history",
+      "addendaTitle": "Supplementary Provisions"
+    },
+    "updatesPage": {
+      "title": "Recent Changes",
+      "totalFormat": "{count} posts in total",
+      "numberHeader": "No.",
+      "nameHeader": "Regulation",
+      "statusHeader": "Status",
+      "dateHeader": "Date",
+      "linkHeader": "Full text",
+      "viewAll": "View full text",
+      "repealedLink": "Repealed",
+      "statuses": {
+        "enacted": "Enacted",
+        "amended": "Amended",
+        "repealed": "Repealed"
+      }
+    },
+    "noticesPage": {
+      "title": "Notices"
+    },
+    "searchPage": {
+      "title": "Search",
+      "label": "Search term",
+      "placeholder": "e.g. trunk, blacklist, 13",
+      "submit": "Search",
+      "scopeLabel": "Search in",
+      "scopes": {
+        "all": "Everything",
+        "title": "Titles",
+        "body": "Article text"
+      },
+      "resultFormat": "{count} results for '{query}'",
+      "titleMatches": "Titles",
+      "bodyMatches": "Articles",
+      "empty": "No results. Try another word.",
+      "indexTitle": "All regulations, A to Z",
+      "loading": "Searching…"
+    },
+    "categories": [
+      {
+        "id": "1",
+        "name": "Charter"
+      },
+      {
+        "id": "2",
+        "name": "Gift Eligibility"
+      },
+      {
+        "id": "3",
+        "name": "Conduct and Sanctions"
+      },
+      {
+        "id": "4",
+        "name": "Delivery"
+      },
+      {
+        "id": "5",
+        "name": "Personnel"
+      }
+    ],
+    "regulations": [
+      {
+        "id": "charter",
+        "code": "1-1",
+        "category": "1",
+        "title": "Santa Union Charter",
+        "department": "Board Secretariat, Headquarters",
+        "contact": "Chimney ext. 0001",
+        "enacted": "1823-12-01",
+        "amended": "1987-12-01",
+        "articles": [
+          {
+            "id": "article-1",
+            "number": "Article 1",
+            "title": "Purpose",
+            "clauses": [
+              "This Charter sets out the basic rules for how the Santa Union (the \"Union\") is organized and run."
+            ]
+          },
+          {
+            "id": "article-2",
+            "number": "Article 2",
+            "title": "Name and Seat",
+            "clauses": [
+              "The Union is called the \"Santa Union.\"",
+              "Its headquarters is at 1 Lapland Campus, North Pole."
+            ]
+          },
+          {
+            "id": "article-3",
+            "number": "Article 3",
+            "title": "Business",
+            "clauses": [
+              "The Union makes gifts and delivers them to children around the world.",
+              "The Union runs the vehicles, drones and reindeer retirement farm that delivery requires."
+            ]
+          },
+          {
+            "id": "article-4",
+            "number": "Article 4",
+            "title": "Organization",
+            "clauses": [
+              "The Union has five tiers: headquarters, continental offices, national branches, regional offices and district Santas.",
+              "The Board decides each unit's territory and headcount."
+            ],
+            "history": "<Amended Dec 1, 1987>"
+          },
+          {
+            "id": "article-5",
+            "number": "Article 5",
+            "title": "Board",
+            "clauses": [
+              "Major matters are decided by the Board: the Chair and the heads of the five continental offices.",
+              "The Board meets every January 2. Everyone sleeps on January 1."
+            ]
+          }
+        ],
+        "addenda": [
+          {
+            "title": "Supplementary Provision <Dec 1, 1823>",
+            "body": "This Charter takes effect on the day it is announced."
+          },
+          {
+            "title": "Supplementary Provision <Dec 1, 1987>",
+            "body": "The amended Article 4 takes effect when the district Santa system begins."
+          }
+        ]
+      },
+      {
+        "id": "eligibility",
+        "code": "2-1",
+        "category": "2",
+        "title": "Gift Eligibility Regulation",
+        "department": "Nice List Data Center, Headquarters",
+        "contact": "Chimney ext. 1203",
+        "enacted": "1823-12-01",
+        "amended": "2026-11-01",
+        "articles": [
+          {
+            "id": "article-1",
+            "number": "Article 1",
+            "title": "Purpose",
+            "clauses": [
+              "This Regulation sets out who may receive gifts delivered by the Union and how that is decided."
+            ]
+          },
+          {
+            "id": "article-2",
+            "number": "Article 2",
+            "title": "Definitions",
+            "clauses": [
+              "\"Recipient\" means a person eligible to receive a gift.",
+              "\"Believing age\" means the last age at which a person truly believes, deep down, that Santa is real."
+            ]
+          },
+          {
+            "id": "article-3",
+            "number": "Article 3",
+            "title": "Standard Eligibility Age",
+            "clauses": [
+              "Gifts may be received from age 3 until the believing age.",
+              "Believing age varies by person; the Union treats the statistical average, 13, as the end of standard eligibility.",
+              "Children under 3 are excluded, as Gift R&D research shows they prefer the box to the gift."
+            ]
+          },
+          {
+            "id": "article-4",
+            "number": "Article 4",
+            "title": "Extended Eligibility",
+            "clauses": [
+              "People past the standard age enter the extended draw if they are judged nice that year and believe in Santa.",
+              "Merely saying \"I believe in Santa\" does not count. The Nice List Data Center decides.",
+              "The Board sets the odds each year. The 2026 season odds are shown below."
+            ],
+            "history": "<Amended Nov 1, 2026>",
+            "table": "odds"
+          },
+          {
+            "id": "article-5",
+            "number": "Article 5",
+            "title": "Annual Reset",
+            "clauses": [
+              "Nice judgments and sanction records reset every January 1. Blacklist entries do not reset."
+            ]
+          },
+          {
+            "id": "article-6",
+            "number": "Article 6",
+            "title": "Appeals",
+            "clauses": [
+              "Anyone who disagrees with a judgment may explain why in a wish letter. The reply arrives as the gift on the night of December 24."
+            ]
+          }
+        ],
+        "addenda": [
+          {
+            "title": "Supplementary Provision <Dec 1, 1823>",
+            "body": "This Regulation takes effect on December 1, 1823."
+          },
+          {
+            "title": "Supplementary Provision <Nov 1, 2026>",
+            "body": "The odds table in Article 4(3) applies from the 2026 season."
+          }
+        ]
+      },
+      {
+        "id": "conduct",
+        "code": "3-1",
+        "category": "3",
+        "title": "Conduct and Sanctions Regulation",
+        "department": "Ethics Committee, Headquarters",
+        "contact": "Chimney ext. 1204",
+        "enacted": "1902-12-01",
+        "amended": "2025-12-01",
+        "articles": [
+          {
+            "id": "article-1",
+            "number": "Article 1",
+            "title": "Purpose",
+            "clauses": [
+              "This Regulation sets out standards of conduct for recipients and the sanctions that follow."
+            ]
+          },
+          {
+            "id": "article-2",
+            "number": "Article 2",
+            "title": "Sanction Levels",
+            "clauses": [
+              "Sanctions come in the five levels below, weighing both how serious and how repeated the behavior is."
+            ],
+            "table": "sanctions"
+          },
+          {
+            "id": "article-3",
+            "number": "Article 3",
+            "title": "Behavior Not Sanctioned",
+            "clauses": [
+              "Being unfriendly to your district Santa (not returning a greeting, opening the door slowly) is not sanctioned, though it may hurt the Santa's feelings a little.",
+              "Doubting that Santa is real and not leaving cookies are not sanctioned either."
+            ],
+            "history": "<Added Dec 1, 2025>"
+          },
+          {
+            "id": "article-4",
+            "number": "Article 4",
+            "title": "Deciding Sanctions",
+            "clauses": [
+              "Levels 1 to 4 are reported by the district Santa and confirmed by the regional office head.",
+              "Level 5 follows the Blacklist Bylaw."
+            ]
+          }
+        ],
+        "addenda": [
+          {
+            "title": "Supplementary Provision <Dec 1, 1902>",
+            "body": "This Regulation takes effect on December 1, 1902."
+          },
+          {
+            "title": "Supplementary Provision <Dec 1, 2025>",
+            "body": "Article 3 takes effect on announcement, and all earlier sanctions for unfriendliness are withdrawn."
+          }
+        ]
+      },
+      {
+        "id": "blacklist",
+        "code": "3-2",
+        "category": "3",
+        "title": "Blacklist Bylaw",
+        "department": "Legal Office, Headquarters",
+        "contact": "Chimney ext. 1205",
+        "enacted": "1958-12-01",
+        "amended": "2026-12-10",
+        "articles": [
+          {
+            "id": "article-1",
+            "number": "Article 1",
+            "title": "Purpose",
+            "clauses": [
+              "This Bylaw sets out how the level 5 sanction (the blacklist) in Article 2 of the Conduct and Sanctions Regulation is run."
+            ]
+          },
+          {
+            "id": "article-2",
+            "number": "Article 2",
+            "title": "Listing",
+            "clauses": [
+              "Level 5 behavior, such as assaulting a Santa, stealing a delivery vehicle or harassing reindeer, is listed after a district Santa's report and headquarters review.",
+              "Listed people cannot receive gifts."
+            ]
+          },
+          {
+            "id": "article-3",
+            "number": "Article 3",
+            "title": "Sharing",
+            "clauses": [
+              "Headquarters keeps the blacklist and shares it with all 195 national branches.",
+              "A listing stays in place after moving house or moving country."
+            ]
+          },
+          {
+            "id": "article-4",
+            "number": "Article 4",
+            "title": "Confidentiality and Lookup",
+            "clauses": [
+              "The blacklist is not made public.",
+              "The blacklist lookup on this site always shows \"No record found.\" Whether you are really listed becomes clear on the morning of December 25."
+            ],
+            "history": "<Added Dec 10, 2026>"
+          },
+          {
+            "id": "article-5",
+            "number": "Article 5",
+            "title": "Removal",
+            "clauses": [
+              "After five straight years of nice judgments and a handwritten apology to the Santa harmed, a person may apply for removal.",
+              "The apology takes effect when that Santa reads it and nods."
+            ]
+          }
+        ],
+        "addenda": [
+          {
+            "title": "Supplementary Provision <Dec 1, 1958>",
+            "body": "This Bylaw takes effect on December 1, 1958."
+          },
+          {
+            "title": "Supplementary Provision <Dec 10, 2026>",
+            "body": "Article 4 takes effect on announcement."
+          }
+        ]
+      },
+      {
+        "id": "delivery",
+        "code": "4-1",
+        "category": "4",
+        "title": "Gift Delivery Regulation",
+        "department": "Logistics Division, Headquarters",
+        "contact": "Chimney ext. 1224",
+        "enacted": "1823-12-01",
+        "amended": "2026-09-01",
+        "articles": [
+          {
+            "id": "article-1",
+            "number": "Article 1",
+            "title": "Purpose",
+            "clauses": [
+              "This Regulation covers how gifts are assigned, delivered and stored."
+            ]
+          },
+          {
+            "id": "article-2",
+            "number": "Article 2",
+            "title": "Who Delivers",
+            "clauses": [
+              "Gifts are delivered by the district Santa responsible for the recipient's address.",
+              "National branches fix each district's volume by December 1 every year and assign it to regional offices."
+            ]
+          },
+          {
+            "id": "article-3",
+            "number": "Article 3",
+            "title": "Delivery Hours",
+            "clauses": [
+              "Delivery runs from sunset on December 24 to sunrise on December 25, local time."
+            ]
+          },
+          {
+            "id": "article-4",
+            "number": "Article 4",
+            "title": "Address Updates",
+            "clauses": [
+              "Recipients who move must report the new address before December 24.",
+              "Gifts with an outdated address are kept in the trunk of the old district's Santa, then handed to the new district's Santa once the change is filed.",
+              "Trunk storage lasts at most 364 days. After that, gifts go back to the elf workshop and only get a new ribbon."
+            ]
+          },
+          {
+            "id": "article-5",
+            "number": "Article 5",
+            "title": "If the Recipient Is Awake",
+            "clauses": [
+              "If the recipient is awake at delivery time, the district Santa delivers to the next house first and comes back."
+            ],
+            "history": "<Added Sep 1, 2026>"
+          }
+        ],
+        "addenda": [
+          {
+            "title": "Supplementary Provision <Dec 1, 1823>",
+            "body": "This Regulation takes effect on December 1, 1823."
+          },
+          {
+            "title": "Supplementary Provision <Sep 1, 2026>",
+            "body": "Article 5 applies from the 2026 delivery season."
+          }
+        ]
+      },
+      {
+        "id": "vehicles",
+        "code": "4-2",
+        "category": "4",
+        "title": "Delivery Vehicles and Reindeer Retirement Guideline",
+        "department": "Fleet Office, Headquarters",
+        "contact": "Chimney ext. 1226",
+        "enacted": "2019-11-01",
+        "amended": "2024-11-01",
+        "articles": [
+          {
+            "id": "article-1",
+            "number": "Article 1",
+            "title": "Purpose",
+            "clauses": [
+              "This Guideline covers delivery vehicles and the retirement of reindeer from flight duty."
+            ]
+          },
+          {
+            "id": "article-2",
+            "number": "Article 2",
+            "title": "Delivery Vehicles",
+            "clauses": [
+              "National branches choose vehicles that suit local conditions.",
+              "Approved vehicles are EV sleighs, delivery drones, wheeled sleighs, electric cargo bikes and sleigh boats."
+            ]
+          },
+          {
+            "id": "article-3",
+            "number": "Article 3",
+            "title": "Drone Operation",
+            "clauses": [
+              "Delivery drones follow the aviation rules of the country they fly in.",
+              "Drones do not fly low over wildlife."
+            ]
+          },
+          {
+            "id": "article-4",
+            "number": "Article 4",
+            "title": "Reindeer Retirement",
+            "clauses": [
+              "For animal welfare, reindeer retire from flight duty in stages.",
+              "Retired reindeer live at the Arctic Reindeer Retirement Farm."
+            ],
+            "history": "<Amended Nov 1, 2024>"
+          },
+          {
+            "id": "article-5",
+            "number": "Article 5",
+            "title": "Care of Retired Reindeer",
+            "clauses": [
+              "Retired reindeer get all the moss they want.",
+              "A retired reindeer consents to a photo only if it does not turn its head away."
+            ],
+            "history": "<Added Nov 1, 2024>"
+          }
+        ],
+        "addenda": [
+          {
+            "title": "Supplementary Provision <Nov 1, 2019>",
+            "body": "This Guideline takes effect on November 1, 2019."
+          },
+          {
+            "title": "Supplementary Provision <Nov 1, 2024>",
+            "body": "The Reindeer Flight Duty Regulation is repealed as this Guideline takes effect."
+          }
+        ]
+      },
+      {
+        "id": "district-santa",
+        "code": "5-1",
+        "category": "5",
+        "title": "District Santa Service Regulation",
+        "department": "HR and General Affairs, Headquarters",
+        "contact": "Chimney ext. 1207",
+        "enacted": "1987-12-01",
+        "amended": "2026-12-01",
+        "articles": [
+          {
+            "id": "article-1",
+            "number": "Article 1",
+            "title": "Purpose",
+            "clauses": [
+              "This Regulation covers the duties of district Santas working under regional offices."
+            ]
+          },
+          {
+            "id": "article-2",
+            "number": "Article 2",
+            "title": "Duties",
+            "clauses": [
+              "District Santas deliver the gifts assigned to their district.",
+              "Outside the delivery season, they check address changes in their district and tidy their trunks."
+            ]
+          },
+          {
+            "id": "article-3",
+            "number": "Article 3",
+            "title": "Snacks",
+            "clauses": [
+              "During delivery, a district Santa may eat up to one cookie left out per house.",
+              "Milk is limited to half a glass per house, as there are many houses to go."
+            ],
+            "history": "<Amended Dec 1, 2026>"
+          },
+          {
+            "id": "article-4",
+            "number": "Article 4",
+            "title": "Unfriendly Residents",
+            "clauses": [
+              "Even when residents are unfriendly, district Santas deliver with a smile.",
+              "District Santas whose feelings are hurt may use the regional office counseling room."
+            ]
+          },
+          {
+            "id": "article-5",
+            "number": "Article 5",
+            "title": "Reporting Assault",
+            "clauses": [
+              "A district Santa assaulted during delivery reports it to the regional office head at once. The Blacklist Bylaw governs what follows."
+            ]
+          }
+        ],
+        "addenda": [
+          {
+            "title": "Supplementary Provision <Dec 1, 1987>",
+            "body": "This Regulation takes effect on December 1, 1987."
+          },
+          {
+            "title": "Supplementary Provision <Dec 1, 2026>",
+            "body": "Article 3(2) applies from the 2026 delivery season."
+          }
+        ]
+      }
+    ],
+    "updates": [
+      {
+        "regulation": "blacklist",
+        "title": "Blacklist Bylaw",
+        "status": "amended",
+        "date": "2026-12-10",
+        "reason": "Lookups now always show \"No record found\""
+      },
+      {
+        "regulation": "district-santa",
+        "title": "District Santa Service Regulation",
+        "status": "amended",
+        "date": "2026-12-01",
+        "reason": "Milk limited to half a glass per house"
+      },
+      {
+        "regulation": "eligibility",
+        "title": "Gift Eligibility Regulation",
+        "status": "amended",
+        "date": "2026-11-01",
+        "reason": "2026 extended eligibility odds added"
+      },
+      {
+        "regulation": "delivery",
+        "title": "Gift Delivery Regulation",
+        "status": "amended",
+        "date": "2026-09-01",
+        "reason": "New rule for recipients who are awake"
+      },
+      {
+        "regulation": "conduct",
+        "title": "Conduct and Sanctions Regulation",
+        "status": "amended",
+        "date": "2025-12-01",
+        "reason": "Unfriendliness to Santas no longer sanctioned"
+      },
+      {
+        "title": "Reindeer Flight Duty Regulation",
+        "status": "repealed",
+        "date": "2024-11-01",
+        "reason": "Repealed as reindeer retired"
+      },
+      {
+        "regulation": "vehicles",
+        "title": "Delivery Vehicles and Reindeer Retirement Guideline",
+        "status": "amended",
+        "date": "2024-11-01",
+        "reason": "Retirement farm opened; care of retired reindeer added"
+      },
+      {
+        "regulation": "vehicles",
+        "title": "Delivery Vehicles and Reindeer Retirement Guideline",
+        "status": "enacted",
+        "date": "2019-11-01",
+        "reason": "Enacted with the arrival of EV sleighs"
+      },
+      {
+        "regulation": "district-santa",
+        "title": "District Santa Service Regulation",
+        "status": "enacted",
+        "date": "1987-12-01",
+        "reason": "Enacted with the district Santa system"
+      },
+      {
+        "regulation": "charter",
+        "title": "Santa Union Charter",
+        "status": "amended",
+        "date": "1987-12-01",
+        "reason": "Organization restructured into five tiers"
+      }
+    ],
+    "notices": [
+      {
+        "date": "2026-12-01",
+        "title": "Heavy traffic in December",
+        "body": "Every December, views of the Gift Eligibility Regulation rise fortyfold. If pages load slowly, please try again in a moment."
+      },
+      {
+        "date": "2026-10-20",
+        "title": "How to search the rules",
+        "body": "Search looks through both titles and article text. Open search with no term to see every regulation in order."
+      },
+      {
+        "date": "2026-08-26",
+        "title": "On requests to publish the blacklist",
+        "body": "The blacklist is not made public. See Article 4 of the Blacklist Bylaw for details."
+      }
+    ],
+    "odds": {
+      "caption": "2026 season extended-eligibility odds",
+      "ageHeader": "Age",
+      "oddsHeader": "Odds",
+      "rows": [
+        {
+          "age": "14–16",
+          "odds": "38%"
+        },
+        {
+          "age": "17–19",
+          "odds": "12%"
+        },
+        {
+          "age": "20s",
+          "odds": "3.1%"
+        },
+        {
+          "age": "30s–50s",
+          "odds": "0.7%"
+        },
+        {
+          "age": "60+",
+          "odds": "9%"
+        }
+      ],
+      "note": "* Odds rise again at 60+, since many start believing again alongside their grandchildren."
+    },
+    "sanctions": {
+      "caption": "Sanction levels",
+      "levelHeader": "Level",
+      "nameHeader": "Sanction",
+      "examplesHeader": "Examples",
+      "effectHeader": "Effect",
+      "rows": [
+        {
+          "level": "1",
+          "name": "Note",
+          "examples": "Skipping tooth-brushing, picky eating, teasing a sibling",
+          "effect": "A note on file. No effect on gifts."
+        },
+        {
+          "level": "2",
+          "name": "Warning",
+          "examples": "Blaming a sibling, eating Santa's cookies first",
+          "effect": "Your gift arrives in plain brown paper."
+        },
+        {
+          "level": "3",
+          "name": "Gift downgrade",
+          "examples": "Blocking the chimney or windows on purpose, setting Santa traps",
+          "effect": "Something close to your wish, but a little disappointing."
+        },
+        {
+          "level": "4",
+          "name": "Coal",
+          "examples": "Damaging delivery vehicles or drones, taking another home's gift",
+          "effect": "1 kg of coal instead of a gift (being replaced with eco-friendly charcoal)."
+        },
+        {
+          "level": "5",
+          "name": "Blacklist",
+          "examples": "Assaulting a Santa, stealing a delivery vehicle, harassing reindeer",
+          "effect": "Eligibility suspended indefinitely and shared with all 195 branches."
+        }
+      ]
+    },
+    "blacklist": {
+      "title": "Blacklist Lookup",
+      "lead": "Headquarters keeps the blacklist, and all 195 national branches share it.",
+      "label": "Nickname",
+      "placeholder": "Nickname to look up",
+      "submit": "Look up",
+      "required": "Please enter a nickname.",
+      "resultTitle": "No record found",
+      "resultBody": "\"{name}\" is not on the blacklist. Keep being nice this year.",
+      "notice": "The list is not public. Under Article 4 of the Blacklist Bylaw, lookups always show \"none.\""
+    }
   }
 }

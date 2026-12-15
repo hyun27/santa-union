@@ -4,11 +4,15 @@ const CODE_LENGTH = 6;
 
 export type RandomBytes = (size: number) => Uint8Array;
 
-/** 예: SU-2026-7K3QXA */
-export function createReceiptNumber(year: number, random: RandomBytes): string {
+/** 예: SU-2026-7K3QXA. 접수 창구마다 앞머리(prefix)를 다르게 쓴다. */
+export function createReceiptNumber(
+  year: number,
+  random: RandomBytes,
+  prefix = "SU",
+): string {
   const code = Array.from(
     random(CODE_LENGTH),
     (byte) => ALPHABET[byte & 31],
   ).join("");
-  return `SU-${year}-${code}`;
+  return `${prefix}-${year}-${code}`;
 }

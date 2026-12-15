@@ -1,16 +1,18 @@
 import santaSignature from "@/assets/signature/santa-claus.png";
-import type { Dictionary } from "@/i18n/dictionaries";
 import { clampLines, wrapText } from "@/lib/wish/wrap-text";
 
-/** 접수증 이미지에 들어갈 내용 */
-export type ReceiptImageData = {
-  receiptNumber: string;
-  nickname: string;
-  wish: string;
-  date: string;
+/** 접수증 이미지에 들어갈 내용. 소원 편지와 주소 변경 신고가 같은 양식을 쓴다. */
+export type ReceiptImageContent = {
+  title: string;
+  /** 접수번호·보낸 사람 같은 항목. 첫 줄은 붉은 글씨로 강조한다. */
+  rows: ReadonlyArray<{ label: string; value: string }>;
+  /** 점선 아래에 들어가는 본문 */
+  body: string;
+  /** 인장에 찍히는 날짜 */
+  stampDate: string;
+  signRole: string;
+  footer: string;
 };
-
-type ImageCopy = Dictionary["wish"]["success"]["image"];
 
 // 휴대폰 사진첩에 잘 맞는 4:5 세로 비율
 const WIDTH = 1080;
@@ -18,12 +20,17 @@ const HEIGHT = 1350;
 const MARGIN = 110;
 const CONTENT_WIDTH = WIDTH - MARGIN * 2;
 
-// 편지 본문이 들어갈 칸. 글이 길면 글자를 줄이고, 그래도 넘치면 말줄임표로 자른다.
-const WISH_TOP = 640;
-const WISH_BOTTOM = 1030;
-const WISH_FONT_MAX = 40;
-const WISH_FONT_MIN = 26;
-const WISH_LINE_HEIGHT = 1.65;
+// 항목 줄. 항목이 많아지면 점선과 본문이 그만큼 아래로 내려간다.
+const ROWS_TOP = 410;
+const ROW_HEIGHT = 62;
+const RULE_GAP = 36;
+const BODY_GAP = 70;
+
+// 본문 칸의 아래 끝. 글이 길면 글자를 줄이고, 그래도 넘치면 말줄임표로 자른다.
+const BODY_BOTTOM = 1030;
+const BODY_FONT_MAX = 40;
+const BODY_FONT_MIN = 26;
+const BODY_LINE_HEIGHT = 1.65;
 
 const COLORS = {
   ivory: "#faf7f0",
@@ -85,7 +92,7 @@ function drawFrame(ctx: CanvasRenderingContext2D) {
   ctx.strokeRect(58, 76, WIDTH - 116, HEIGHT - 134);
 }
 
-function drawHeader(ctx: CanvasRenderingContext2D, copy: ImageCopy) {
+function drawHeader(ctx: CanvasRenderingContext2D, title: string) {
   ctx.textAlign = "left";
   ctx.textBaseline = "alphabetic";
   ctx.fillStyle = COLORS.gold;
@@ -96,59 +103,72 @@ function drawHeader(ctx: CanvasRenderingContext2D, copy: ImageCopy) {
 
   ctx.fillStyle = COLORS.ink;
   ctx.font = font(700, 64);
-  ctx.fillText(copy.title, MARGIN, 275);
+  ctx.fillText(title, MARGIN, 275);
 
   ctx.fillStyle = COLORS.gold;
   ctx.fillRect(MARGIN, 315, 80, 3);
 }
 
-function drawDetails(
+/** 항목을 그리고 그 아래 점선을 긋는다. 본문이 시작할 y를 돌려준다. */
+function drawRows(
   ctx: CanvasRenderingContext2D,
-  copy: ImageCopy,
-  data: ReceiptImageData,
-) {
-  const rows = [
-    { label: copy.receipt, value: data.receiptNumber, color: COLORS.red },
-    { label: copy.from, value: data.nickname, color: COLORS.ink },
-    { label: copy.date, value: data.date, color: COLORS.ink },
-  ];
-  rows.forEach(({ label, value, color }, index) => {
-    const y = 410 + index * 62;
+  rows: ReceiptImageContent["rows"],
+): number {
+  rows.forEach(({ label, value }, index) => {
+    const y = ROWS_TOP + index * ROW_HEIGHT;
     ctx.fillStyle = COLORS.inkSoft;
     ctx.font = font(400, 26);
     ctx.fillText(label, MARGIN, y);
-    ctx.fillStyle = color;
-    ctx.font = font(600, 34);
-    ctx.fillText(value, MARGIN + 220, y);
+    ctx.fillStyle = index === 0 ? COLORS.red : COLORS.ink;
+    fillTextLeftFitted(ctx, value, MARGIN + 220, y, CONTENT_WIDTH - 220);
   });
 
+  const ruleY = ROWS_TOP + (rows.length - 1) * ROW_HEIGHT + RULE_GAP;
   ctx.strokeStyle = COLORS.inkFaint;
   ctx.lineWidth = 2;
   ctx.setLineDash([10, 8]);
   ctx.beginPath();
-  ctx.moveTo(MARGIN, 570);
-  ctx.lineTo(WIDTH - MARGIN, 570);
+  ctx.moveTo(MARGIN, ruleY);
+  ctx.lineTo(WIDTH - MARGIN, ruleY);
   ctx.stroke();
   ctx.setLineDash([]);
+  return ruleY + BODY_GAP;
+}
+
+/** 항목 값이 길면 칸에 맞게 글자를 줄인다. */
+function fillTextLeftFitted(
+  ctx: CanvasRenderingContext2D,
+  text: string,
+  x: number,
+  y: number,
+  maxWidth: number,
+) {
+  let size = 34;
+  ctx.font = font(600, size);
+  while (ctx.measureText(text).width > maxWidth && size > 18) {
+    size -= 1;
+    ctx.font = font(600, size);
+  }
+  ctx.fillText(text, x, y);
 }
 
 /** 들어갈 수 있는 가장 큰 글자 크기를 찾고, 그래도 넘치면 잘라서 그린다. */
-function drawWish(ctx: CanvasRenderingContext2D, wish: string) {
-  const area = WISH_BOTTOM - WISH_TOP;
+function drawBody(ctx: CanvasRenderingContext2D, body: string, top: number) {
+  const area = BODY_BOTTOM - top;
   const layout = (size: number) => {
     ctx.font = font(400, size);
     const lines = wrapText(
-      wish,
+      body,
       CONTENT_WIDTH,
       (t) => ctx.measureText(t).width,
     );
-    return { size, lines, lineHeight: size * WISH_LINE_HEIGHT };
+    return { size, lines, lineHeight: size * BODY_LINE_HEIGHT };
   };
 
-  let current = layout(WISH_FONT_MAX);
+  let current = layout(BODY_FONT_MAX);
   while (
     current.lines.length * current.lineHeight > area &&
-    current.size > WISH_FONT_MIN
+    current.size > BODY_FONT_MIN
   ) {
     current = layout(current.size - 2);
   }
@@ -157,11 +177,7 @@ function drawWish(ctx: CanvasRenderingContext2D, wish: string) {
 
   ctx.fillStyle = COLORS.ink;
   lines.forEach((line, index) => {
-    ctx.fillText(
-      line,
-      MARGIN,
-      WISH_TOP + current.size + index * current.lineHeight,
-    );
+    ctx.fillText(line, MARGIN, top + current.size + index * current.lineHeight);
   });
 }
 
@@ -190,7 +206,7 @@ function drawSeal(ctx: CanvasRenderingContext2D, date: string) {
 
 function drawSignature(
   ctx: CanvasRenderingContext2D,
-  copy: ImageCopy,
+  signRole: string,
   signature: HTMLImageElement,
 ) {
   const width = 270;
@@ -201,22 +217,28 @@ function drawSignature(
   ctx.textAlign = "right";
   ctx.fillStyle = COLORS.inkSoft;
   ctx.font = font(400, 22);
-  ctx.fillText(copy.signRole, x - 10, 1165);
+  ctx.fillText(signRole, x - 10, 1165);
 }
 
-function drawFooter(ctx: CanvasRenderingContext2D, copy: ImageCopy) {
+function drawFooter(ctx: CanvasRenderingContext2D, footer: string) {
   ctx.textAlign = "center";
   ctx.fillStyle = COLORS.inkSoft;
   ctx.font = font(400, 20);
-  ctx.fillText(copy.footer, WIDTH / 2, HEIGHT - 82);
+  ctx.fillText(footer, WIDTH / 2, HEIGHT - 82);
 }
 
 /** 접수증을 PNG로 그린다. 브라우저에서만 쓸 수 있다. */
 export async function createReceiptImage(
-  copy: ImageCopy,
-  data: ReceiptImageData,
+  content: ReceiptImageContent,
 ): Promise<Blob> {
-  const text = Object.values(copy).join("") + Object.values(data).join("");
+  const text = [
+    content.title,
+    ...content.rows.flatMap(({ label, value }) => [label, value]),
+    content.body,
+    content.stampDate,
+    content.signRole,
+    content.footer,
+  ].join("");
   const [signature] = await Promise.all([
     loadImage(santaSignature.src),
     loadFonts(text + "SANTA UNION RECEIVED"),
@@ -229,12 +251,12 @@ export async function createReceiptImage(
   if (!ctx) throw new Error("Canvas 2D is not supported");
 
   drawFrame(ctx);
-  drawHeader(ctx, copy);
-  drawDetails(ctx, copy, data);
-  drawWish(ctx, data.wish);
-  drawSeal(ctx, data.date);
-  drawSignature(ctx, copy, signature);
-  drawFooter(ctx, copy);
+  drawHeader(ctx, content.title);
+  const bodyTop = drawRows(ctx, content.rows);
+  drawBody(ctx, content.body, bodyTop);
+  drawSeal(ctx, content.stampDate);
+  drawSignature(ctx, content.signRole, signature);
+  drawFooter(ctx, content.footer);
 
   return new Promise((resolve, reject) => {
     canvas.toBlob(

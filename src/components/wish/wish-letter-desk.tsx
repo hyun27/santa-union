@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
+import { FormField as Field } from "@/components/form-field";
 import { NICKNAME_MAX, WISH_MAX } from "@/lib/wish/limits";
 import { createReceiptNumber } from "@/lib/wish/receipt";
 import { parseWishForm, type WishFieldErrors } from "@/lib/wish/schema";
@@ -132,40 +133,5 @@ function WishForm({
         {t.form.submit}
       </button>
     </form>
-  );
-}
-
-function Field({
-  id,
-  label,
-  hint,
-  error,
-  children,
-}: {
-  id: string;
-  label: string;
-  hint: string;
-  error?: string;
-  children: (describedBy: string) => React.ReactNode;
-}) {
-  const hintId = `${id}-hint`;
-  const errorId = `${id}-error`;
-  const describedBy = error ? `${hintId} ${errorId}` : hintId;
-
-  return (
-    <div className="mt-8">
-      <label htmlFor={id} className="block text-sm font-semibold">
-        {label}
-      </label>
-      <div className="mt-2">{children(describedBy)}</div>
-      <p id={hintId} className="mt-2 text-xs text-ink/50 tabular-nums">
-        {hint}
-      </p>
-      {error && (
-        <p id={errorId} className="mt-1 text-sm text-santa-red">
-          {error}
-        </p>
-      )}
-    </div>
   );
 }

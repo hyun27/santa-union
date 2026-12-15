@@ -1,9 +1,8 @@
 "use client";
 
-import { useState } from "react";
 import type { Dictionary } from "@/i18n/dictionaries";
+import { useReceiptSave } from "@/components/receipt/use-receipt-save";
 import { Seal } from "@/components/seal";
-import { createReceiptImage, downloadBlob } from "./receipt-image";
 
 /** 접수된 편지. 브라우저 메모리에만 있고, 새로고침하면 사라진다. */
 export type Letter = {
@@ -12,8 +11,6 @@ export type Letter = {
   wish: string;
   date: string;
 };
-
-type SaveState = "idle" | "saving" | "failed";
 
 /** 접수 완료 화면. 기업 접수증처럼 인장을 찍고, 같은 모양의 이미지로 저장할 수 있다. */
 export function WishReceipt({
@@ -27,18 +24,24 @@ export function WishReceipt({
   fileName: string;
   onWriteAnother: () => void;
 }) {
-  const [saveState, setSaveState] = useState<SaveState>("idle");
+  const { saveState, save } = useReceiptSave("wish");
 
-  async function handleSave() {
-    setSaveState("saving");
-    try {
-      const blob = await createReceiptImage(t.image, letter);
-      downloadBlob(blob, `${fileName}-${letter.receiptNumber}.png`);
-      setSaveState("idle");
-    } catch (error) {
-      console.error("[wish] receipt image failed", error);
-      setSaveState("failed");
-    }
+  function handleSave() {
+    void save(
+      {
+        title: t.image.title,
+        rows: [
+          { label: t.image.receipt, value: letter.receiptNumber },
+          { label: t.image.from, value: letter.nickname },
+          { label: t.image.date, value: letter.date },
+        ],
+        body: letter.wish,
+        stampDate: letter.date,
+        signRole: t.image.signRole,
+        footer: t.image.footer,
+      },
+      `${fileName}-${letter.receiptNumber}.png`,
+    );
   }
 
   return (

@@ -1,6 +1,20 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Download } from "@playwright/test";
 
-const PAGES = ["", "/about", "/business", "/careers", "/faq", "/wish"];
+const PAGES = [
+  "",
+  "/about",
+  "/business",
+  "/branches",
+  "/careers",
+  "/faq",
+  "/wish",
+  "/rules",
+  "/rules/regulations",
+  "/rules/regulations/charter",
+  "/rules/updates",
+  "/rules/notices",
+  "/rules/search",
+];
 
 test.describe("언어 자동 이동", () => {
   test("한국어 브라우저로 / 접속 시 /ko/로 이동", async ({ browser }) => {
@@ -187,14 +201,7 @@ test.describe("소원 편지", () => {
     expect(download.suggestedFilename()).toBe(
       `산타연합-소원편지-${receipt}.png`,
     );
-    const stream = await download.createReadStream();
-    const chunks: Buffer[] = [];
-    for await (const chunk of stream) chunks.push(chunk as Buffer);
-    const png = Buffer.concat(chunks);
-    // PNG 파일 서명 + 1080×1350 크기
-    expect(png.subarray(1, 4).toString()).toBe("PNG");
-    expect(png.readUInt32BE(16)).toBe(1080);
-    expect(png.readUInt32BE(20)).toBe(1350);
+    expect(await pngSize(download)).toEqual({ width: 1080, height: 1350 });
   });
 
   test("영어 페이지에서도 접수된다", async ({ page }) => {
@@ -288,13 +295,202 @@ test.describe("FAQ", () => {
     page,
   }) => {
     await page.goto("/ko/faq");
-    const answer = page.getByText("각 나라의 국가 지부 산타가 담당합니다", {
+    const answer = page.getByText("주소지를 맡은 지역구 산타가 담당합니다", {
       exact: false,
     });
     await expect(answer).toBeHidden();
     await page.getByText("우리 집은 누가 담당하나요?").click();
     await expect(answer).toBeVisible();
-    await page.getByRole("link", { name: /연합 구조 보기/ }).click();
-    await expect(page).toHaveURL(/\/ko\/about\/#network$/);
+    await page.getByRole("link", { name: /지부 안내 보기/ }).click();
+    await expect(page).toHaveURL(/\/ko\/branches\/$/);
+  });
+});
+
+/** 다운로드한 PNG의 가로·세로 크기 */
+async function pngSize(download: Download) {
+  const stream = await download.createReadStream();
+  const chunks: Buffer[] = [];
+  for await (const chunk of stream) chunks.push(chunk as Buffer);
+  const png = Buffer.concat(chunks);
+  expect(png.subarray(1, 4).toString()).toBe("PNG");
+  return { width: png.readUInt32BE(16), height: png.readUInt32BE(20) };
+}
+
+test.describe("지부 안내", () => {
+  test("연합 구조 다섯 단계와 대륙별 지부 다섯 곳이 나온다", async ({
+    page,
+  }) => {
+    await page.goto("/ko/branches");
+    await expect(page.locator("#tiers li")).toHaveCount(5);
+    await expect(page.locator("#directory details")).toHaveCount(5);
+    // 첫 지부만 펼쳐져 있다
+    await expect(page.getByText("산타 에이노")).toBeVisible();
+    await expect(page.getByText("산타 라비")).toBeHidden();
+    await page.getByRole("heading", { name: "인도 지부" }).click();
+    await expect(page.getByText("산타 라비")).toBeVisible();
+  });
+
+  test("회사소개 연합 구조에서 지부 안내로 갈 수 있다", async ({ page }) => {
+    await page.goto("/ko/about#network");
+    await page.getByRole("link", { name: /지부 안내 보기/ }).click();
+    await expect(page).toHaveURL(/\/ko\/branches\/$/);
+  });
+
+  test("주소 변경을 신고하면 접수증이 나오고 이미지로 저장된다", async ({
+    page,
+  }) => {
+    await page.goto("/ko/branches#address");
+    await page.getByLabel("닉네임").fill("이사간어린이");
+    await page.getByLabel("이전 지역구").selectOption({
+      label: "핀란드 지부 · 항구 7지구",
+    });
+    await page.getByLabel("새 지역구").selectOption({
+      label: "호주 지부 · 서핑해변 3지구",
+    });
+    await page.getByRole("button", { name: "주소 변경 신고하기" }).click();
+
+    await expect(
+      page.getByRole("heading", { name: "주소 변경 신고가 접수되었습니다." }),
+    ).toBeVisible();
+    const receipt = page.getByTestId("address-receipt-number");
+    await expect(receipt).toHaveText(/^MV-\d{4}-[2-9A-HJ-NP-Z]{6}$/);
+    await expect(
+      page.getByText("호주 지부 · 서핑해변 3지구 담당 산타에게 인계됩니다", {
+        exact: false,
+      }),
+    ).toBeVisible();
+
+    const downloadPromise = page.waitForEvent("download");
+    await page.getByRole("button", { name: "접수증 이미지로 저장" }).click();
+    const download = await downloadPromise;
+    expect(download.suggestedFilename()).toBe(
+      `산타연합-주소변경-${await receipt.textContent()}.png`,
+    );
+    expect(await pngSize(download)).toEqual({ width: 1080, height: 1350 });
+
+    await page.getByRole("button", { name: "다시 신고하기" }).click();
+    await expect(page.getByLabel("닉네임")).toHaveValue("");
+  });
+
+  test("같은 지역구를 고르면 이유를 알려준다", async ({ page }) => {
+    await page.goto("/en/branches#address");
+    await page.getByLabel("Nickname").fill("MovingKid");
+    for (const label of ["Previous district", "New district"]) {
+      await page.getByLabel(label).selectOption({
+        label: "Kenya Branch · Waterhole District",
+      });
+    }
+    await page.getByRole("button", { name: "File Address Change" }).click();
+    await expect(
+      page.getByText("The previous and new districts are the same."),
+    ).toBeVisible();
+    await expect(page.getByLabel("New district")).toHaveAttribute(
+      "aria-invalid",
+      "true",
+    );
+  });
+});
+
+test.describe("규정집", () => {
+  test("메인 메뉴에는 없고 바닥글에서 들어간다", async ({ page }) => {
+    await page.goto("/ko");
+    await expect(
+      page.getByRole("banner").getByRole("link", { name: "규정집" }),
+    ).toHaveCount(0);
+    await page
+      .getByRole("contentinfo")
+      .getByRole("link", { name: "규정집" })
+      .click();
+    await expect(page).toHaveURL(/\/ko\/rules\/$/);
+    await expect(
+      page.getByRole("heading", { level: 1, name: "산타연합 규정집" }),
+    ).toBeVisible();
+  });
+
+  test("분류 트리에서 규정을 열면 조문과 제재 등급표가 나온다", async ({
+    page,
+  }) => {
+    await page.goto("/ko/rules/regulations");
+    await page
+      .getByRole("navigation", { name: "규정 분류" })
+      .getByRole("link", { name: /행위 기준 및 제재 규정/ })
+      .click();
+    await expect(page).toHaveURL(/\/ko\/rules\/regulations\/conduct\/$/);
+    await expect(
+      page.getByRole("heading", { level: 1, name: "행위 기준 및 제재 규정" }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("table", { name: "제재 등급" }).getByRole("row"),
+    ).toHaveCount(6);
+    await expect(page.getByText("<신설 2025. 12. 1.>")).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "부칙 <2025. 12. 1.>" }),
+    ).toBeVisible();
+  });
+
+  test("첫 화면에서 검색하면 조문으로 이동할 수 있다", async ({ page }) => {
+    await page.goto("/ko/rules");
+    await page.getByLabel("규정 검색").fill("트렁크");
+    await page.getByRole("button", { name: "검색", exact: true }).click();
+    await expect(page).toHaveURL(/\/ko\/rules\/search\/\?q=/);
+    await expect(page.getByTestId("rule-search-summary")).toHaveText(
+      "'트렁크' 검색 결과 2건",
+    );
+    await page.getByRole("link", { name: /제4조 \(주소 갱신\)/ }).click();
+    await expect(page).toHaveURL(/\/regulations\/delivery\/#article-4$/);
+    await expect(page.locator("#article-4")).toBeInViewport();
+  });
+
+  test("검색 범위를 규정명으로 좁히고, 검색어가 없으면 가나다순 목록", async ({
+    page,
+  }) => {
+    await page.goto("/ko/rules/search?q=블랙리스트&scope=title");
+    await expect(page.getByTestId("rule-search-summary")).toHaveText(
+      "'블랙리스트' 검색 결과 1건",
+    );
+    await expect(page.getByLabel("검색 범위")).toHaveValue("title");
+
+    await page.goto("/ko/rules/search");
+    await expect(
+      page
+        .getByRole("region", { name: "가나다순 규정 목록" })
+        .getByRole("listitem")
+        .first(),
+    ).toContainText("배송 수단 및 순록 은퇴 지침");
+  });
+
+  test("최신 제·개정정보에 폐지된 규정도 나온다", async ({ page }) => {
+    await page.goto("/ko/rules/updates");
+    await expect(page.getByText("총 10개의 게시물")).toBeVisible();
+    const repealed = page.getByRole("row", { name: /순록 비행 근무 규정/ });
+    await expect(repealed).toContainText("폐지");
+    await expect(repealed.getByRole("link")).toHaveCount(0);
+  });
+
+  test("블랙리스트 조회는 언제나 등재 기록 없음", async ({ page }) => {
+    await page.goto("/ko/rules#blacklist");
+    await page.getByRole("button", { name: "조회하기" }).click();
+    await expect(page.getByText("닉네임을 적어 주세요.")).toBeVisible();
+
+    await page.getByLabel("닉네임").fill("말썽꾸러기");
+    await page.getByRole("button", { name: "조회하기" }).click();
+    await expect(page.getByTestId("blacklist-result")).toHaveText(
+      "등재 기록 없음",
+    );
+    await expect(
+      page.getByText('"말썽꾸러기" 님은 블랙리스트에 없습니다.', {
+        exact: false,
+      }),
+    ).toBeVisible();
+  });
+
+  test("FAQ의 나이 질문에서 수령 자격 조항으로 이동한다", async ({ page }) => {
+    await page.goto("/ko/faq");
+    await page.getByText("몇 살까지 선물을 받을 수 있나요?").click();
+    await page.getByRole("link", { name: /수령 자격 보기/ }).click();
+    await expect(page).toHaveURL(
+      /\/ko\/rules\/regulations\/eligibility\/#article-3$/,
+    );
+    await expect(page.locator("#article-3")).toBeInViewport();
   });
 });
