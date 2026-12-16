@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Santa Union | 산타연합",
-    "description": "One night a year. Zero-defect delivery to every child on Earth."
+    "description": "Every December 24, Santa Union delivers gifts to children around the world."
   },
   "brand": {
     "name": "Santa Union",
@@ -38,8 +38,8 @@
   "home": {
     "hero": {
       "eyebrow": "SANTA UNION",
-      "title": "One night a year.\nZero missed deliveries worldwide.",
-      "subtitle": "Backed by 1,700 years of logistics excellence, Santa Union delivers the wishes of children around the globe.",
+      "title": "One night a year,\ngifts for children everywhere.",
+      "subtitle": "Santa Union draws on delivery experience dating back to the 4th century to bring children's wishes to their doors.",
       "cta": "Send a Wish Letter",
       "secondaryCta": "About Us",
       "countdownBefore": "Global delivery begins in",
@@ -58,31 +58,31 @@
       "accuracyLabel": "Delivery accuracy*",
       "regionsValue": "5",
       "regionsLabel": "Regional headquarters",
-      "footnote": "* The remaining 0.02% are chimney-free households. Window-entry methods are currently in R&D."
+      "footnote": "* The remaining 0.02% are homes where a child was still awake at delivery time. We go back the next night."
     },
     "business": {
       "eyebrow": "WHAT WE DO",
       "title": "Our Business",
-      "lead": "From the first sketch to the last chimney, we own every step of the journey.",
+      "lead": "We plan, make and deliver every gift ourselves.",
       "workshopTitle": "Gift R&D & Manufacturing",
-      "workshopBody": "Every gift is handcrafted across our 12 Arctic elf workshops. Even the ribbons are tied by master artisans.",
+      "workshopBody": "Twelve elf workshops at the North Pole make and wrap every gift by hand.",
       "logisticsTitle": "Global Sleigh Logistics",
-      "logisticsBody": "Gifts leave HQ and are split among 186,000 district Santas, who deliver them like parcels — in a single night.",
+      "logisticsBody": "Gifts leave headquarters, are sorted by district, and are delivered overnight by 186,000 district Santas.",
       "nicelistTitle": "Nice-List Data Center",
-      "nicelistBody": "365 days a year, we record good deeds. Final results are applied in a single batch on the night of December 24.",
+      "nicelistBody": "We keep records of good deeds all year and finalize the list on December 24.",
       "more": "Learn more"
     },
     "chairman": {
       "eyebrow": "CHAIRMAN'S MESSAGE",
-      "quote": "Thanks to all the good children out there, we are busier than ever this year. And that is our greatest blessing.",
+      "quote": "Many children have written to us again this year. We will read every letter and prepare each gift with care.",
       "name": "Santa Claus",
       "role": "Chairman & Chief Gift Officer, Santa Union",
       "more": "Read the full message"
     },
     "esg": {
       "eyebrow": "SUSTAINABILITY",
-      "title": "Reindeer rest. Sleighs go electric.",
-      "body": "For their welfare, Santa Union is phasing reindeer out of flight duty. Electric sleighs and delivery drones are taking their place. And we still haven't used a single drop of fossil fuel since the 4th century.",
+      "title": "Electric sleighs and reindeer retirement",
+      "body": "Since 2024, Santa Union has been retiring reindeer from flight duty for their welfare and replacing them with electric sleighs and delivery drones. We aim to complete the switch by 2030.",
       "stat": "Liters of fossil fuel used in 1,700 years",
       "footnote": "* Retired reindeer live at the North Pole Reindeer Sanctuary. The reindeer family that has led the formation since 1939 retired after the 2025 season.",
       "more": "More on sustainability"
@@ -109,7 +109,7 @@
   "about": {
     "hero": {
       "eyebrow": "ABOUT US",
-      "title": "1,700 years of work.\nAll for a single night.",
+      "title": "1,700 years of\npreparing for Christmas Eve.",
       "lead": "Santa Union is a global gift-delivery federation of 195 national branches."
     },
     "message": {
@@ -117,7 +117,7 @@
       "title": "A Message from Our Chairman",
       "paragraphs": [
         "Greetings. I am Santa Claus, Chairman of Santa Union.",
-        "In the 4th century, a small bag of gold coins was quietly passed through a family's window. That was the beginning of Santa Union. For the 1,700 years since, our mission has never changed: on the night of December 24, we deliver wishes to every child who has been good all year.",
+        "Santa Union began in the 4th century with a bag of gold coins passed quietly through a family's window. Seventeen hundred years later, our work is the same: bringing wishes to children who have been good all year, on the night of December 24.",
         "The world, of course, has changed a great deal. There are fewer chimneys, taller buildings, and wish lists full of things I had never heard of. Today, every neighborhood has its own district Santa, and the Union helps every Santa keep the same promise. Our old friends the reindeer now rest at their sanctuary, while electric sleighs and drones take their place. One principle will never change: every gift is made and delivered with care.",
         "Thank you to every household that leaves out cookies and milk again this year. Our retired reindeer still love a good carrot, too."
       ],
@@ -132,27 +132,27 @@
     "vision": {
       "eyebrow": "VISION & VALUES",
       "title": "Vision & Core Values",
-      "statement": "Answering every good heart\nin the world. No exceptions.",
+      "statement": "A world where kindness\ncomes back as a gift",
       "values": [
         {
           "label": "ACCURACY",
           "title": "Accuracy",
-          "body": "2.2 billion gifts to 2.2 billion addresses. Not a single name tag out of place."
+          "body": "We check every address and name tag three times so 2.2 billion gifts reach the right homes."
         },
         {
           "label": "ON TIME",
           "title": "Punctuality",
-          "body": "One delivery window: the night of December 24. The word \"delay\" is not used in our offices."
+          "body": "Every delivery is made between sunset on December 24 and sunrise on December 25, local time."
         },
         {
           "label": "FAIRNESS",
           "title": "Fairness",
-          "body": "Nice-list decisions are based on records, not rumors. The same standard applies to everyone."
+          "body": "Nice judgments are based on a full year of records, and the same standards apply to every child."
         },
         {
           "label": "WONDER",
           "title": "Wonder",
-          "body": "Before any gift, we deliver excitement. All employees complete annual Wonder refresher training."
+          "body": "We value the excitement of opening a gift. All staff take a yearly refresher course in wonder."
         }
       ]
     },
@@ -291,14 +291,14 @@
   "business": {
     "hero": {
       "eyebrow": "WHAT WE DO",
-      "title": "From the first sketch\nto the last chimney.",
-      "lead": "Santa Union handles every step in-house: gift planning, manufacturing, delivery, and even selecting who receives them."
+      "title": "From planning a gift\nto delivering it.",
+      "lead": "Santa Union runs every step in-house: planning, making, delivering, and the nice list itself."
     },
     "areas": {
       "workshop": {
         "eyebrow": "BUSINESS 01",
         "title": "Gift R&D & Manufacturing",
-        "summary": "Every gift is handmade across our 12 Arctic elf workshops. By analyzing wish letters, we are the first to know what children want each year, and each workshop takes a gift from design to wrapping under one roof.",
+        "summary": "Twelve elf workshops at the North Pole make every gift by hand. We plan each year's gifts from the wish letters we receive, and each workshop handles everything from design to wrapping.",
         "stats": [
           {
             "value": "12",
@@ -350,7 +350,7 @@
       "nicelist": {
         "eyebrow": "BUSINESS 03",
         "title": "Nice-List Data Center",
-        "summary": "365 days a year, we record the good deeds of children around the world. Every record resets on January 1 so everyone gets a fresh start.",
+        "summary": "We record children's good deeds around the world throughout the year. Records reset every January 1.",
         "stats": [
           {
             "value": "365",
@@ -398,7 +398,7 @@
       "nicknameTooLong": "Nicknames can be up to 20 characters.",
       "wishTooShort": "Please write at least 5 characters.",
       "wishTooLong": "Wishes can be up to 500 characters.",
-      "noContactInfo": "Please don't include phone numbers or email addresses. Santa already knows.",
+      "noContactInfo": "Phone numbers and email addresses can't be entered.",
       "noLinks": "Links are not allowed.",
       "invalid": "Please check what you entered."
     },
@@ -406,7 +406,7 @@
       "eyebrow": "RECEIPT",
       "title": "Your wish letter has been received.",
       "receiptLabel": "Receipt No.",
-      "body": "Your letter is on its way to the Gift R&D Division. Save the receipt as an image to keep it until Christmas.",
+      "body": "Your letter has been sent to Gift R&D. You can save the receipt as an image.",
       "save": "Save receipt as image",
       "saving": "Creating image…",
       "saveFailed": "Couldn't create the image. Please take a screenshot instead.",
@@ -434,7 +434,7 @@
   },
   "notFound": {
     "title": "Delivery address not found",
-    "body": "The page you requested vanished like a house without a chimney.",
+    "body": "This page has moved or does not exist. Please check the address.",
     "back": "Back to Home"
   },
   "footer": {
@@ -449,33 +449,33 @@
     "santa": {
       "name": "Santa Claus",
       "title": "Chairman & Chief Gift Officer",
-      "bio": "Has led Santa Union since the 4th century. Delivery is now in the hands of our branch Santas, so he focuses on keeping the Union's promise and standards."
+      "bio": "Has led Santa Union since the 4th century. Now leaves delivery to the branches and oversees the Union's operations and standards."
     },
     "elf1": {
       "name": "Alder Tinsel",
       "title": "Chief Elf Officer · Head of Gift R&D",
-      "bio": "Leads our 12 workshops. In 400 years, he has never tied a crooked ribbon."
+      "bio": "Oversees gift planning and production at all 12 elf workshops. Joined as a ribbon wrapper and has worked in the workshops for 400 years."
     },
     "elf2": {
       "name": "Maren Antlers",
       "title": "Director of Reindeer Operations",
-      "bio": "Coordinates routes and reindeer for all 195 branch sleighs. Gave up memorizing every reindeer's name back in 1950."
+      "bio": "Coordinates routes and reindeer for all 195 branch sleighs."
     },
     "elf3": {
       "name": "Cedar Lin",
       "title": "Chief Data Officer, Nice-List Data Center",
-      "bio": "Oversees the world's record of good deeds. The one who first digitized the handwritten nice list."
+      "bio": "Manages good-deed records worldwide. Led the digitization of the nice list in 1998."
     },
     "elf4": {
       "name": "Rosalind Ledgerwood",
       "title": "Chief Financial Officer · Corporate Support",
-      "bio": "Runs finance, HR, and general affairs. Closes the books on cookie receipts to two decimal places."
+      "bio": "Runs finance, HR, and general affairs for the Union."
     }
   },
   "careers": {
     "hero": {
       "eyebrow": "CAREERS",
-      "title": "For one night a year,\nwe prepare for 364 days.",
+      "title": "Looking for colleagues\nto prepare Christmas Eve with us.",
       "lead": "Santa Union is always hiring elves to join us at North Pole headquarters and across our 195 national branches."
     },
     "why": {
@@ -484,13 +484,13 @@
       "items": [
         {
           "value": "2.2B",
-          "title": "Work that makes the most people smile",
-          "body": "On the morning of December 25, the faces of 2.2 billion people are our key performance indicator."
+          "title": "Work that reaches children everywhere",
+          "body": "Every year, 2.2 billion gifts pass through our workshops and delivery network on their way to children."
         },
         {
           "value": "1,700 yrs",
-          "title": "A company that never wavers",
-          "body": "Founded in the 4th century, we have never missed a single year of delivery."
+          "title": "A place to build a long career",
+          "body": "We have delivered every year since our founding in the 4th century, and many elves have been with us for over 400 years."
         },
         {
           "value": "195",
@@ -499,15 +499,15 @@
         },
         {
           "value": "1 year",
-          "title": "Results you can see",
-          "body": "A year of preparation comes together in one night — and you see the results the very next morning."
+          "title": "Work that comes together each year",
+          "body": "A year of preparation leads to a single night of deliveries on December 24."
         }
       ]
     },
     "work": {
       "eyebrow": "WHAT WE DO",
       "title": "What We Do",
-      "lead": "Four divisions at North Pole headquarters and 195 national branches, each preparing for the same single night.",
+      "lead": "Four divisions at the North Pole and 195 national branches share the work of preparing each year's deliveries.",
       "headLabel": "Division head",
       "items": [
         {
@@ -524,23 +524,23 @@
         },
         {
           "team": "Corporate Support",
-          "body": "Run finance, HR, and general affairs for the whole Union — down to the last cookie."
+          "body": "Handles finance, HR and general affairs for the Union."
         }
       ],
       "branchTitle": "National branches",
-      "branchBody": "Work alongside district Santas at national branches and local offices to prepare deliveries. Branch teams know their region's chimneys and holiday traditions better than anyone."
+      "branchBody": "National branches and regional offices prepare deliveries with district Santas, adapting to local housing and holiday customs."
     },
     "talent": {
       "eyebrow": "WHO WE ARE LOOKING FOR",
       "title": "Who We're Looking For",
       "items": [
         {
-          "title": "Wonder, intact",
-          "body": "We look for people who picture the child's face before they picture the gift."
+          "title": "Thinks from a child's point of view",
+          "body": "We look for people who can see their work through the eyes of the child receiving the gift."
         },
         {
           "title": "Detail-oriented",
-          "body": "The list, the ribbons, the addresses. Attention to detail is our foundation."
+          "body": "The job calls for care in checking lists, addresses and wrapping all the way through."
         },
         {
           "title": "Handles the cold",
@@ -566,21 +566,21 @@
           "title": "Retired Reindeer Care Manager",
           "location": "North Pole HQ",
           "type": "Full-time",
-          "body": "Look after the health and diet of our sanctuary reindeer. Must not be allergic to carrots."
+          "body": "Look after the health and diet of our sanctuary reindeer."
         },
         {
           "team": "Nice-List Data Center",
           "title": "List Verification Elf",
           "location": "North Pole HQ",
           "type": "Full-time",
-          "body": "Never miss a single good deed. Ideal for people who enjoy making the numbers add up."
+          "body": "Review good-deed records and cross-check the list. We're looking for someone careful with data."
         },
         {
           "team": "Corporate Support",
           "title": "Cookie & Milk Accountant",
           "location": "North Pole HQ",
           "type": "Full-time",
-          "body": "Reconcile cookies and milk received worldwide, to two decimal places."
+          "body": "Tally and reconcile the cookies and milk left out by households worldwide."
         },
         {
           "team": "Logistics & Delivery Division",
@@ -601,7 +601,7 @@
           "title": "District Santa (Delivery)",
           "location": "Districts worldwide",
           "type": "Full-time · Seasonal contract",
-          "body": "Deliver every gift in your assigned district. Electric sleigh license and drone certification preferred. Must be able to smile even when customers aren't friendly."
+          "body": "Deliver gifts across your assigned district. Electric sleigh license and drone certification preferred. We're looking for someone who stays courteous in any situation."
         }
       ]
     },
@@ -622,8 +622,8 @@
           "body": "Once a year, during work hours. Held at an amusement park."
         },
         {
-          "title": "Reindeer sleigh shuttle",
-          "body": "Loops the entire North Pole campus. Not in service in December."
+          "title": "Electric sleigh shuttle",
+          "body": "Loops the entire North Pole campus."
         },
         {
           "title": "Choose where you work",
@@ -704,19 +704,19 @@
       "results": {
         "workshop": {
           "team": "Gift R&D",
-          "body": "You make excitement with your hands. Join us in the Arctic workshops to build this year's gifts."
+          "body": "You're good with your hands and enjoy making things. Building this year's gifts in the elf workshops would suit you."
         },
         "reindeer": {
           "team": "Reindeer Operations",
-          "body": "Reindeer recognize you first. Help us keep the skies clear for all 195 branch sleighs."
+          "body": "You get along with animals and like being outdoors. Coordinating sleigh routes and caring for retired reindeer would suit you."
         },
         "datacenter": {
           "team": "Nice-List Data Center",
-          "body": "Nothing slips past you. Help us look after the world's record of good deeds."
+          "body": "You check the small details carefully. Reviewing good-deed records and managing the list would suit you."
         },
         "support": {
           "team": "Corporate Support",
-          "body": "You're great with numbers. Help us run the Union, right down to the last cookie crumb."
+          "body": "You're comfortable with numbers and like to plan. Handling the Union's finances and operations would suit you."
         }
       },
       "headLabel": "Division head",
@@ -740,7 +740,7 @@
       },
       {
         "question": "What if my home has no chimney?",
-        "answer": "No need to worry. Every branch has a dedicated manual for chimney-free homes. High-rise apartments and dorms included."
+        "answer": "Every branch has a delivery manual for homes without chimneys. High-rise apartments and dormitories are covered too."
       },
       {
         "question": "How do you decide who's on the nice list?",
@@ -784,7 +784,7 @@
       },
       {
         "question": "Can I leave something other than cookies and milk?",
-        "answer": "Of course. Our branch Santas are grateful for anything. A carrot for the reindeer is always appreciated, too."
+        "answer": "Of course. Santas are grateful for anything. If you leave a carrot, we'll send it to the reindeer retirement farm."
       },
       {
         "question": "We're moving right before Christmas. Where will the gifts go?",
@@ -810,13 +810,13 @@
   "branches": {
     "hero": {
       "eyebrow": "BRANCHES",
-      "title": "A global union,\ndelivering neighborhood by neighborhood.",
-      "lead": "From the North Pole headquarters down to the district Santa, Santa Union runs on five levels. Your neighborhood's gifts are delivered by your neighborhood's district Santa."
+      "title": "Your neighborhood has\nits own district Santa.",
+      "lead": "Santa Union runs on five levels, from North Pole headquarters to district Santas. Gifts are delivered by the district Santa responsible for each address."
     },
     "tiers": {
       "eyebrow": "ORGANIZATION",
       "title": "How the Union Is Organized",
-      "lead": "The higher levels set the standards. The lower levels do the delivering.",
+      "lead": "Headquarters and the continental offices set standards and coordinate flights; national branches and below handle delivery.",
       "items": [
         {
           "name": "North Pole HQ",
@@ -853,7 +853,7 @@
     "flow": {
       "eyebrow": "HOW GIFTS ARE ASSIGNED",
       "title": "How a Gift Finds Its Santa",
-      "lead": "Santa's gifts travel the same route as any parcel. The difference is that the whole trip happens in one night.",
+      "lead": "Gifts follow a route much like a parcel service, from dispatch to doorstep within a single night.",
       "steps": [
         {
           "title": "List finalized",
@@ -984,13 +984,13 @@
         "fromLabel": "Previous district",
         "toLabel": "New district",
         "selectPlaceholder": "Choose a district",
-        "privacyNotice": "No real address needed. Santa Union only needs your district. Santa already knows the rest.",
+        "privacyNotice": "We don't take your actual address. Only the district is needed to hand over gifts.",
         "submit": "File Address Change"
       },
       "errors": {
         "nicknameRequired": "Please enter a nickname.",
         "nicknameTooLong": "Nicknames can be up to 20 characters.",
-        "noContactInfo": "Please leave out phone numbers and emails. Santa already knows.",
+        "noContactInfo": "Phone numbers and email addresses can't be entered.",
         "noLinks": "Links aren't allowed.",
         "districtRequired": "Please choose a district.",
         "sameDistrict": "The previous and new districts are the same.",
@@ -1080,7 +1080,7 @@
         "search": "Search"
       },
       "footerAddress": "1 Lapland Campus, North Pole · Legal Office, Rules Management Team",
-      "footerContact": "Rules inquiries: chimney ext. 1225 (hard to reach in December)",
+      "footerContact": "Rules inquiries: chimney ext. 1225",
       "footerCopyright": "COPYRIGHT© SANTA UNION. ALL RIGHTS RESERVED. A fictional rulebook, made for fun."
     },
     "home": {
@@ -1241,7 +1241,7 @@
             "title": "Board",
             "clauses": [
               "Major matters are decided by the Board: the Chair and the heads of the five continental offices.",
-              "The Board meets every January 2. Everyone sleeps on January 1."
+              "The Board meets every January 2."
             ]
           }
         ],
@@ -1442,8 +1442,7 @@
             "number": "Article 5",
             "title": "Removal",
             "clauses": [
-              "After five straight years of nice judgments and a handwritten apology to the Santa harmed, a person may apply for removal.",
-              "The apology takes effect when that Santa reads it and nods."
+              "After five straight years of nice judgments and a handwritten apology to the Santa harmed, a person may apply for removal."
             ]
           }
         ],
@@ -1576,7 +1575,7 @@
             "title": "Care of Retired Reindeer",
             "clauses": [
               "Retired reindeer get all the moss they want.",
-              "A retired reindeer consents to a photo only if it does not turn its head away."
+              "Retired reindeer are never called back to flight duty."
             ],
             "history": "<Added Nov 1, 2024>"
           }
@@ -1837,23 +1836,23 @@
       "title": "Three things we keep in mind",
       "items": [
         {
-          "title": "We never sort children by score",
-          "body": "The Nice Index doesn't decide gifts. It's a mirror for looking back on the good you did this year."
+          "title": "Not used to assign gifts",
+          "body": "The Nice Index is not used to assign gifts. It is a reference for looking back on the good things you did this year."
         },
         {
           "title": "We count the good first",
-          "body": "The Data Center records good deeds before mistakes, and gives them more weight. That's why every index starts at 70."
+          "body": "The Data Center gives more weight to good deeds than to mistakes, which is why the base score is 70."
         },
         {
           "title": "You can always start over",
-          "body": "Indexes and records reset every January 1. If this year fell short, next year is a fresh page."
+          "body": "Indexes and records reset every January 1."
         }
       ]
     },
     "check": {
       "eyebrow": "SELF CHECK",
       "title": "Check Your Nice Index",
-      "lead": "Think back over the year as you answer. There are no right answers. An honest answer is the best one.",
+      "lead": "Think back on the year and answer freely. There are no right answers.",
       "nicknameLabel": "Nickname",
       "nicknameHint": "Please don't use your real name. This name goes on your certificate.",
       "nicknamePlaceholder": "e.g. Snowman",
@@ -1896,7 +1895,7 @@
       "errors": {
         "nicknameRequired": "Please enter a nickname.",
         "nicknameTooLong": "Please keep your nickname within 20 characters.",
-        "noContactInfo": "Please leave out phone numbers and emails. Santa already knows.",
+        "noContactInfo": "Phone numbers and email addresses can't be entered.",
         "noLinks": "Links aren't allowed.",
         "invalid": "Please check what you entered.",
         "answerAll": "Please answer every question. Questions left: {count}"
@@ -1907,11 +1906,11 @@
       "eyebrow": "RESULT",
       "title": "{name}'s 2026 Nice Index",
       "unit": "pts",
-      "honestBonus": "Includes a +2 honesty bonus. Answering \"not yet\" takes courage too.",
-      "perfectNote": "The maximum is 100, but we're saving the last 2 points for next year.",
+      "honestBonus": "Includes a +2 honesty bonus.",
+      "perfectNote": "This is the highest score possible, with 'Often' on every item.",
       "breakdownTitle": "Your record",
       "nextTitle": "Something to try next year",
-      "keepGoing": "Just keep being you. The Data Center staff smiled a lot while recording your year.",
+      "keepGoing": "Strong results across every item. Keep it up.",
       "categories": {
         "gratitude": "Gratitude",
         "help": "Helping",
@@ -1924,28 +1923,28 @@
       "suggestions": {
         "gratitude": "Say \"thanks for the meal\" a little louder to whoever cooked it.",
         "help": "Ask someone carrying something heavy, \"Can I help?\"",
-        "apology": "The sooner you say \"sorry,\" the shorter it gets. Give it a try.",
+        "apology": "When you've done something wrong, try saying \"sorry\" first.",
         "share": "On a day you have two snacks, offer one.",
         "care": "Be the one who waters a plant.",
         "grit": "Pick one thing you don't want to do and do it for just 10 minutes today.",
-        "self": "On a day you slip up, tell yourself in the mirror, \"it's okay.\" That counts as a good deed too."
+        "self": "On days you make a mistake, tell yourself \"it's okay.\""
       },
       "grades": {
         "sparkle": {
           "name": "Sparkling",
-          "comment": "The good you did this year lit up the Data Center screens."
+          "comment": "You did good things steadily all year."
         },
         "cozy": {
           "name": "Cozy",
-          "comment": "People around you were a little warmer this year, because you were there."
+          "comment": "You looked after the people around you this year."
         },
         "growing": {
           "name": "Growing",
-          "comment": "Good deeds are piling up nicely. We can't wait for next year."
+          "comment": "Your good deeds are adding up."
         },
         "sprout": {
           "name": "Sprout",
-          "comment": "This year seems to have been a busy one. Still, the sprout is already up. The Data Center is waiting for spring."
+          "comment": "There weren't many records this year. Next year, start with one small thing at a time."
         }
       },
       "save": "Save Certificate as Image",
@@ -1992,16 +1991,16 @@
   "esg": {
     "hero": {
       "eyebrow": "SUSTAINABILITY",
-      "title": "So Christmas still comes,\n1,700 years from now.",
-      "lead": "Sustainability at the Santa Union is simple. The children of the next generation should receive as much as children did today."
+      "title": "Preparing Christmas\nfor the next generation.",
+      "lead": "Santa Union sets environmental, social and governance goals and reports progress every year, so the next generation of children can have the same Christmas."
     },
     "message": {
       "eyebrow": "CHAIRMAN'S MESSAGE",
-      "title": "The sky a sleigh passes through\nshould be clear next year, too.",
+      "title": "A message from the Chair\non sustainability",
       "paragraphs": [
         "For 1,700 years, the Santa Union has kept the same promise on the same night. For that promise to go on, the sky our gifts fly through and the snow our sleighs glide on must stay as they are.",
-        "So we told the reindeer who served us so long that they may rest, and told the elves to rest well in the months that aren't December. We promised children we would never ask their names or their addresses.",
-        "Sustainability isn't grand. It's standing at the chimney next year with the same heart."
+        "To that end, the Union began retiring reindeer from flight duty in 2024, has shortened elves' working hours, and has committed to collecting no personal information from children.",
+        "We will report our progress on this page every year."
       ],
       "signature": "Santa Claus, Chairman, Santa Union"
     },
@@ -2045,8 +2044,8 @@
     },
     "environment": {
       "eyebrow": "ENVIRONMENT",
-      "title": "Reindeer Rest, Sleighs Go Electric",
-      "lead": "We haven't used a drop of fossil fuel since the 4th century. Now it's time to lighten the reindeer's load as well.",
+      "title": "Fleet transition and reindeer retirement",
+      "lead": "Santa Union has never used fossil fuels. Since 2019 we have been introducing electric sleighs and reducing reindeer flight duty.",
       "roadmapTitle": "Carbon Neutrality and Animal Welfare Roadmap",
       "statusDone": "Done",
       "statusPlanned": "Target",
@@ -2079,12 +2078,12 @@
           "year": "2030",
           "status": "planned",
           "title": "100% fleet conversion",
-          "body": "Every reindeer retires. The Christmas Eve parade flight happens only if the reindeer want it."
+          "body": "All reindeer retire from flight duty."
         }
       ],
       "farm": {
         "title": "Arctic Reindeer Retirement Farm",
-        "body": "Reindeer who ran across the sky all their lives now live on the ground. The farm has one rule: the reindeer do what they want.",
+        "body": "Home to reindeer retired from flight duty. Veterinarians and care managers on site look after their health and diet.",
         "stats": [
           {
             "value": "5,760",
@@ -2106,7 +2105,7 @@
           {
             "value": "41%",
             "label": "Wrapping paper reused",
-            "body": "Elves flatten every sheet children joyfully tore open and use it again. The tears stay on as a pattern."
+            "body": "Elves smooth out collected wrapping paper sheet by sheet for reuse."
           },
           {
             "value": "68%",
@@ -2116,45 +2115,45 @@
           {
             "value": "2027",
             "label": "Coal to charcoal switch",
-            "body": "We're replacing the coal in level 4 sanctions with eco-friendly charcoal. Even a penalty should be kind to the planet."
+            "body": "We are replacing the coal used for level-4 sanctions with eco-friendly charcoal."
           }
         ]
       }
     },
     "social": {
       "eyebrow": "SOCIAL",
-      "title": "When everyone we work with is happy,\nthe gifts are warmer",
+      "title": "Our responsibility to\nour people and to children",
       "items": [
         {
           "value": "4 days",
           "label": "Elf work week (Jan–Oct)",
           "title": "Elf working conditions",
-          "body": "Hours worked in December come back as all of January off. Elf turnover is 0.08%, and many elves have served over 400 years."
+          "body": "December overtime is returned as year-end holidays and compensatory leave. Elf turnover is 0.08%, and many elves have served for over 400 years."
         },
         {
           "value": "4,812",
           "label": "Counseling rooms",
           "title": "District Santa mental health",
-          "body": "Every regional office has a counseling room. Any Santa whose feelings were hurt by an unfriendly resident can talk it over with warm cocoa."
+          "body": "Every regional office has a counseling room where district Santas can talk through difficulties they face on the job."
         },
         {
           "value": "0",
           "label": "Children's data collected",
           "title": "Protecting children's privacy",
-          "body": "Wish letters, address changes and Nice Index lookups never ask for real names, contacts or addresses, and nothing is stored. Santa already knows."
+          "body": "Wish letters, address changes and Nice Index checks never ask for real names, contact details or addresses, and nothing entered is stored."
         },
         {
           "value": "100%",
           "label": "Homes without chimneys served",
           "title": "The same care for every home",
-          "body": "No chimney, narrow door: the gift still arrives. Gifts aren't sized by good deeds. Every child's gift is made with the same care."
+          "body": "We deliver to every home regardless of its layout, and every gift is made to the same standard."
         }
       ]
     },
     "governance": {
       "eyebrow": "GOVERNANCE",
-      "title": "A Board Where Children Sit",
-      "lead": "Each year, three child advisors drawn from the wish letters join the Santa Union Board. Once a year, child advisors may veto any agenda item.",
+      "title": "A board with child advisors",
+      "lead": "Each year, three child advisors drawn from the wish letters sit on the Santa Union board. Advisors may veto one agenda item per year.",
       "boardTitle": "Board composition",
       "roleHeader": "Role",
       "countHeader": "Seats",
@@ -2230,8 +2229,8 @@
   "ir": {
     "hero": {
       "eyebrow": "INVESTOR RELATIONS",
-      "title": "Invest in the\noldest promise there is.",
-      "lead": "The Santa Union isn't listed. Even so, we've published our results every year for 1,700 years, because everyone who believes in Santa is a shareholder."
+      "title": "1,700 years of\ndelivery results, disclosed.",
+      "lead": "Santa Union is not listed, but we regard everyone who believes in Santa as a shareholder and publish our delivery and financial results every year."
     },
     "highlights": {
       "eyebrow": "HIGHLIGHTS",
@@ -2262,16 +2261,16 @@
     },
     "cfo": {
       "eyebrow": "CFO MESSAGE",
-      "title": "There's One Number We Never Record",
+      "title": "Message from the CFO",
       "paragraphs": [
-        "Corporate Support closes the books on cookies received to two decimal places. Ribbon lengths at the elf workshops and sleigh battery levels are all recorded as numbers.",
-        "But we never write down a child's face as they open a gift. Not because we can't, but because we don't need to. Every number at the Union exists for that one expression."
+        "We expect 2.2 billion deliveries in the 2026 season, up 0.9% from last year. More than half of our costs go into making gifts, and investment in the reindeer retirement farm and staff welfare is on plan.",
+        "Corporate Support will keep careful records of everything from cookies received to sleigh battery levels, and publish the results here."
       ]
     },
     "deliveries": {
       "eyebrow": "PERFORMANCE",
       "title": "Annual Deliveries",
-      "lead": "The number of children grows slowly, and our deliveries have grown just as slowly. A chart that barely rises is the one we're proudest of.",
+      "lead": "Deliveries grow by around 1% a year, in line with the world's child population.",
       "caption": "Annual deliveries (billions of gifts)",
       "unit": "B",
       "yearHeader": "Season",
@@ -2290,7 +2289,7 @@
         "farm": "Reindeer retirement farm",
         "welfare": "Elf and Santa welfare"
       },
-      "note": "* Most of the retirement farm's cost is moss."
+      "note": "* Based on the 2026 season budget."
     },
     "financials": {
       "eyebrow": "FINANCIALS",
@@ -2321,14 +2320,14 @@
           "values": ["Not recorded", "Not recorded", "Not recorded"]
         }
       ],
-      "note": "* All operating profit is reinvested in elf snacks every year. Thank-you letters can't be valued, so instead of the books, they all go up on the first-floor hallway at headquarters."
+      "note": "* Operating profit is reinvested in elf snacks every year. Thank-you letters are not assigned a value; they are displayed in the ground-floor hallway at headquarters."
     },
     "shareholders": {
       "eyebrow": "SHAREHOLDERS",
       "title": "Shareholders",
       "holder": "People who believe in Santa",
       "share": "100%",
-      "body": "Santa Union shares are issued in belief. When someone stops believing, their shares are quietly retired, and reissued when a grandchild comes along and they believe together again.",
+      "body": "Santa Union shares are issued on belief. They are retired when someone stops believing in Santa and reissued if they come to believe again with their grandchildren.",
       "dividendTitle": "Dividend policy",
       "dividend": [
         {

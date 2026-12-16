@@ -203,7 +203,7 @@ test.describe("소원 편지", () => {
     await page.getByRole("button", { name: "소원 편지 보내기" }).click();
 
     await expect(
-      page.getByText("전화번호나 이메일은 적지 말아 주세요", { exact: false }),
+      page.getByText("전화번호와 이메일은 입력할 수 없습니다."),
     ).toBeVisible();
     await expect(page.getByLabel("소원")).toHaveValue(
       "010-1234-5678로 연락 주세요",
@@ -640,7 +640,7 @@ test.describe("착한아이 지수", () => {
     await page.getByLabel("Nickname").fill("010-1234-5678");
     await page.getByRole("button", { name: "Check My Index" }).click();
     await expect(
-      page.getByText("Please leave out phone numbers and emails."),
+      page.getByText("Phone numbers and email addresses can't be entered."),
     ).toBeVisible();
   });
 });
