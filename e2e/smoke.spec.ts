@@ -553,6 +553,34 @@ test.describe("머리글 메뉴", () => {
     await expect(faq).toBeVisible();
   });
 
+  test("하위 메뉴를 누르면 마우스가 그대로 있어도 닫힌다", async ({ page }) => {
+    await page.goto("/ko");
+    const nav = page.getByRole("navigation", { name: "주 메뉴" });
+    await nav.getByRole("link", { name: "회사소개" }).hover();
+    const ir = nav.getByRole("link", { name: "투자정보" });
+    await ir.click();
+    await expect(page).toHaveURL(/\/ko\/ir\/$/);
+    // 마우스는 아직 하위 메뉴 위에 있다
+    await expect(ir).toBeHidden();
+
+    // 그룹 밖으로 나갔다가 다시 올리면 또 열린다
+    await page.mouse.move(10, 400);
+    await nav.getByRole("link", { name: "회사소개" }).hover();
+    await expect(ir).toBeVisible();
+  });
+
+  test("모바일 메뉴에서 같은 페이지의 #링크를 눌러도 닫힌다", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 390, height: 800 });
+    await page.goto("/ko/careers");
+    await page.getByLabel("메뉴", { exact: true }).click();
+    const menu = page.locator("header details nav");
+    await menu.getByRole("link", { name: "엘프 적성검사" }).click();
+    await expect(page).toHaveURL(/#quiz$/);
+    await expect(menu).toBeHidden();
+  });
+
   test("모바일 메뉴는 그룹별로 보여 준다", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 800 });
     await page.goto("/ko");
