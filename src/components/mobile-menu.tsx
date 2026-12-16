@@ -2,11 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useRef } from "react";
 import type { NavSection } from "./nav-items";
 
 /**
  * 모바일 전용 메뉴. 그룹 이름 아래에 하위 메뉴를 펼쳐 보여 준다.
- * 페이지가 바뀌면 key가 바뀌어 자동으로 닫힌다.
+ * 페이지가 바뀌면 key가 바뀌어 자동으로 닫히고, 같은 페이지의 #링크
+ * (예: 엘프 적성검사)를 눌러도 닫는다.
  */
 export function MobileMenu({
   label,
@@ -16,9 +18,13 @@ export function MobileMenu({
   sections: ReadonlyArray<NavSection>;
 }) {
   const pathname = usePathname();
+  const detailsRef = useRef<HTMLDetailsElement>(null);
+  const close = () => {
+    if (detailsRef.current) detailsRef.current.open = false;
+  };
 
   return (
-    <details key={pathname} className="group lg:hidden">
+    <details key={pathname} ref={detailsRef} className="group lg:hidden">
       <summary
         aria-label={label}
         className="flex size-9 cursor-pointer list-none items-center justify-center text-ink [&::-webkit-details-marker]:hidden"
@@ -53,6 +59,7 @@ export function MobileMenu({
                   <li key={href}>
                     <Link
                       href={href}
+                      onClick={close}
                       className="block py-2.5 text-ink hover:text-santa-red"
                     >
                       {text}
