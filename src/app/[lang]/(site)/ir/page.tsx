@@ -1,11 +1,11 @@
 import {
   IrCfoMessage,
-  IrDisclosures,
   IrFinancials,
   IrHighlights,
   IrPerformance,
   IrShareholders,
 } from "@/components/ir/ir-sections";
+import { IrDisclosures } from "@/components/ir/ir-disclosures";
 import { PageHero } from "@/components/page-hero";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 

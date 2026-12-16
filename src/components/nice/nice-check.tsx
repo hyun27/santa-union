@@ -45,6 +45,7 @@ export function NiceCheck({ t, locale }: { t: NiceCopy; locale: Locale }) {
       nickname: parsed.data,
       answers,
       result: scoreNice(answers),
+      year: now.getFullYear(),
       number: createReceiptNumber(
         now.getFullYear(),
         (size) => crypto.getRandomValues(new Uint8Array(size)),

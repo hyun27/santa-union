@@ -1,35 +1,31 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
 import { getDeliveryStatus } from "@/lib/delivery-countdown";
+import { fillTemplate } from "@/lib/fill-template";
+import { fromDateKey, getSeason } from "@/lib/season/season";
+import { useToday } from "@/lib/season/use-today";
 
-const REFRESH_MS = 60_000;
-
-function subscribe(onChange: () => void) {
-  const id = setInterval(onChange, REFRESH_MS);
-  return () => clearInterval(id);
-}
-
-/** 날짜가 바뀔 때만 값이 달라지도록 '연-월-일' 문자열을 스냅샷으로 사용 */
-function getDateKey() {
-  const now = new Date();
-  return `${now.getFullYear()}-${now.getMonth()}-${now.getDate()}`;
-}
-
-function getServerDateKey() {
-  return null;
-}
-
-/** 방문자 현지 날짜 기준 D-day 배지. 서버 렌더 때는 자리만 잡아 두고 브라우저에서 채운다. */
+/**
+ * 방문자 현지 날짜 기준 D-day 배지. 서버 렌더 때는 자리만 잡아 두고 브라우저에서 채운다.
+ * 12월 26일부터는 그해 시즌 배송 완료를 알리고 다음 배송까지 센다.
+ */
 export function DeliveryCountdown({
   beforeLabel,
   liveLabel,
+  doneLabel,
 }: {
   beforeLabel: string;
   liveLabel: string;
+  doneLabel: string;
 }) {
-  const dateKey = useSyncExternalStore(subscribe, getDateKey, getServerDateKey);
-  const status = dateKey ? getDeliveryStatus(new Date()) : null;
+  const today = useToday();
+  const now = today ? fromDateKey(today) : null;
+  const status = now ? getDeliveryStatus(now) : null;
+  const season = now ? getSeason(now) : null;
+  const label =
+    season?.phase === "closed"
+      ? fillTemplate(doneLabel, { year: String(season.year) })
+      : beforeLabel;
 
   return (
     <div
@@ -43,7 +39,7 @@ export function DeliveryCountdown({
       {status?.phase === "live" && <span>{liveLabel}</span>}
       {status?.phase === "before" && (
         <>
-          <span className="text-ivory/80">{beforeLabel}</span>
+          <span className="text-ivory/80">{label}</span>
           <span className="font-semibold text-gold tabular-nums">
             D-{status.days}
           </span>

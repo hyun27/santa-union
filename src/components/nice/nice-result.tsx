@@ -19,6 +19,8 @@ export type NiceCheckup = {
   result: NiceResult;
   number: string;
   date: string;
+  /** 조회한 해 (지수는 1월 1일에 초기화된다) */
+  year: number;
 };
 
 /** '자주' 4칸 중 몇 칸을 채울지 */
@@ -74,7 +76,10 @@ export function NiceResultCard({
         {r.eyebrow}
       </p>
       <h3 className="mt-3 text-lg font-semibold">
-        {fillTemplate(r.title, { name: checkup.nickname })}
+        {fillTemplate(r.title, {
+          name: checkup.nickname,
+          year: String(checkup.year),
+        })}
       </h3>
 
       <div className="mt-6 flex flex-wrap items-baseline gap-x-4 gap-y-2 border-y border-dashed border-ink/20 py-6">

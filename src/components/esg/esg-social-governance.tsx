@@ -1,3 +1,5 @@
+import { OnOrAfter } from "@/components/on-or-after";
+import { ESG_REPORT_DATE } from "@/lib/season/schedule";
 import Link from "next/link";
 import { SectionHeading } from "@/components/section-heading";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -153,7 +155,13 @@ export function EsgData({ t }: { t: EsgCopy["data"] }) {
             </tbody>
           </table>
         </div>
-        <p className="mt-4 text-xs text-ink/50">{t.note}</p>
+        <p className="mt-4 text-xs text-ink/50">
+          <OnOrAfter
+            date={ESG_REPORT_DATE}
+            before={t.note}
+            after={t.noteFinal}
+          />
+        </p>
       </div>
     </section>
   );
