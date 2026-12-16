@@ -1,5 +1,7 @@
 import type { Dictionary } from "@/i18n/dictionaries";
+import { OnOrAfter } from "@/components/on-or-after";
 import { ANNUAL_DELIVERIES, COST_SHARES } from "@/lib/ir/data";
+import { RESULTS_DATE } from "@/lib/season/schedule";
 
 type IrCopy = Dictionary["ir"];
 
@@ -122,7 +124,9 @@ export function DeliveriesChart({ t }: { t: IrCopy["deliveries"] }) {
           </tbody>
         </table>
       </details>
-      <p className="mt-4 text-xs text-ink/50">{t.note}</p>
+      <p className="mt-4 text-xs text-ink/50">
+        <OnOrAfter date={RESULTS_DATE} before={t.note} after={t.noteFinal} />
+      </p>
     </figure>
   );
 }

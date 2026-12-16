@@ -45,7 +45,8 @@
       "countdownBefore": "Global delivery begins in",
       "countdownLive": "Delivering worldwide now",
       "sealTop": "SANTA UNION · NORTH POLE",
-      "sealBottom": "EST. 4TH CENTURY"
+      "sealBottom": "EST. 4TH CENTURY",
+      "countdownDone": "{year} season delivered · Next delivery in"
     },
     "figures": {
       "eyebrow": "SANTA UNION IN NUMBERS",
@@ -90,15 +91,32 @@
     "news": {
       "eyebrow": "NEWSROOM",
       "title": "Latest News",
-      "item1Date": "Dec 1, 2026",
-      "item1Category": "Press Release",
-      "item1Title": "Santa Union fleet reaches 64% electric sleighs and drones",
-      "item2Date": "Nov 15, 2026",
-      "item2Category": "Notice",
-      "item2Title": "Wish letter deadline: December 24, 11:59 PM (local time)",
-      "item3Date": "Nov 20, 2026",
-      "item3Category": "Notice",
-      "item3Title": "380,000 gifts with un-updated addresses waiting in district Santas' trunks"
+      "items": [
+        {
+          "date": "Dec 26, 2026",
+          "category": "Press Release",
+          "title": "Santa Union completes the 2026 season: 2.2B gifts delivered at 99.98% accuracy",
+          "publishedOn": "2026-12-26"
+        },
+        {
+          "date": "Dec 1, 2026",
+          "category": "Press Release",
+          "title": "Santa Union fleet reaches 64% electric sleighs and drones",
+          "publishedOn": "2026-12-01"
+        },
+        {
+          "date": "Nov 20, 2026",
+          "category": "Notice",
+          "title": "380,000 gifts with un-updated addresses waiting in district Santas' trunks",
+          "publishedOn": "2026-11-20"
+        },
+        {
+          "date": "Nov 15, 2026",
+          "category": "Notice",
+          "title": "Wish letter deadline: December 24, 11:59 PM (local time)",
+          "publishedOn": "2026-11-15"
+        }
+      ]
     },
     "wishCta": {
       "title": "Haven't sent your wish yet this year?",
@@ -430,7 +448,11 @@
         "Your letter is not stored anywhere on the internet. Save the receipt image to keep it."
       ]
     },
-    "fileName": "santa-union-wish-letter"
+    "fileName": "santa-union-wish-letter",
+    "season": {
+      "open": "Now accepting {year} season letters · Deadline December 24, 11:59 PM (local time)",
+      "closed": "{year} season letters are closed. Letters sent now will be entered for the {next} season."
+    }
   },
   "notFound": {
     "title": "Delivery address not found",
@@ -1000,7 +1022,7 @@
         "eyebrow": "RECEIPT",
         "title": "Your address change has been filed.",
         "receiptLabel": "Receipt number",
-        "body": "Any gift waiting in the trunk of the {from} Santa will be handed over to the {to} Santa before the night of December 24.",
+        "body": "Any gift waiting in the trunk of the {from} Santa will be handed over to the {to} Santa before the night of December 24, {season}.",
         "save": "Save receipt as image",
         "saving": "Creating image…",
         "saveFailed": "We couldn't create the image. Please take a screenshot instead.",
@@ -1904,7 +1926,7 @@
     },
     "result": {
       "eyebrow": "RESULT",
-      "title": "{name}'s 2026 Nice Index",
+      "title": "{name}'s {year} Nice Index",
       "unit": "pts",
       "honestBonus": "Includes a +2 honesty bonus.",
       "perfectNote": "This is the highest score possible, with 'Often' on every item.",
@@ -2223,7 +2245,8 @@
           "values": ["0", "0", "0"]
         }
       ],
-      "note": "* The 2026 Sustainability Report will be published after Board approval on January 2."
+      "note": "* The 2026 Sustainability Report will be published after Board approval on January 2.",
+      "noteFinal": "* The 2026 Sustainability Report was approved at the regular Board meeting on January 2, 2027."
     }
   },
   "ir": {
@@ -2257,7 +2280,32 @@
           "label": "Credit rating",
           "note": "North Pole Ratings · Outlook stable"
         }
-      ]
+      ],
+      "final": {
+        "asOf": "Provisional results · released December 26, 2026",
+        "items": [
+          {
+            "value": "2.2B",
+            "label": "Gifts delivered",
+            "note": "+0.9% year on year"
+          },
+          {
+            "value": "99.98%",
+            "label": "Delivery accuracy",
+            "note": "Above 99.9% for 15 straight years"
+          },
+          {
+            "value": "0",
+            "label": "Missed deliveries",
+            "note": "Since our founding in the 4th century"
+          },
+          {
+            "value": "AAA",
+            "label": "Credit rating",
+            "note": "North Pole Ratings · Outlook stable"
+          }
+        ]
+      }
     },
     "cfo": {
       "eyebrow": "CFO MESSAGE",
@@ -2265,6 +2313,10 @@
       "paragraphs": [
         "We expect 2.2 billion deliveries in the 2026 season, up 0.9% from last year. More than half of our costs go into making gifts, and investment in the reindeer retirement farm and staff welfare is on plan.",
         "Corporate Support will keep careful records of everything from cookies received to sleigh battery levels, and publish the results here."
+      ],
+      "paragraphsFinal": [
+        "The 2026 season is complete. Provisional figures show 2.2 billion gifts delivered with 99.98% accuracy, keeping us above 99.9% for the 15th straight year.",
+        "0.02% of homes were revisited the following night because a child was still awake at delivery time. Final results will be published in the March 2027 annual report."
       ]
     },
     "deliveries": {
@@ -2277,7 +2329,8 @@
       "valueHeader": "Deliveries (billions)",
       "provisional": "Provisional",
       "tableToggle": "View as table",
-      "note": "* The 2026 season figure is scheduled volume, confirmed at the provisional results release on December 26."
+      "note": "* The 2026 season figure is scheduled volume, confirmed at the provisional results release on December 26.",
+      "noteFinal": "* The 2026 season figure is the provisional result released December 26, to be finalized in the March 2027 annual report."
     },
     "costs": {
       "title": "2026 Season Cost Breakdown",
@@ -2356,6 +2409,11 @@
       "titleHeader": "Title",
       "items": [
         {
+          "date": "2026-12-26",
+          "type": "Fair disclosure",
+          "title": "2026 season provisional delivery results (2.2B gifts · 99.98% accuracy)"
+        },
+        {
           "date": "2026-12-10",
           "type": "Material event",
           "title": "Blacklist Bylaw amended",
@@ -2397,7 +2455,8 @@
           "date": "2027-01-02",
           "title": "Regular Board meeting · 2027 business plan approval"
         }
-      ]
+      ],
+      "doneLabel": "Done"
     }
   }
 }

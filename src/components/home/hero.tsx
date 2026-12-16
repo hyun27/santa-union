@@ -18,6 +18,7 @@ export function Hero({
           <DeliveryCountdown
             beforeLabel={t.countdownBefore}
             liveLabel={t.countdownLive}
+            doneLabel={t.countdownDone}
           />
           <p className="mt-10 text-xs tracking-[0.3em] text-gold">
             {t.eyebrow}

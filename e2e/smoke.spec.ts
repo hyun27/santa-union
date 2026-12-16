@@ -689,3 +689,93 @@ test.describe("지속가능경영 · 투자정보", () => {
     await expect(page).toHaveURL(/\/ko\/rules\/regulations\/blacklist\/$/);
   });
 });
+
+test.describe("시즌 일정", () => {
+  const BEFORE = new Date(2026, 11, 16, 12);
+  const RESULTS_DAY = new Date(2026, 11, 26, 12);
+
+  test("배송 전에는 잠정 실적 발표 콘텐츠가 보이지 않는다", async ({
+    page,
+  }) => {
+    await page.clock.setFixedTime(BEFORE);
+    await page.goto("/ko");
+    await expect(page.getByText("D-8")).toBeVisible();
+    await expect(page.getByText(/2026 시즌 배송 완료…/)).toHaveCount(0);
+
+    await page.goto("/ko/ir");
+    await expect(page.getByText("배송 예정 선물")).toBeVisible();
+    await expect(page.getByText(/2026 시즌 잠정 배송 실적/)).toHaveCount(0);
+  });
+
+  test("12월 26일이 되면 배송 완료와 잠정 실적이 저절로 공개된다", async ({
+    page,
+  }) => {
+    await page.clock.setFixedTime(RESULTS_DAY);
+    await page.goto("/ko");
+    await expect(
+      page.getByText("2026 시즌 배송 완료 · 다음 배송까지"),
+    ).toBeVisible();
+    await expect(page.getByText("D-363")).toBeVisible();
+    const news = page.locator("section", {
+      has: page.getByRole("heading", { name: "최신 소식" }),
+    });
+    await expect(news.getByRole("listitem")).toHaveCount(3);
+    await expect(news.getByRole("listitem").first()).toContainText(
+      "2026 시즌 배송 완료",
+    );
+
+    await page.goto("/ko/ir");
+    await expect(page.getByText("배송 완료 선물")).toBeVisible();
+    await expect(
+      page.getByText("잠정 실적 · 2026년 12월 26일 발표"),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("cell", { name: /2026 시즌 잠정 배송 실적/ }),
+    ).toBeVisible();
+    const calendar = page.locator("ol", { hasText: "2026-12-24" });
+    await expect(calendar.getByText("완료")).toHaveCount(1);
+  });
+
+  test("12월 25일부터 보내는 소원 편지는 다음 해 시즌으로 접수된다", async ({
+    page,
+  }) => {
+    await page.clock.setFixedTime(RESULTS_DAY);
+    await page.goto("/ko/wish");
+    await expect(
+      page.getByText("지금 보내는 편지는 2027 시즌으로 접수됩니다."),
+    ).toBeVisible();
+    await page.getByLabel("닉네임").fill("늦은어린이");
+    await page.getByLabel("소원").fill("내년에는 일찍 쓸게요.");
+    await page.getByRole("button", { name: "소원 편지 보내기" }).click();
+    await expect(page.getByTestId("receipt-number")).toHaveText(/^SU-2027-/);
+  });
+
+  test("접수 기간에는 그해 시즌 마감일을 알린다", async ({ page }) => {
+    await page.clock.setFixedTime(BEFORE);
+    await page.goto("/en/wish");
+    await expect(
+      page.getByText("Now accepting 2026 season letters"),
+    ).toBeVisible();
+  });
+
+  test("새해에는 착한아이 지수와 ESG 보고서 문구도 바뀐다", async ({
+    page,
+  }) => {
+    await page.clock.setFixedTime(new Date(2027, 0, 5, 12));
+    await page.goto("/ko/esg");
+    await expect(
+      page.getByText(/2027년 1월 2일 정기 이사회에서 승인되었습니다/),
+    ).toBeVisible();
+
+    await page.goto("/ko/nice");
+    await page.getByLabel("닉네임").fill("새해");
+    const questions = page.locator("#check fieldset");
+    for (let i = 0; i < 7; i++) {
+      await questions.nth(i).getByText("가끔 했어요").click();
+    }
+    await page.getByRole("button", { name: "지수 조회하기" }).click();
+    await expect(
+      page.getByRole("heading", { name: "새해 님의 2027 착한아이 지수" }),
+    ).toBeVisible();
+  });
+});

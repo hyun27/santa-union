@@ -12,6 +12,8 @@ export type AddressFiling = {
   from: string;
   to: string;
   date: string;
+  /** 선물을 인계할 배송 시즌 (12월 25일부터는 다음 해) */
+  season: number;
 };
 
 /** 주소 변경 접수 완료 화면. 소원 편지 접수증과 같은 양식의 이미지로 저장할 수 있다. */
@@ -27,7 +29,11 @@ export function AddressReceipt({
   onFileAnother: () => void;
 }) {
   const { saveState, save } = useReceiptSave("address");
-  const body = fillTemplate(t.body, { from: filing.from, to: filing.to });
+  const body = fillTemplate(t.body, {
+    from: filing.from,
+    to: filing.to,
+    season: String(filing.season),
+  });
 
   function handleSave() {
     void save(

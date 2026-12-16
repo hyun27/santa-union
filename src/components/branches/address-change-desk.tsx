@@ -10,6 +10,7 @@ import {
 } from "@/lib/address/schema";
 import type { DistrictGroup } from "@/lib/address/districts";
 import { NICKNAME_MAX } from "@/lib/wish/limits";
+import { getSeason } from "@/lib/season/season";
 import { createReceiptNumber } from "@/lib/wish/receipt";
 import { AddressReceipt, type AddressFiling } from "./address-receipt";
 
@@ -76,12 +77,14 @@ function AddressForm({
       return;
     }
     const now = new Date();
+    const season = getSeason(now).acceptingYear;
     onFiled({
       nickname: result.data.nickname,
       from: labelOf(result.data.from),
       to: labelOf(result.data.to),
+      season,
       receiptNumber: createReceiptNumber(
-        now.getFullYear(),
+        season,
         (size) => crypto.getRandomValues(new Uint8Array(size)),
         "MV",
       ),

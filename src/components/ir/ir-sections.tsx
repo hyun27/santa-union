@@ -1,7 +1,8 @@
-import Link from "next/link";
 import { Avatar } from "@/components/avatar";
 import { SectionHeading } from "@/components/section-heading";
 import type { Dictionary } from "@/i18n/dictionaries";
+import { OnOrAfter } from "@/components/on-or-after";
+import { RESULTS_DATE } from "@/lib/season/schedule";
 import { CostChart, DeliveriesChart } from "./ir-charts";
 
 type IrCopy = Dictionary["ir"];
@@ -13,23 +14,50 @@ export function IrHighlights({ t }: { t: IrCopy["highlights"] }) {
   return (
     <section className="bg-ivory py-24">
       <div className="mx-auto max-w-6xl px-6">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <SectionHeading eyebrow={t.eyebrow} title={t.title} />
-          <p className="text-xs text-ink/50">{t.asOf}</p>
-        </div>
-        <dl className="mt-12 grid grid-cols-2 gap-px overflow-hidden border border-ink/10 bg-ink/10 lg:grid-cols-4">
-          {t.items.map((item) => (
-            <div key={item.label} className="flex flex-col bg-ivory p-8">
-              <dt className="order-2 mt-2 text-sm text-ink/60">{item.label}</dt>
-              <dd className="order-1 font-serif text-3xl font-semibold whitespace-nowrap text-santa-red lining-nums tabular-nums md:text-5xl">
-                {item.value}
-              </dd>
-              <dd className="order-3 mt-3 text-xs text-ink/45">{item.note}</dd>
-            </div>
-          ))}
-        </dl>
+        <OnOrAfter
+          date={RESULTS_DATE}
+          before={<HighlightList title={t} asOf={t.asOf} items={t.items} />}
+          after={
+            <HighlightList
+              title={t}
+              asOf={t.final.asOf}
+              items={t.final.items}
+            />
+          }
+        />
       </div>
     </section>
+  );
+}
+
+/** 핵심 지표. 12월 26일 잠정 실적 발표 전에는 '예정', 뒤에는 '완료' 수치를 보여 준다. */
+function HighlightList({
+  title,
+  asOf,
+  items,
+}: {
+  title: { eyebrow: string; title: string };
+  asOf: string;
+  items: IrCopy["highlights"]["items"];
+}) {
+  return (
+    <>
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <SectionHeading eyebrow={title.eyebrow} title={title.title} />
+        <p className="text-xs text-ink/50">{asOf}</p>
+      </div>
+      <dl className="mt-12 grid grid-cols-2 gap-px overflow-hidden border border-ink/10 bg-ink/10 lg:grid-cols-4">
+        {items.map((item) => (
+          <div key={item.label} className="flex flex-col bg-ivory p-8">
+            <dt className="order-2 mt-2 text-sm text-ink/60">{item.label}</dt>
+            <dd className="order-1 font-serif text-3xl font-semibold whitespace-nowrap text-santa-red lining-nums tabular-nums md:text-5xl">
+              {item.value}
+            </dd>
+            <dd className="order-3 mt-3 text-xs text-ink/45">{item.note}</dd>
+          </div>
+        ))}
+      </dl>
+    </>
   );
 }
 
@@ -63,14 +91,20 @@ export function IrCfoMessage({
             {t.title}
           </h2>
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-ink/75">
-            {t.paragraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
+            <OnOrAfter
+              date={RESULTS_DATE}
+              before={<Paragraphs items={t.paragraphs} />}
+              after={<Paragraphs items={t.paragraphsFinal} />}
+            />
           </div>
         </div>
       </div>
     </section>
   );
+}
+
+function Paragraphs({ items }: { items: readonly string[] }) {
+  return items.map((paragraph) => <p key={paragraph}>{paragraph}</p>);
 }
 
 export function IrPerformance({ t }: { t: IrCopy }) {
@@ -182,82 +216,6 @@ export function IrShareholders({ t }: { t: IrCopy["shareholders"] }) {
               </div>
             ))}
           </dl>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-export function IrDisclosures({
-  t,
-  locale,
-}: {
-  t: IrCopy["disclosures"];
-  locale: string;
-}) {
-  return (
-    <section id="disclosures" className="scroll-mt-4 bg-white py-24">
-      <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-[1.6fr_1fr]">
-        <div className="min-w-0">
-          <SectionHeading eyebrow={t.eyebrow} title={t.title} />
-          <div className="mt-10 overflow-x-auto">
-            <table className="w-full min-w-[32rem] text-sm">
-              <thead>
-                <tr>
-                  <th scope="col" className={`${TH} w-28`}>
-                    {t.dateHeader}
-                  </th>
-                  <th scope="col" className={`${TH} w-32`}>
-                    {t.typeHeader}
-                  </th>
-                  <th scope="col" className={TH}>
-                    {t.titleHeader}
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {t.items.map((item) => (
-                  <tr key={`${item.date}-${item.title}`}>
-                    <td
-                      className={`${TD} whitespace-nowrap text-ink/60 tabular-nums`}
-                    >
-                      {item.date}
-                    </td>
-                    <td className={`${TD} text-ink/60`}>{item.type}</td>
-                    <td className={TD}>
-                      {item.path ? (
-                        <Link
-                          href={`/${locale}${item.path}`}
-                          className="text-ink hover:text-santa-red hover:underline"
-                        >
-                          {item.title}
-                        </Link>
-                      ) : (
-                        item.title
-                      )}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-        <div>
-          <h3 className="font-serif text-2xl font-semibold">
-            {t.calendarTitle}
-          </h3>
-          <ol className="mt-6 space-y-5 border-l border-gold pl-6">
-            {t.calendar.map((event) => (
-              <li key={event.date} className="relative">
-                <span
-                  aria-hidden
-                  className="absolute top-1.5 -left-[29px] size-2.5 rounded-full bg-santa-red"
-                />
-                <p className="text-sm text-ink/50 tabular-nums">{event.date}</p>
-                <p className="mt-1 font-semibold">{event.title}</p>
-              </li>
-            ))}
-          </ol>
         </div>
       </div>
     </section>
