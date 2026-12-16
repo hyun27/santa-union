@@ -21,7 +21,7 @@ export default async function HomePage() {
         photo={dict.people.santa}
         locale={locale}
       />
-      <EsgBanner t={t.esg} />
+      <EsgBanner t={t.esg} locale={locale} />
       <Newsroom t={t.news} />
       <WishCta t={t.wishCta} locale={locale} />
     </>

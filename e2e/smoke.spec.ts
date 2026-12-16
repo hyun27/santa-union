@@ -5,6 +5,9 @@ const PAGES = [
   "/about",
   "/business",
   "/branches",
+  "/esg",
+  "/ir",
+  "/nice",
   "/careers",
   "/faq",
   "/wish",
@@ -48,13 +51,39 @@ for (const locale of ["ko", "en"]) {
 
 test("언어 전환 시 같은 페이지의 다른 언어로 이동", async ({ page }) => {
   await page.goto("/ko/about");
-  await page.getByRole("link", { name: "EN", exact: true }).click();
+  const switcher = page.getByRole("button", { name: "언어 선택: 한국어" });
+  await expect(switcher).toHaveAttribute("aria-expanded", "false");
+  await switcher.click();
+  await expect(page.getByRole("link", { name: "한국어" })).toHaveAttribute(
+    "aria-current",
+    "true",
+  );
+  await page.getByRole("link", { name: "English" }).click();
   await expect(page).toHaveURL(/\/en\/about\/$/);
   // 이전 화면은 숨김 상태로 DOM에 남을 수 있어서(Next.js 16), 보이는 제목만 확인
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
     "1,700 years",
   );
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
+  await expect(
+    page.getByRole("button", { name: "Select language: English" }),
+  ).toHaveAttribute("aria-expanded", "false");
+});
+
+test("언어 목록은 Esc나 바깥을 누르면 닫힌다", async ({ page }) => {
+  await page.goto("/ko/rules");
+  const switcher = page.getByRole("button", { name: "언어 선택: 한국어" });
+  const english = page.getByRole("link", { name: "English" });
+
+  await switcher.click();
+  await expect(english).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(english).toBeHidden();
+  await expect(switcher).toBeFocused();
+
+  await switcher.click();
+  await page.getByRole("heading", { level: 1 }).click();
+  await expect(english).toBeHidden();
 });
 
 test("없는 페이지는 404", async ({ page }) => {
@@ -93,12 +122,12 @@ test.describe("모바일", () => {
 
   test("메뉴로 다른 페이지에 갈 수 있다", async ({ page }) => {
     await page.goto("/ko");
-    await page.getByLabel("메뉴").click();
-    await page.getByRole("link", { name: "사업영역" }).first().click();
+    await page.getByLabel("메뉴", { exact: true }).click();
+    await page.getByRole("link", { name: "사업 소개" }).click();
     await expect(page).toHaveURL(/\/ko\/business\/$/);
     // 이동 후 메뉴는 닫힌다
     await expect(
-      page.getByRole("link", { name: "소원 편지", exact: true }),
+      page.getByRole("link", { name: "소원 편지 접수" }),
     ).toBeHidden();
   });
 });
@@ -317,17 +346,34 @@ async function pngSize(download: Download) {
 }
 
 test.describe("지부 안내", () => {
-  test("연합 구조 다섯 단계와 대륙별 지부 다섯 곳이 나온다", async ({
+  test("세계 지도에서 대륙 본부를 고르면 주요 국가 지부를 보여 준다", async ({
     page,
   }) => {
     await page.goto("/ko/branches");
     await expect(page.locator("#tiers li")).toHaveCount(5);
-    await expect(page.locator("#directory details")).toHaveCount(5);
-    // 첫 지부만 펼쳐져 있다
-    await expect(page.getByText("산타 에이노")).toBeVisible();
-    await expect(page.getByText("산타 라비")).toBeHidden();
-    await page.getByRole("heading", { name: "인도 지부" }).click();
-    await expect(page.getByText("산타 라비")).toBeVisible();
+    const map = page.locator("#map");
+    await expect(
+      map.getByRole("img", { name: "산타연합 세계 지부 지도" }),
+    ).toBeVisible();
+    await expect(
+      map.getByText("대륙 본부 5곳 · 국가 지부 195곳"),
+    ).toBeVisible();
+
+    const regions = map.getByRole("group", { name: "대륙 본부 선택" });
+    await regions.getByRole("button", { name: "아시아 본부" }).click();
+    await expect(
+      regions.getByRole("button", { name: "아시아 본부" }),
+    ).toHaveAttribute("aria-pressed", "true");
+    const detail = map.getByRole("article");
+    await expect(
+      detail.getByRole("heading", { name: "아시아 본부" }),
+    ).toBeVisible();
+    await expect(detail).toContainText("국가 지부 46곳");
+    await expect(detail).toContainText("싱가포르");
+    await expect(detail).toContainText("외 38곳");
+
+    await regions.getByRole("button", { name: "전체" }).click();
+    await expect(map.getByRole("article")).toHaveCount(0);
   });
 
   test("회사소개 연합 구조에서 지부 안내로 갈 수 있다", async ({ page }) => {
@@ -492,5 +538,126 @@ test.describe("규정집", () => {
       /\/ko\/rules\/regulations\/eligibility\/#article-3$/,
     );
     await expect(page.locator("#article-3")).toBeInViewport();
+  });
+});
+
+test.describe("머리글 메뉴", () => {
+  test("하위 메뉴는 평소에 숨어 있다가 키보드로 들어가면 펼쳐진다", async ({
+    page,
+  }) => {
+    await page.goto("/ko");
+    const nav = page.getByRole("navigation", { name: "주 메뉴" });
+    const faq = nav.getByRole("link", { name: "자주 묻는 질문" });
+    await expect(faq).toBeHidden();
+    await nav.getByRole("link", { name: "고객센터" }).focus();
+    await expect(faq).toBeVisible();
+  });
+
+  test("모바일 메뉴는 그룹별로 보여 준다", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 800 });
+    await page.goto("/ko");
+    await page.getByLabel("메뉴", { exact: true }).click();
+    const menu = page.locator("header details nav");
+    await expect(menu.getByText("고객센터", { exact: true })).toBeVisible();
+    await menu.getByRole("link", { name: "착한아이 지수 조회" }).click();
+    await expect(page).toHaveURL(/\/ko\/nice\/$/);
+  });
+});
+
+test.describe("착한아이 지수", () => {
+  test("모든 질문에 답해야 조회되고, 결과를 확인서로 저장한다", async ({
+    page,
+  }) => {
+    await page.goto("/ko/business#nicelist");
+    await page.getByRole("link", { name: /착한아이 지수 조회하기/ }).click();
+    await expect(page).toHaveURL(/\/ko\/nice\/$/);
+
+    await page.getByLabel("닉네임").fill("눈사람");
+    const questions = page.locator("#check fieldset");
+    await expect(questions).toHaveCount(7);
+    await questions.first().getByText("자주 했어요").click();
+    await page.getByRole("button", { name: "지수 조회하기" }).click();
+    await expect(page.getByText("남은 질문: 6개")).toBeVisible();
+
+    for (let i = 1; i < 7; i++) {
+      const answer = i === 3 ? "아직이에요" : "자주 했어요";
+      await questions.nth(i).getByText(answer).click();
+    }
+    await page.getByRole("button", { name: "지수 조회하기" }).click();
+
+    // 70 + 자주 6개×4 + 솔직함 가산점 2
+    await expect(page.getByTestId("nice-index")).toHaveText("96점");
+    await expect(page.getByText("반짝반짝")).toBeVisible();
+    await expect(page.getByText("솔직함 가산점 +2점")).toBeVisible();
+    await expect(
+      page.getByText("간식이 두 개 있는 날, 하나를 건네 보세요."),
+    ).toBeVisible();
+
+    const downloadPromise = page.waitForEvent("download");
+    await page.getByRole("button", { name: "확인서 이미지로 저장" }).click();
+    const download = await downloadPromise;
+    expect(download.suggestedFilename()).toMatch(
+      /^산타연합-착한아이지수-NQ-\d{4}-[2-9A-HJ-NP-Z]{6}\.png$/,
+    );
+    expect(await pngSize(download)).toEqual({ width: 1080, height: 1350 });
+
+    await page.getByRole("button", { name: "다시 조회하기" }).click();
+    await expect(
+      page.getByRole("button", { name: "지수 조회하기" }),
+    ).toBeVisible();
+  });
+
+  test("실명 대신 연락처를 적으면 막는다", async ({ page }) => {
+    await page.goto("/en/nice");
+    await page.getByLabel("Nickname").fill("010-1234-5678");
+    await page.getByRole("button", { name: "Check My Index" }).click();
+    await expect(
+      page.getByText("Please leave out phone numbers and emails."),
+    ).toBeVisible();
+  });
+});
+
+test.describe("지속가능경영 · 투자정보", () => {
+  test("회사소개 메뉴 아래에 있고, 홈의 ESG 배너에서 들어간다", async ({
+    page,
+  }) => {
+    await page.goto("/ko");
+    const nav = page.getByRole("navigation", { name: "주 메뉴" });
+    await nav.getByRole("link", { name: "회사소개" }).hover();
+    await expect(nav.getByRole("link", { name: "지속가능경영" })).toBeVisible();
+    await nav.getByRole("link", { name: "투자정보" }).click();
+    await expect(page).toHaveURL(/\/ko\/ir\/$/);
+    await expect(nav.getByRole("link", { name: "회사소개" })).toHaveAttribute(
+      "aria-current",
+      "true",
+    );
+
+    await page.goto("/ko");
+
+    await page.getByRole("link", { name: /지속가능경영 자세히 보기/ }).click();
+    await expect(page).toHaveURL(/\/ko\/esg\/$/);
+    await expect(
+      page.getByRole("table", { name: "이사회 구성" }).getByRole("row"),
+    ).toHaveCount(4);
+    await expect(
+      page.getByRole("row", { name: /어린이 개인정보 수집/ }),
+    ).toContainText("0건");
+  });
+
+  test("배송 실적 차트는 값을 보여 주고 표로도 볼 수 있다", async ({
+    page,
+  }) => {
+    await page.goto("/ko/ir");
+    const bar = page.getByRole("listitem", { name: /^2026: 22\.0억 개/ });
+    await bar.hover();
+    await expect(bar.getByRole("tooltip")).toBeVisible();
+
+    await page.getByText("표로 보기").click();
+    await expect(
+      page.getByRole("row", { name: /2026 \(잠정\)/ }),
+    ).toContainText("22.0");
+
+    await page.getByRole("link", { name: "블랙리스트 운영 세칙 개정" }).click();
+    await expect(page).toHaveURL(/\/ko\/rules\/regulations\/blacklist\/$/);
   });
 });

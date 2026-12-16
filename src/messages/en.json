@@ -9,13 +9,28 @@
   },
   "nav": {
     "home": "Home",
-    "about": "About Us",
-    "business": "What We Do",
-    "branches": "Branches",
-    "rules": "Rulebook",
-    "careers": "Careers",
-    "faq": "FAQ",
-    "wish": "Wish Letters"
+    "rules": "Rules",
+    "groups": {
+      "about": "About Us",
+      "business": "What We Do",
+      "careers": "Careers",
+      "support": "Support"
+    },
+    "items": {
+      "overview": "Company Overview",
+      "branches": "Branches",
+      "esg": "Sustainability",
+      "ir": "Investors",
+      "businessOverview": "Our Business",
+      "nice": "Nice Index Lookup",
+      "jobs": "Open Positions",
+      "quiz": "Elf Aptitude Test",
+      "wish": "Wish Letters",
+      "address": "Address Change",
+      "faq": "FAQ"
+    },
+    "wishCta": "Write a Wish",
+    "main": "Main menu"
   },
   "localeSwitcher": {
     "label": "Select language"
@@ -69,7 +84,8 @@
       "title": "Reindeer rest. Sleighs go electric.",
       "body": "For their welfare, Santa Union is phasing reindeer out of flight duty. Electric sleighs and delivery drones are taking their place. And we still haven't used a single drop of fossil fuel since the 4th century.",
       "stat": "Liters of fossil fuel used in 1,700 years",
-      "footnote": "* Retired reindeer live at the North Pole Reindeer Sanctuary. The reindeer family that has led the formation since 1939 retired after the 2025 season."
+      "footnote": "* Retired reindeer live at the North Pole Reindeer Sanctuary. The reindeer family that has led the formation since 1939 retired after the 2025 season.",
+      "more": "More on sustainability"
     },
     "news": {
       "eyebrow": "NEWSROOM",
@@ -358,7 +374,8 @@
         ]
       }
     },
-    "leadLabel": "Led by"
+    "leadLabel": "Led by",
+    "nicelistAction": "Check your Nice Index"
   },
   "wish": {
     "hero": {
@@ -729,8 +746,8 @@
         "question": "How do you decide who's on the nice list?",
         "answer": "Criteria include brushing your teeth, saying hello first, sharing with siblings and friends, and eating your vegetables. The full list is kept private for fairness.",
         "link": {
-          "label": "Visit the Nice-List Data Center",
-          "path": "/business#nicelist"
+          "label": "Check your Nice Index",
+          "path": "/nice"
         }
       },
       {
@@ -860,281 +877,97 @@
         }
       ]
     },
-    "directory": {
-      "eyebrow": "BRANCH DIRECTORY",
-      "title": "Branch Directory",
-      "lead": "One national branch from each regional HQ, with its offices and district Santas. District names are the Union's internal designations.",
-      "officesLabel": "offices",
-      "districtsLabel": "districts",
-      "householdsLabel": "Households",
-      "vehicleLabel": "Vehicle",
-      "yearsLabel": "Service",
-      "yearsFormat": "{years} yrs",
-      "vehicles": {
-        "ev": "Electric sleigh",
-        "drone": "Delivery drone",
-        "reindeer": "Reindeer sleigh (retiring this year)",
-        "wheel": "Wheeled sleigh",
-        "cargoBike": "Electric cargo bike",
-        "boat": "Sleigh boat"
+    "map": {
+      "eyebrow": "GLOBAL NETWORK",
+      "title": "Our World Map",
+      "lead": "Gifts leave the North Pole headquarters, pass through five continental offices, and reach 195 national branches. Pick a continent to see its office and key national branches.",
+      "all": "All",
+      "regionsLabel": "Choose a continental office",
+      "mapLabel": "Santa Union world branch map",
+      "legend": {
+        "hq": "North Pole Headquarters",
+        "regional": "Continental office",
+        "branch": "National branch (key)"
       },
-      "branches": [
+      "hqTitle": "North Pole Headquarters",
+      "hqBody": "Oversees five continental offices and 195 national branches. The Nice List and all gift production live here.",
+      "totalFormat": "{regions} continental offices · {branches} national branches",
+      "countFormat": "{count} national branches",
+      "hostLabel": "Office location",
+      "examplesLabel": "Key national branches",
+      "moreFormat": "+{count} more",
+      "regions": [
         {
-          "region": "Europe HQ",
-          "name": "Finland Branch",
-          "body": "The branch closest to Union headquarters. It also delivers to the children of HQ elves.",
-          "offices": [
-            {
-              "name": "Lapland Office",
-              "body": "The snowiest office, and home to the Union's last reindeer-sleigh district.",
-              "districts": [
-                {
-                  "name": "Birch District 3",
-                  "santa": "Santa Eino",
-                  "households": "2,140",
-                  "vehicle": "ev",
-                  "years": "31",
-                  "note": "Last of the reindeer-era generation. Still shouts \"Giddy-up!\" at takeoff."
-                },
-                {
-                  "name": "Aurora Hill District 1",
-                  "santa": "Santa Aino",
-                  "households": "1,860",
-                  "vehicle": "reindeer",
-                  "years": "12",
-                  "note": "The Union's last reindeer-sleigh district. After this season, its two reindeer retire to the sanctuary."
-                }
-              ]
-            },
-            {
-              "name": "South Coast Office",
-              "body": "An office of harbors and islands. The island districts are covered by delivery drones.",
-              "districts": [
-                {
-                  "name": "Lighthouse Isles District",
-                  "santa": "Santa Marja",
-                  "households": "640",
-                  "vehicle": "drone",
-                  "years": "6",
-                  "note": "Covers 37 islands with 12 drones. Hardest part of the job: airspace talks with the seagulls."
-                },
-                {
-                  "name": "Harbor District 7",
-                  "santa": "Santa Juha",
-                  "households": "13,900",
-                  "vehicle": "cargoBike",
-                  "years": "9",
-                  "note": "Apartment-dense. Waiting for elevators takes up 40% of delivery time."
-                }
-              ]
-            }
-          ]
+          "key": "europe",
+          "name": "Europe Office",
+          "count": "44",
+          "host": "Germany",
+          "body": "Our oldest continental office. It also works to preserve historic chimneys."
         },
         {
-          "region": "Asia HQ",
-          "name": "India Branch",
-          "body": "The branch serving the most children in the Union, with the most district Santas.",
-          "offices": [
-            {
-              "name": "Northern Highlands Office",
-              "body": "Has districts at 4,000 m above sea level. Oxygen canisters are standard issue.",
-              "districts": [
-                {
-                  "name": "Snowpeak District 2",
-                  "santa": "Santa Tenzin",
-                  "households": "980",
-                  "vehicle": "drone",
-                  "years": "14",
-                  "note": "Delivers on foot when the drones can't fly. Most steps walked in the Union."
-                },
-                {
-                  "name": "Tea Garden District 5",
-                  "santa": "Santa Asha",
-                  "households": "4,300",
-                  "vehicle": "ev",
-                  "years": "8",
-                  "note": "The only Santa who gets tea instead of cookies. Leaves a pouch of tea leaves beside every gift."
-                }
-              ]
-            },
-            {
-              "name": "Southern Metro Office",
-              "body": "The most populous office. A single district here is the size of a small country's branch.",
-              "districts": [
-                {
-                  "name": "Market Lane District 11",
-                  "santa": "Santa Ravi",
-                  "households": "21,500",
-                  "vehicle": "cargoBike",
-                  "years": "17",
-                  "note": "The lanes are too narrow for a sleigh. Holds the Union record for most deliveries."
-                },
-                {
-                  "name": "New Town District 4",
-                  "santa": "Santa Priya",
-                  "households": "18,200",
-                  "vehicle": "drone",
-                  "years": "3",
-                  "note": "A third-year Santa who mapped every rooftop drone pad herself. This year's office rookie award winner."
-                }
-              ]
-            }
-          ]
+          "key": "asia",
+          "name": "Asia Office",
+          "count": "46",
+          "host": "Singapore",
+          "body": "Serves more children than any other region. It wrote the first landing manual for chimney-free high-rises."
         },
         {
-          "region": "Americas HQ",
-          "name": "Canada Branch",
-          "body": "Once home to a reindeer training ground, now used as an electric-sleigh test track.",
-          "offices": [
-            {
-              "name": "Northern Tundra Office",
-              "body": "A single district here is bigger than many countries.",
-              "districts": [
-                {
-                  "name": "Frozen Lake District",
-                  "santa": "Santa Maureen",
-                  "households": "310",
-                  "vehicle": "ev",
-                  "years": "26",
-                  "note": "Homes are 41 km apart on average. Packs three thermoses of hot chocolate."
-                },
-                {
-                  "name": "Northern Lights Village 2",
-                  "santa": "Santa Aki",
-                  "households": "520",
-                  "vehicle": "ev",
-                  "years": "18",
-                  "note": "Everyone here knows everyone, so the disguise matters most."
-                }
-              ]
-            },
-            {
-              "name": "Lakeshore Office",
-              "body": "Snow and city side by side. Vehicles switch once the lake freezes.",
-              "districts": [
-                {
-                  "name": "Maple Road District 6",
-                  "santa": "Santa Luc",
-                  "households": "9,700",
-                  "vehicle": "ev",
-                  "years": "11",
-                  "note": "Holds the most gifts with un-updated addresses in the office. A bigger trunk has been requested."
-                },
-                {
-                  "name": "Lakeshore District 3",
-                  "santa": "Santa Daniela",
-                  "households": "7,400",
-                  "vehicle": "boat",
-                  "years": "5",
-                  "note": "Sleigh boat before the lake freezes, electric sleigh after."
-                }
-              ]
-            }
-          ]
+          "key": "americas",
+          "name": "Americas Office",
+          "count": "35",
+          "host": "United States",
+          "body": "No. 1 in cookies and milk received. It was No. 1 in carrots for reindeer too; now that the reindeer have retired, the carrots go to the retirement farm."
         },
         {
-          "region": "Africa & Middle East HQ",
-          "name": "Kenya Branch",
-          "body": "The first branch to introduce wheeled sleighs for places without snow.",
-          "offices": [
-            {
-              "name": "Savanna Office",
-              "body": "Plans its routes around animal migration paths.",
-              "districts": [
-                {
-                  "name": "Acacia District 1",
-                  "santa": "Santa Wanjiru",
-                  "households": "2,900",
-                  "vehicle": "wheel",
-                  "years": "19",
-                  "note": "Office rule: never fly higher than the giraffes. The giraffes complained."
-                },
-                {
-                  "name": "Waterhole District",
-                  "santa": "Santa Otieno",
-                  "households": "1,750",
-                  "vehicle": "drone",
-                  "years": "7",
-                  "note": "Flies low-noise propellers so the elephants don't startle."
-                }
-              ]
-            },
-            {
-              "name": "Coast Office",
-              "body": "Where the sea meets the old town. Flat roofs are common.",
-              "districts": [
-                {
-                  "name": "Coral Beach District 2",
-                  "santa": "Santa Amina",
-                  "households": "6,100",
-                  "vehicle": "boat",
-                  "years": "10",
-                  "note": "The only district that waterproofs every gift."
-                },
-                {
-                  "name": "Old Town District 5",
-                  "santa": "Santa Baraka",
-                  "households": "12,300",
-                  "vehicle": "cargoBike",
-                  "years": "15",
-                  "note": "Uses rooftop stairs instead of chimneys. Most stairs climbed in the Union."
-                }
-              ]
-            }
-          ]
+          "key": "africaMiddleEast",
+          "name": "Africa & Middle East Office",
+          "count": "56",
+          "host": "Kenya",
+          "body": "The office with the most national branches. It runs wheeled sleighs for regions without snow."
         },
         {
-          "region": "Oceania HQ",
-          "name": "Australia Branch",
-          "body": "Celebrates Christmas in midsummer. Uniform shorts are officially permitted.",
-          "offices": [
-            {
-              "name": "Outback Office",
-              "body": "The office with the longest distances between districts, and the first to run long-range drone delivery.",
-              "districts": [
-                {
-                  "name": "Red Desert District",
-                  "santa": "Santa Jarrah",
-                  "households": "180",
-                  "vehicle": "drone",
-                  "years": "22",
-                  "note": "Only 180 households, but the longest route in the Union."
-                },
-                {
-                  "name": "Eucalyptus District 4",
-                  "santa": "Santa Chloe",
-                  "households": "2,600",
-                  "vehicle": "ev",
-                  "years": "4",
-                  "note": "First Santa to fit a sleigh with air conditioning. It's now standard across the office."
-                }
-              ]
-            },
-            {
-              "name": "Beach City Office",
-              "body": "A city office with beaches and a busy harbor.",
-              "districts": [
-                {
-                  "name": "Surf Beach District 3",
-                  "santa": "Santa Mia",
-                  "households": "8,800",
-                  "vehicle": "cargoBike",
-                  "years": "6",
-                  "note": "Goes straight to the surf after the last delivery. Approved by the office."
-                },
-                {
-                  "name": "Harbour District 9",
-                  "santa": "Santa Owen",
-                  "households": "15,600",
-                  "vehicle": "boat",
-                  "years": "13",
-                  "note": "Pauses deliveries during the Christmas Eve fireworks. Not out of fear — to watch."
-                }
-              ]
-            }
-          ]
+          "key": "oceania",
+          "name": "Oceania Office",
+          "count": "14",
+          "host": "Australia",
+          "body": "Our midsummer-Christmas specialists, and the only office allowed to wear uniform shorts."
         }
-      ]
+      ],
+      "countries": {
+        "finland": "Finland",
+        "germany": "Germany",
+        "uk": "United Kingdom",
+        "france": "France",
+        "spain": "Spain",
+        "italy": "Italy",
+        "poland": "Poland",
+        "norway": "Norway",
+        "korea": "Korea",
+        "japan": "Japan",
+        "china": "China",
+        "india": "India",
+        "indonesia": "Indonesia",
+        "vietnam": "Vietnam",
+        "mongolia": "Mongolia",
+        "singapore": "Singapore",
+        "canada": "Canada",
+        "usa": "United States",
+        "mexico": "Mexico",
+        "brazil": "Brazil",
+        "argentina": "Argentina",
+        "peru": "Peru",
+        "kenya": "Kenya",
+        "southAfrica": "South Africa",
+        "egypt": "Egypt",
+        "nigeria": "Nigeria",
+        "morocco": "Morocco",
+        "jordan": "Jordan",
+        "saudiArabia": "Saudi Arabia",
+        "australia": "Australia",
+        "newZealand": "New Zealand",
+        "fiji": "Fiji",
+        "papuaNewGuinea": "Papua New Guinea"
+      }
     },
     "address": {
       "eyebrow": "ADDRESS CHANGE",
@@ -1183,7 +1016,54 @@
           "footer": "Santa Union Address Desk · 1 Lapland Campus, North Pole"
         }
       },
-      "fileName": "santa-union-address-change"
+      "fileName": "santa-union-address-change",
+      "districts": [
+        {
+          "branch": "Finland Branch",
+          "districts": [
+            "Birch District 3",
+            "Aurora Hill District 1",
+            "Lighthouse Isles District",
+            "Harbor District 7"
+          ]
+        },
+        {
+          "branch": "India Branch",
+          "districts": [
+            "Snowpeak District 2",
+            "Tea Garden District 5",
+            "Market Lane District 11",
+            "New Town District 4"
+          ]
+        },
+        {
+          "branch": "Canada Branch",
+          "districts": [
+            "Frozen Lake District",
+            "Northern Lights Village 2",
+            "Maple Road District 6",
+            "Lakeshore District 3"
+          ]
+        },
+        {
+          "branch": "Kenya Branch",
+          "districts": [
+            "Acacia District 1",
+            "Waterhole District",
+            "Coral Beach District 2",
+            "Old Town District 5"
+          ]
+        },
+        {
+          "branch": "Australia Branch",
+          "districts": [
+            "Red Desert District",
+            "Eucalyptus District 4",
+            "Surf Beach District 3",
+            "Harbour District 9"
+          ]
+        }
+      ]
     }
   },
   "rules": {
@@ -1944,6 +1824,581 @@
       "resultTitle": "No record found",
       "resultBody": "\"{name}\" is not on the blacklist. Keep being nice this year.",
       "notice": "The list is not public. Under Article 4 of the Blacklist Bylaw, lookups always show \"none.\""
+    }
+  },
+  "nice": {
+    "hero": {
+      "eyebrow": "NICE INDEX",
+      "title": "How nice\nwas I this year?",
+      "lead": "The Nice Index lookup is run by the Nice List Data Center. Answer seven questions honestly, and we'll tell you this year's index by Data Center standards."
+    },
+    "principles": {
+      "eyebrow": "OUR PRINCIPLES",
+      "title": "Three things we keep in mind",
+      "items": [
+        {
+          "title": "We never sort children by score",
+          "body": "The Nice Index doesn't decide gifts. It's a mirror for looking back on the good you did this year."
+        },
+        {
+          "title": "We count the good first",
+          "body": "The Data Center records good deeds before mistakes, and gives them more weight. That's why every index starts at 70."
+        },
+        {
+          "title": "You can always start over",
+          "body": "Indexes and records reset every January 1. If this year fell short, next year is a fresh page."
+        }
+      ]
+    },
+    "check": {
+      "eyebrow": "SELF CHECK",
+      "title": "Check Your Nice Index",
+      "lead": "Think back over the year as you answer. There are no right answers. An honest answer is the best one.",
+      "nicknameLabel": "Nickname",
+      "nicknameHint": "Please don't use your real name. This name goes on your certificate.",
+      "nicknamePlaceholder": "e.g. Snowman",
+      "options": {
+        "often": "Often",
+        "sometimes": "Sometimes",
+        "notYet": "Not yet"
+      },
+      "questions": [
+        {
+          "key": "gratitude",
+          "text": "Did you say \"thank you\" when you were grateful?"
+        },
+        {
+          "key": "help",
+          "text": "Did you help someone who seemed to be struggling?"
+        },
+        {
+          "key": "apology",
+          "text": "Did you apologize first when you were wrong?"
+        },
+        {
+          "key": "share",
+          "text": "Did you share something of yours with others?"
+        },
+        {
+          "key": "care",
+          "text": "Did you take care of animals, plants or things?"
+        },
+        {
+          "key": "grit",
+          "text": "Did you finish things even when you didn't want to?"
+        },
+        {
+          "key": "self",
+          "text": "Did you tell yourself \"it's okay\" after a mistake?"
+        }
+      ],
+      "submit": "Check My Index",
+      "errors": {
+        "nicknameRequired": "Please enter a nickname.",
+        "nicknameTooLong": "Please keep your nickname within 20 characters.",
+        "noContactInfo": "Please leave out phone numbers and emails. Santa already knows.",
+        "noLinks": "Links aren't allowed.",
+        "invalid": "Please check what you entered.",
+        "answerAll": "Please answer every question. Questions left: {count}"
+      },
+      "notice": "Your answers and results are not stored and have nothing to do with actual gift delivery. Real judgments are based on what the Data Center observed all year."
+    },
+    "result": {
+      "eyebrow": "RESULT",
+      "title": "{name}'s 2026 Nice Index",
+      "unit": "pts",
+      "honestBonus": "Includes a +2 honesty bonus. Answering \"not yet\" takes courage too.",
+      "perfectNote": "The maximum is 100, but we're saving the last 2 points for next year.",
+      "breakdownTitle": "Your record",
+      "nextTitle": "Something to try next year",
+      "keepGoing": "Just keep being you. The Data Center staff smiled a lot while recording your year.",
+      "categories": {
+        "gratitude": "Gratitude",
+        "help": "Helping",
+        "apology": "Apologizing",
+        "share": "Sharing",
+        "care": "Caring",
+        "grit": "Finishing",
+        "self": "Kindness to yourself"
+      },
+      "suggestions": {
+        "gratitude": "Say \"thanks for the meal\" a little louder to whoever cooked it.",
+        "help": "Ask someone carrying something heavy, \"Can I help?\"",
+        "apology": "The sooner you say \"sorry,\" the shorter it gets. Give it a try.",
+        "share": "On a day you have two snacks, offer one.",
+        "care": "Be the one who waters a plant.",
+        "grit": "Pick one thing you don't want to do and do it for just 10 minutes today.",
+        "self": "On a day you slip up, tell yourself in the mirror, \"it's okay.\" That counts as a good deed too."
+      },
+      "grades": {
+        "sparkle": {
+          "name": "Sparkling",
+          "comment": "The good you did this year lit up the Data Center screens."
+        },
+        "cozy": {
+          "name": "Cozy",
+          "comment": "People around you were a little warmer this year, because you were there."
+        },
+        "growing": {
+          "name": "Growing",
+          "comment": "Good deeds are piling up nicely. We can't wait for next year."
+        },
+        "sprout": {
+          "name": "Sprout",
+          "comment": "This year seems to have been a busy one. Still, the sprout is already up. The Data Center is waiting for spring."
+        }
+      },
+      "save": "Save Certificate as Image",
+      "saving": "Creating…",
+      "saveFailed": "Couldn't create the image. Please try again.",
+      "again": "Check Again",
+      "image": {
+        "title": "Nice Index Certificate",
+        "number": "Certificate No.",
+        "nickname": "Nickname",
+        "index": "Nice Index",
+        "date": "Date",
+        "signRole": "Chairman, Santa Union",
+        "footer": "Santa Union Nice List Data Center · 1 Lapland Campus, North Pole"
+      },
+      "indexFormat": "{index} pts · {grade}",
+      "fileName": "santa-union-nice-index"
+    },
+    "method": {
+      "eyebrow": "METHODOLOGY",
+      "title": "How the Index Is Calculated",
+      "lead": "The Data Center publishes exactly how the index works.",
+      "rows": [
+        {
+          "label": "Base score",
+          "value": "70 (the Union's view that everyone is born with a kind heart)"
+        },
+        {
+          "label": "Item scores",
+          "value": "7 items × Often 4 · Sometimes 2 · Not yet 0"
+        },
+        {
+          "label": "Honesty bonus",
+          "value": "+2 if any answer is \"Not yet\""
+        },
+        {
+          "label": "Maximum",
+          "value": "100 (no one has scored 100 since the Data Center opened)"
+        }
+      ],
+      "note": "* The Nice Index is not used in the extended draw for ages 14 and up. Grown-ups are welcome to try it for fun."
+    }
+  },
+  "esg": {
+    "hero": {
+      "eyebrow": "SUSTAINABILITY",
+      "title": "So Christmas still comes,\n1,700 years from now.",
+      "lead": "Sustainability at the Santa Union is simple. The children of the next generation should receive as much as children did today."
+    },
+    "message": {
+      "eyebrow": "CHAIRMAN'S MESSAGE",
+      "title": "The sky a sleigh passes through\nshould be clear next year, too.",
+      "paragraphs": [
+        "For 1,700 years, the Santa Union has kept the same promise on the same night. For that promise to go on, the sky our gifts fly through and the snow our sleighs glide on must stay as they are.",
+        "So we told the reindeer who served us so long that they may rest, and told the elves to rest well in the months that aren't December. We promised children we would never ask their names or their addresses.",
+        "Sustainability isn't grand. It's standing at the chimney next year with the same heart."
+      ],
+      "signature": "Santa Claus, Chairman, Santa Union"
+    },
+    "strategy": {
+      "eyebrow": "ESG STRATEGY",
+      "title": "Our ESG Framework",
+      "visionLabel": "Vision",
+      "vision": "For every child, for a long, long time",
+      "pillars": [
+        {
+          "letter": "E",
+          "name": "Environment",
+          "title": "Protecting sky and snow",
+          "items": [
+            "100% electric and drone delivery by 2030",
+            "Phased retirement of flying reindeer",
+            "Reusing wrapping paper and ribbons"
+          ]
+        },
+        {
+          "letter": "S",
+          "name": "Social",
+          "title": "Protecting everyone we work with",
+          "items": [
+            "Four-day week for elves (Jan–Oct)",
+            "Mental health support for district Santas",
+            "Zero children's personal data collected"
+          ]
+        },
+        {
+          "letter": "G",
+          "name": "Governance",
+          "title": "Keeping our promises",
+          "items": [
+            "A Board with child advisors",
+            "All rules and amendments published",
+            "Double-checked judgments and the right to appeal"
+          ]
+        }
+      ]
+    },
+    "environment": {
+      "eyebrow": "ENVIRONMENT",
+      "title": "Reindeer Rest, Sleighs Go Electric",
+      "lead": "We haven't used a drop of fossil fuel since the 4th century. Now it's time to lighten the reindeer's load as well.",
+      "roadmapTitle": "Carbon Neutrality and Animal Welfare Roadmap",
+      "statusDone": "Done",
+      "statusPlanned": "Target",
+      "roadmap": [
+        {
+          "year": "2019",
+          "status": "done",
+          "title": "EV sleighs introduced",
+          "body": "The first 120 EV sleighs began service at Nordic branches."
+        },
+        {
+          "year": "2024",
+          "status": "done",
+          "title": "Reindeer retirement farm opened",
+          "body": "We opened the Arctic Reindeer Retirement Farm and began retiring flying reindeer in stages."
+        },
+        {
+          "year": "2026",
+          "status": "done",
+          "title": "64% conversion reached",
+          "body": "EV sleighs and drones handled 64% of all deliveries."
+        },
+        {
+          "year": "2028",
+          "status": "planned",
+          "title": "100% polar solar charging",
+          "body": "Every sleigh and drone charged with sunlight gathered during the midnight sun."
+        },
+        {
+          "year": "2030",
+          "status": "planned",
+          "title": "100% fleet conversion",
+          "body": "Every reindeer retires. The Christmas Eve parade flight happens only if the reindeer want it."
+        }
+      ],
+      "farm": {
+        "title": "Arctic Reindeer Retirement Farm",
+        "body": "Reindeer who ran across the sky all their lives now live on the ground. The farm has one rule: the reindeer do what they want.",
+        "stats": [
+          {
+            "value": "5,760",
+            "label": "Retired reindeer"
+          },
+          {
+            "value": "Unlimited",
+            "label": "Moss supply"
+          },
+          {
+            "value": "0",
+            "label": "Requests to come back to work"
+          }
+        ]
+      },
+      "circular": {
+        "title": "Circular Resources",
+        "items": [
+          {
+            "value": "41%",
+            "label": "Wrapping paper reused",
+            "body": "Elves flatten every sheet children joyfully tore open and use it again. The tears stay on as a pattern."
+          },
+          {
+            "value": "68%",
+            "label": "Ribbons reused",
+            "body": "Ribbons rarely tear, so they're reused more often than paper."
+          },
+          {
+            "value": "2027",
+            "label": "Coal to charcoal switch",
+            "body": "We're replacing the coal in level 4 sanctions with eco-friendly charcoal. Even a penalty should be kind to the planet."
+          }
+        ]
+      }
+    },
+    "social": {
+      "eyebrow": "SOCIAL",
+      "title": "When everyone we work with is happy,\nthe gifts are warmer",
+      "items": [
+        {
+          "value": "4 days",
+          "label": "Elf work week (Jan–Oct)",
+          "title": "Elf working conditions",
+          "body": "Hours worked in December come back as all of January off. Elf turnover is 0.08%, and many elves have served over 400 years."
+        },
+        {
+          "value": "4,812",
+          "label": "Counseling rooms",
+          "title": "District Santa mental health",
+          "body": "Every regional office has a counseling room. Any Santa whose feelings were hurt by an unfriendly resident can talk it over with warm cocoa."
+        },
+        {
+          "value": "0",
+          "label": "Children's data collected",
+          "title": "Protecting children's privacy",
+          "body": "Wish letters, address changes and Nice Index lookups never ask for real names, contacts or addresses, and nothing is stored. Santa already knows."
+        },
+        {
+          "value": "100%",
+          "label": "Homes without chimneys served",
+          "title": "The same care for every home",
+          "body": "No chimney, narrow door: the gift still arrives. Gifts aren't sized by good deeds. Every child's gift is made with the same care."
+        }
+      ]
+    },
+    "governance": {
+      "eyebrow": "GOVERNANCE",
+      "title": "A Board Where Children Sit",
+      "lead": "Each year, three child advisors drawn from the wish letters join the Santa Union Board. Once a year, child advisors may veto any agenda item.",
+      "boardTitle": "Board composition",
+      "roleHeader": "Role",
+      "countHeader": "Seats",
+      "noteHeader": "Notes",
+      "board": [
+        {
+          "role": "Chairman",
+          "count": "1",
+          "note": "Santa Claus"
+        },
+        {
+          "role": "Continental office heads",
+          "count": "5",
+          "note": "Asia, Europe, Americas, Africa & Middle East, Oceania"
+        },
+        {
+          "role": "Child advisors",
+          "count": "3",
+          "note": "One-year term, one veto (used in 2025 to reject \"more weight on tooth brushing\")"
+        }
+      ],
+      "items": [
+        {
+          "title": "Open rules",
+          "body": "Every article, regulation and amendment of the Union is open to all in the Rules."
+        },
+        {
+          "title": "Fair judgments",
+          "body": "Nice judgments are cross-checked twice, and anyone may appeal by wish letter."
+        }
+      ],
+      "rulesLink": "Read the Rules"
+    },
+    "data": {
+      "eyebrow": "ESG DATA",
+      "title": "ESG Performance Data",
+      "caption": "Key ESG indicators (by season; 2026 provisional)",
+      "metricHeader": "Indicator",
+      "years": ["2024", "2025", "2026"],
+      "rows": [
+        {
+          "metric": "EV sleigh and drone share",
+          "values": ["38%", "51%", "64%"]
+        },
+        {
+          "metric": "Reindeer on flight duty",
+          "values": ["5,400", "3,100", "1,620"]
+        },
+        {
+          "metric": "Reindeer at retirement farm",
+          "values": ["1,980", "4,280", "5,760"]
+        },
+        {
+          "metric": "Wrapping paper reused",
+          "values": ["29%", "35%", "41%"]
+        },
+        {
+          "metric": "Elf turnover",
+          "values": ["0.11%", "0.09%", "0.08%"]
+        },
+        {
+          "metric": "District Santa counseling sessions",
+          "values": ["19K", "21K", "23K"]
+        },
+        {
+          "metric": "Children's personal data collected",
+          "values": ["0", "0", "0"]
+        }
+      ],
+      "note": "* The 2026 Sustainability Report will be published after Board approval on January 2."
+    }
+  },
+  "ir": {
+    "hero": {
+      "eyebrow": "INVESTOR RELATIONS",
+      "title": "Invest in the\noldest promise there is.",
+      "lead": "The Santa Union isn't listed. Even so, we've published our results every year for 1,700 years, because everyone who believes in Santa is a shareholder."
+    },
+    "highlights": {
+      "eyebrow": "HIGHLIGHTS",
+      "title": "2026 Season Highlights",
+      "asOf": "Provisional · as of December 16, 2026",
+      "items": [
+        {
+          "value": "2.2B",
+          "label": "Gifts scheduled",
+          "note": "+0.9% year on year"
+        },
+        {
+          "value": "99.98%",
+          "label": "Delivery accuracy",
+          "note": "Above 99.9% for 15 straight years"
+        },
+        {
+          "value": "0",
+          "label": "Missed deliveries",
+          "note": "Since our founding in the 4th century"
+        },
+        {
+          "value": "AAA",
+          "label": "Credit rating",
+          "note": "North Pole Ratings · Outlook stable"
+        }
+      ]
+    },
+    "cfo": {
+      "eyebrow": "CFO MESSAGE",
+      "title": "There's One Number We Never Record",
+      "paragraphs": [
+        "Corporate Support closes the books on cookies received to two decimal places. Ribbon lengths at the elf workshops and sleigh battery levels are all recorded as numbers.",
+        "But we never write down a child's face as they open a gift. Not because we can't, but because we don't need to. Every number at the Union exists for that one expression."
+      ]
+    },
+    "deliveries": {
+      "eyebrow": "PERFORMANCE",
+      "title": "Annual Deliveries",
+      "lead": "The number of children grows slowly, and our deliveries have grown just as slowly. A chart that barely rises is the one we're proudest of.",
+      "caption": "Annual deliveries (billions of gifts)",
+      "unit": "B",
+      "yearHeader": "Season",
+      "valueHeader": "Deliveries (billions)",
+      "provisional": "Provisional",
+      "tableToggle": "View as table",
+      "note": "* The 2026 season figure is scheduled volume, confirmed at the provisional results release on December 26."
+    },
+    "costs": {
+      "title": "2026 Season Cost Breakdown",
+      "caption": "Share of costs by division (%)",
+      "labels": {
+        "workshop": "Gift production (elf workshops)",
+        "logistics": "Delivery (district Santas, vehicles)",
+        "datacenter": "Nice List Data Center",
+        "farm": "Reindeer retirement farm",
+        "welfare": "Elf and Santa welfare"
+      },
+      "note": "* Most of the retirement farm's cost is moss."
+    },
+    "financials": {
+      "eyebrow": "FINANCIALS",
+      "title": "Financial Summary",
+      "unitNote": "Unit of account: cookies (C). The Santa Union has used cookies as its base currency since 1823.",
+      "caption": "Income summary (hundreds of millions of C)",
+      "metricHeader": "Item",
+      "years": ["2024", "2025", "2026 (prov.)"],
+      "rows": [
+        {
+          "metric": "Cookies received (revenue)",
+          "values": ["18.1", "18.6", "19.0"]
+        },
+        {
+          "metric": "Milk received (in cookies)",
+          "values": ["3.2", "3.3", "3.4"]
+        },
+        {
+          "metric": "Operating expenses",
+          "values": ["21.1", "21.7", "22.2"]
+        },
+        {
+          "metric": "Operating profit",
+          "values": ["0.2", "0.2", "0.2"]
+        },
+        {
+          "metric": "Thank-you letters",
+          "values": ["Not recorded", "Not recorded", "Not recorded"]
+        }
+      ],
+      "note": "* All operating profit is reinvested in elf snacks every year. Thank-you letters can't be valued, so instead of the books, they all go up on the first-floor hallway at headquarters."
+    },
+    "shareholders": {
+      "eyebrow": "SHAREHOLDERS",
+      "title": "Shareholders",
+      "holder": "People who believe in Santa",
+      "share": "100%",
+      "body": "Santa Union shares are issued in belief. When someone stops believing, their shares are quietly retired, and reissued when a grandchild comes along and they believe together again.",
+      "dividendTitle": "Dividend policy",
+      "dividend": [
+        {
+          "label": "Dividend per share",
+          "value": "1 gift"
+        },
+        {
+          "label": "Payout ratio",
+          "value": "100%"
+        },
+        {
+          "label": "Record date",
+          "value": "December 24"
+        },
+        {
+          "label": "Payment date",
+          "value": "Morning of December 25"
+        }
+      ]
+    },
+    "disclosures": {
+      "eyebrow": "DISCLOSURES",
+      "title": "Disclosures",
+      "dateHeader": "Date",
+      "typeHeader": "Type",
+      "titleHeader": "Title",
+      "items": [
+        {
+          "date": "2026-12-10",
+          "type": "Material event",
+          "title": "Blacklist Bylaw amended",
+          "path": "/rules/regulations/blacklist"
+        },
+        {
+          "date": "2026-12-01",
+          "type": "Fair disclosure",
+          "title": "64% EV sleigh and drone share reached"
+        },
+        {
+          "date": "2026-11-20",
+          "type": "Fair disclosure",
+          "title": "2026 season volume confirmed (2.2B gifts)"
+        },
+        {
+          "date": "2026-11-01",
+          "type": "Material event",
+          "title": "Extended eligibility odds confirmed",
+          "path": "/rules/regulations/eligibility"
+        },
+        {
+          "date": "2026-03-15",
+          "type": "Periodic report",
+          "title": "2025 season annual report"
+        }
+      ],
+      "calendarTitle": "IR Calendar",
+      "calendar": [
+        {
+          "date": "2026-12-24",
+          "title": "2026 season delivery begins (after local sunset)"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "2026 season provisional results (including cookie count)"
+        },
+        {
+          "date": "2027-01-02",
+          "title": "Regular Board meeting · 2027 business plan approval"
+        }
+      ]
     }
   }
 }

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseWishForm } from "@/lib/wish/schema";
+import { parseNickname, parseWishForm } from "@/lib/wish/schema";
 
 const valid = {
   nickname: "착한어린이",
@@ -88,5 +88,24 @@ describe("parseWishForm", () => {
   it("지원하지 않는 언어나 문자열이 아닌 값은 invalid", () => {
     expect(parseWishForm({ ...valid, locale: "fr" }).success).toBe(false);
     expect(parseWishForm({ ...valid, wish: 123 }).success).toBe(false);
+  });
+});
+
+describe("parseNickname", () => {
+  it("앞뒤 공백을 지운 닉네임을 돌려준다", () => {
+    expect(parseNickname("  눈사람 ")).toEqual({
+      success: true,
+      data: "눈사람",
+    });
+  });
+
+  it.each([
+    ["", "nicknameRequired"],
+    ["가".repeat(21), "nicknameTooLong"],
+    ["010-1234-5678", "noContactInfo"],
+    ["www.example.com", "noLinks"],
+    [42, "invalid"],
+  ])("%s → %s", (raw, error) => {
+    expect(parseNickname(raw)).toEqual({ success: false, error });
   });
 });

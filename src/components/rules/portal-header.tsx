@@ -17,12 +17,11 @@ export async function PortalHeader() {
           <Link href={`/${locale}`} className="hover:text-ivory">
             ← {t.backHome}
           </Link>
-          <div className="[&_a]:text-ivory/60 [&_a[aria-current]]:text-gold">
-            <LocaleSwitcher
-              current={locale}
-              label={dict.localeSwitcher.label}
-            />
-          </div>
+          <LocaleSwitcher
+            current={locale}
+            label={dict.localeSwitcher.label}
+            tone="dark"
+          />
         </div>
       </div>
       <div className="relative z-20">
@@ -44,7 +43,7 @@ export async function PortalHeader() {
               </Link>
             ))}
           </nav>
-          <MobileMenu label={t.menuOpen} items={links} />
+          <MobileMenu label={t.menuOpen} sections={[{ items: links }]} />
         </div>
       </div>
     </header>

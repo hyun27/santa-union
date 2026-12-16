@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ComponentType } from "react";
 import { Avatar } from "@/components/avatar";
 import type { PersonKey } from "@/components/people";
@@ -14,6 +15,7 @@ export function BusinessDetail({
   index,
   lead,
   leadLabel,
+  action,
 }: {
   id: string;
   Icon: ComponentType;
@@ -21,6 +23,8 @@ export function BusinessDetail({
   index: number;
   lead: Lead;
   leadLabel: string;
+  /** 사업 소개 아래에 붙는 바로가기 (예: 착한아이 지수 조회) */
+  action?: { href: string; label: string };
 }) {
   const background = index % 2 === 0 ? "bg-ivory" : "bg-white";
 
@@ -40,6 +44,14 @@ export function BusinessDetail({
           <p className="mt-6 text-lg leading-relaxed text-ink/70">
             {t.summary}
           </p>
+          {action && (
+            <Link
+              href={action.href}
+              className="mt-6 inline-block bg-santa-red px-6 py-3 text-sm font-semibold text-ivory transition-colors hover:bg-ink"
+            >
+              {action.label} →
+            </Link>
+          )}
           <LeadCard lead={lead} label={leadLabel} />
         </div>
 

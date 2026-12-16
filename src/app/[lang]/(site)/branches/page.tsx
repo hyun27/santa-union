@@ -1,6 +1,6 @@
 import { AddressChange } from "@/components/branches/address-change";
 import { AssignmentFlow } from "@/components/branches/assignment-flow";
-import { BranchDirectory } from "@/components/branches/branch-directory";
+import { BranchMapSection } from "@/components/branches/branch-map-section";
 import { UnionTiers } from "@/components/branches/union-tiers";
 import { PageHero } from "@/components/page-hero";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
@@ -18,8 +18,8 @@ export default async function BranchesPage() {
       />
       <UnionTiers t={t.tiers} />
       <AssignmentFlow t={t.flow} />
-      <BranchDirectory t={t.directory} />
-      <AddressChange t={t.address} directory={t.directory} locale={locale} />
+      <BranchMapSection t={t.map} />
+      <AddressChange t={t.address} locale={locale} />
     </>
   );
 }
