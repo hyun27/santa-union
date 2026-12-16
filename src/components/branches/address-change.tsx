@@ -7,11 +7,9 @@ import { AddressChangeDesk } from "./address-change-desk";
 /** 주소 변경 신고 섹션: 트렁크 보관 현황 + 신고서 */
 export function AddressChange({
   t,
-  directory,
   locale,
 }: {
   t: Dictionary["branches"]["address"];
-  directory: Dictionary["branches"]["directory"];
   locale: Locale;
 }) {
   return (
@@ -32,7 +30,7 @@ export function AddressChange({
         <AddressChangeDesk
           t={t}
           locale={locale}
-          groups={listDistricts(directory.branches)}
+          groups={listDistricts(t.districts)}
         />
       </div>
     </section>

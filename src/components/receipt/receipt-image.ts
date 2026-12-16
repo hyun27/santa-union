@@ -1,7 +1,7 @@
 import santaSignature from "@/assets/signature/santa-claus.png";
 import { clampLines, wrapText } from "@/lib/wish/wrap-text";
 
-/** 접수증 이미지에 들어갈 내용. 소원 편지와 주소 변경 신고가 같은 양식을 쓴다. */
+/** 접수증 이미지에 들어갈 내용. 소원 편지·주소 변경 신고·착한아이 지수 확인서가 같은 양식을 쓴다. */
 export type ReceiptImageContent = {
   title: string;
   /** 접수번호·보낸 사람 같은 항목. 첫 줄은 붉은 글씨로 강조한다. */
@@ -10,6 +10,8 @@ export type ReceiptImageContent = {
   body: string;
   /** 인장에 찍히는 날짜 */
   stampDate: string;
+  /** 인장 가운데 글자. 기본값 "RECEIVED" (확인서는 "CERTIFIED") */
+  stampLabel?: string;
   signRole: string;
   footer: string;
 };
@@ -181,7 +183,9 @@ function drawBody(ctx: CanvasRenderingContext2D, body: string, top: number) {
   });
 }
 
-function drawSeal(ctx: CanvasRenderingContext2D, date: string) {
+const DEFAULT_STAMP_LABEL = "RECEIVED";
+
+function drawSeal(ctx: CanvasRenderingContext2D, date: string, label: string) {
   ctx.save();
   ctx.translate(MARGIN + 90, 1150);
   ctx.rotate(-0.2);
@@ -198,7 +202,7 @@ function drawSeal(ctx: CanvasRenderingContext2D, date: string) {
   ctx.stroke();
   ctx.textAlign = "center";
   ctx.letterSpacing = "3px";
-  fillTextFitted(ctx, "RECEIVED", 4, { weight: 700, size: 28, maxWidth: 118 });
+  fillTextFitted(ctx, label, 4, { weight: 700, size: 28, maxWidth: 118 });
   ctx.letterSpacing = "0px";
   fillTextFitted(ctx, date, 34, { weight: 600, size: 18, maxWidth: 110 });
   ctx.restore();
@@ -231,6 +235,7 @@ function drawFooter(ctx: CanvasRenderingContext2D, footer: string) {
 export async function createReceiptImage(
   content: ReceiptImageContent,
 ): Promise<Blob> {
+  const stampLabel = content.stampLabel ?? DEFAULT_STAMP_LABEL;
   const text = [
     content.title,
     ...content.rows.flatMap(({ label, value }) => [label, value]),
@@ -241,7 +246,7 @@ export async function createReceiptImage(
   ].join("");
   const [signature] = await Promise.all([
     loadImage(santaSignature.src),
-    loadFonts(text + "SANTA UNION RECEIVED"),
+    loadFonts(text + `SANTA UNION ${stampLabel}`),
   ]);
 
   const canvas = document.createElement("canvas");
@@ -254,7 +259,7 @@ export async function createReceiptImage(
   drawHeader(ctx, content.title);
   const bodyTop = drawRows(ctx, content.rows);
   drawBody(ctx, content.body, bodyTop);
-  drawSeal(ctx, content.stampDate);
+  drawSeal(ctx, content.stampDate, stampLabel);
   drawSignature(ctx, content.signRole, signature);
   drawFooter(ctx, content.footer);
 

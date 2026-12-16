@@ -71,3 +71,22 @@ export function parseWishForm(raw: Record<string, unknown>): ParseResult {
 
   return { success: false, errors };
 }
+
+export type NicknameErrorCode = Exclude<
+  WishErrorCode,
+  "wishTooShort" | "wishTooLong"
+>;
+
+/** 닉네임 한 칸만 검사한다 (착한아이 지수 조회처럼 닉네임만 받는 곳). */
+export function parseNickname(
+  raw: unknown,
+):
+  | { success: true; data: string }
+  | { success: false; error: NicknameErrorCode } {
+  const result = nicknameField.safeParse(raw);
+  if (result.success) return { success: true, data: result.data };
+  return {
+    success: false,
+    error: (result.error.issues[0]?.message ?? "invalid") as NicknameErrorCode,
+  };
+}

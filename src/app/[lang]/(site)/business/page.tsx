@@ -24,6 +24,11 @@ export default async function BusinessPage() {
           index={index}
           lead={{ key: lead, copy: dict.people[lead] }}
           leadLabel={t.leadLabel}
+          action={
+            key === "nicelist"
+              ? { href: `/${locale}/nice`, label: t.nicelistAction }
+              : undefined
+          }
         />
       ))}
       <WishCta t={dict.home.wishCta} locale={locale} />
